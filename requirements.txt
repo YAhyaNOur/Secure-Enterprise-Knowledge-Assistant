@@ -5,4 +5,7 @@ sentence-transformers
 accelerate
 python-dotenv
 google-genai
-mcpc
+mcp
+langgraph
+streamlit
+pytest
