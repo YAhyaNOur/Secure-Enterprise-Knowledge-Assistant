@@ -51,9 +51,18 @@ Secure-Enterprise-Knowledge-Assistant/
 │   ├── 5-index.py             indexation Qdrant et recherche filtrée
 │   ├── 6-eval_baseline.py     recherche par rôle, compteur de fuites, contrôle sans filtre
 │   ├── 7-finetune_reranker.py entraînement et comparaison du reranker
-│   ├── rerank.py              fonction de reranking à brancher dans la recherche finale
+│   ├── 8-eval_e2e.py          évaluation finale bout-en-bout
+│   ├── rerank.py              module de reranking (cross-encodeur)
+│   ├── retriever.py           recherche unifiée RBAC + reranking + permissions
+│   ├── rag.py                 génération Gemini avec citations et refus sécurisé
+│   ├── graph.py               graphe LangGraph du pipeline complet
+│   ├── mcp_server.py          serveur MCP (3 outils sécurisés)
+│   ├── mcp_client_demo.py     client de démonstration MCP
 │   ├── demo_version.py        démonstration de la gestion des versions
 │   └── check_synthetic.py     vérification des cas d'accès et des questions sans réponse
+├── tests/
+│   └── test_security_and_pipeline.py
+├── app.py                     interface web Streamlit
 ├── requirements.txt
 ├── .gitignore
 ├── .env.example
@@ -201,9 +210,9 @@ Le compteur de fuites est calculé par `6-eval_baseline.py` pour chaque rôle, e
 
 ## État d'avancement
 
-Terminé : téléchargement et vérification du dataset, préparation et découpage, corpus V1, version V2 et archivage, indexation Qdrant avec filtrage par rôle et par statut, mise à jour incrémentale, évaluation de la baseline et compteur de fuites, fine-tuning et comparaison du reranker, données synthétiques.
+Terminé : téléchargement et vérification du dataset, préparation et découpage, corpus V1, version V2 et archivage, indexation Qdrant avec filtrage par rôle et par statut, mise à jour incrémentale, évaluation de la baseline et compteur de fuites, fine-tuning et comparaison du reranker, données synthétiques, branchement du reranker dans `retriever.py`, génération Gemini avec citations et refus (`rag.py`), graphe LangGraph (`graph.py`), serveur MCP et client de démonstration (`mcp_server.py`, `mcp_client_demo.py`), interface web Streamlit (`app.py`), évaluation bout-en-bout (`8-eval_e2e.py`) et tests automatisés (`tests/`).
 
-Reste à faire : branchement du reranker dans la recherche finale, génération des réponses avec Gemini (citations, refus), graphe LangGraph, serveur MCP et client de démonstration, interface web, évaluation finale sur tous les jeux de questions, rapport technique et démonstration.
+Reste à faire : exécution complète avec clé `GEMINI_API_KEY` pour la mesure LLM finale, rapport technique et démonstration orale.
 
 ## Limites connues
 

@@ -34,13 +34,27 @@ def _load(model_path: str | None) -> CrossEncoder:
     return CrossEncoder(model_path or DEFAULT_MODEL, max_length=MAX_LENGTH)
 
 
+def _format_candidate_text(candidate: dict) -> str:
+    """Construit la forme canonique '<doc_title> - <section_title>\\n<text>' si ptext est absent."""
+    if "ptext" in candidate and candidate["ptext"]:
+        return candidate["ptext"]
+    text = candidate.get("text", "")
+    doc_title = candidate.get("doc_title")
+    section_title = candidate.get("section_title")
+    if doc_title and section_title:
+        return f"{doc_title} - {section_title}\n{text}"
+    if section_title:
+        return f"{section_title}\n{text}"
+    return text
+
+
 def rerank(question: str, candidates: list[dict], model_path: str | None = None,
            top_n: int | None = None) -> list[dict]:
     if not candidates:
         return []
 
     ce = _load(model_path)
-    texts = [c.get("ptext", c.get("text", "")) for c in candidates]
+    texts = [_format_candidate_text(c) for c in candidates]
     scores = np.asarray(ce.predict([(question, t) for t in texts], show_progress_bar=False))
 
     order = np.argsort(-scores)

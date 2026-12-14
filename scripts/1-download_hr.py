@@ -7,6 +7,7 @@ Sortie : data/raw/hr_dataset_full.csv
 Colonnes : instruction, response
 """
 
+import hashlib
 from pathlib import Path
 
 from datasets import load_dataset
@@ -92,7 +93,9 @@ def main() -> None:
 
     df.to_csv(OUT, index=False, encoding="utf-8")
 
+    sha256 = hashlib.sha256(OUT.read_bytes()).hexdigest()
     print(f"\nFichier sauvegarde : {OUT}")
+    print(f"SHA256 : {sha256}")
 
    
 
