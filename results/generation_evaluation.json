@@ -1,0 +1,83 @@
+{
+  "evaluation_mode": [
+    "demo_extractive_fallback",
+    "demo_fallback_refusal",
+    "threshold_refusal"
+  ],
+  "evaluator_note": "Executed in deterministic extractive demo fallback mode because no live GEMINI_API_KEY/OPENAI_API_KEY was configured in .env; metrics use local BAAI/bge-small-en-v1.5 embeddings and rule/reference claim checks.",
+  "retrieval_mode": "hybrid",
+  "use_reranker": true,
+  "generation_metrics": {
+    "faithfulness": 1.0,
+    "answer_relevance": 0.7137,
+    "answer_correctness": 0.7742,
+    "answer_correctness_token_f1": 0.7175,
+    "answer_correctness_rouge_l": 0.6126,
+    "correctness_breakdown": {
+      "correct": 49,
+      "partially_correct": 0,
+      "incorrect": 1
+    },
+    "citation_precision": 1.0,
+    "claim_citation_coverage": 0.3281,
+    "mean_context_relevance": 0.7055
+  },
+  "refusal_metrics": {
+    "unanswerable_total": 10,
+    "unanswerable_refused": 8,
+    "unanswerable_correct_refusal_rate": 0.8,
+    "unanswerable_incorrect_answer_rate": 0.2,
+    "answerable_total": 50,
+    "answerable_answered": 50,
+    "answerable_answer_rate": 1.0,
+    "answerable_false_refusal_rate": 0.0,
+    "access_control_total": 38,
+    "access_control_ok": 38,
+    "access_control_accuracy": 1.0,
+    "access_forbidden_refusal_rate": 0.0,
+    "access_allowed_answer_rate": 1.0,
+    "combined_unanswerable_and_forbidden_refusal_rate": 0.2857
+  },
+  "version_consistency": {
+    "version_tests_total": 24,
+    "version_v2_primary_citation": 24,
+    "version_archived_v1_leaks": 0
+  },
+  "examples": {
+    "faithful_examples": [
+      {
+        "question_id": "Q036",
+        "query": "What counts as inappropriate behavior in the office?",
+        "answer": "All employees at NovaTech Solutions are expected to maintain professional and respectful behavior in the workplace, treating colleagues, clients, and visitors with courtesy. Use of offensive language, discriminatory remarks, or disruptive behavior is strictly prohibited and may result in disciplinary action. This includes punctuality for meetings, maintaining a clean and organized workspace, using inside voices in open areas, and respecting shared resources like meeting rooms and pantries. [HR-03 V1, S01]\n\nAdditional related policy (Hybrid work model): Our hybrid work model requires employees to be in the office 3 days a week (typically Tuesday, Wednesday, and Thursday) and allows remote work on the remaining 2 days. [HR-02 V1, S02]",
+        "faithfulness_score": 1.0,
+        "citation_precision": 1.0,
+        "unsupported_claims": []
+      },
+      {
+        "question_id": "Q126",
+        "query": "Is salary paid weekly or monthly?",
+        "answer": "NovaTech Solutions follows a monthly salary cycle, with salaries credited to employees' bank accounts on the last working day of each month. If the scheduled pay date falls on a weekend or public holiday, salaries are disbursed on the preceding working day. The pay period runs from the 1st to the last day of the calendar month. [FIN-01 V1, S01]\n\nAdditional related policy (Summary of paid leave): NovaTech Solutions provides three types of paid leave for full-time employees: 12 casual leave (CL) days, 12 sick leave (SL) days, and 15 earned leave (EL) days per year, totaling 39 paid leave days annually. [HR-04 V2, S09]",
+        "faithfulness_score": 1.0,
+        "citation_precision": 1.0,
+        "unsupported_claims": []
+      }
+    ],
+    "unfaithful_examples_observed": [],
+    "controlled_unfaithful_detector_example": {
+      "answer": "Employees get 30 casual leave days and free international flights every quarter [HR-04 V2, S01].",
+      "faithfulness_score": 0.0,
+      "total_claims": 1,
+      "supported_claims": 0,
+      "unsupported_claims": [
+        "Employees get 30 casual leave days and free international flights every quarter ."
+      ],
+      "claim_details": [
+        {
+          "claim": "Employees get 30 casual leave days and free international flights every quarter .",
+          "supported": false,
+          "support_score": 0.5489
+        }
+      ]
+    }
+  }
+}

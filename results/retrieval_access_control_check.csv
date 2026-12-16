@@ -1,0 +1,6 @@
+method,method_label,total_cases,access_ok,leaks
+tfidf,TF-IDF (Baseline),38,35,0
+bm25,BM25 (Keyword),38,38,0
+semantic,Semantic (BGE-small + Qdrant),38,38,0
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),38,38,0
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),38,38,0

@@ -1,0 +1,5986 @@
+[
+  {
+    "question_id": "Q001",
+    "query": "What are the official working hours at the company?",
+    "relevant_doc_ids": [
+      "HR-01"
+    ],
+    "relevant_passage_ids": [
+      "HR-01-V1-S01"
+    ],
+    "relevant_response_id": "R01",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q002",
+    "query": "When am I supposed to start and end my workday?",
+    "relevant_doc_ids": [
+      "HR-01"
+    ],
+    "relevant_passage_ids": [
+      "HR-01-V1-S01"
+    ],
+    "relevant_response_id": "R01",
+    "department": "HR",
+    "query_type": "semantic_paraphrase",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q003",
+    "query": "Do we have flexible working hour options?",
+    "relevant_doc_ids": [
+      "HR-01"
+    ],
+    "relevant_passage_ids": [
+      "HR-01-V1-S01"
+    ],
+    "relevant_response_id": "R01",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q004",
+    "query": "Is there a core time when everyone must be online?",
+    "relevant_doc_ids": [
+      "HR-01"
+    ],
+    "relevant_passage_ids": [
+      "HR-01-V1-S01"
+    ],
+    "relevant_response_id": "R01",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q005",
+    "query": "How many hours am I required to work each day?",
+    "relevant_doc_ids": [
+      "HR-01"
+    ],
+    "relevant_passage_ids": [
+      "HR-01-V1-S01"
+    ],
+    "relevant_response_id": "R01",
+    "department": "HR",
+    "query_type": "semantic_paraphrase",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q006",
+    "query": "Can I shift my start time to 10 AM instead of 9:30?",
+    "relevant_doc_ids": [
+      "HR-01"
+    ],
+    "relevant_passage_ids": [
+      "HR-01-V1-S01"
+    ],
+    "relevant_response_id": "R01",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q007",
+    "query": "What's the standard office schedule for employees?",
+    "relevant_doc_ids": [
+      "HR-01"
+    ],
+    "relevant_passage_ids": [
+      "HR-01-V1-S01"
+    ],
+    "relevant_response_id": "R01",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q008",
+    "query": "Are working hours the same for every department?",
+    "relevant_doc_ids": [
+      "HR-01"
+    ],
+    "relevant_passage_ids": [
+      "HR-01-V1-S01"
+    ],
+    "relevant_response_id": "R01",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q017",
+    "query": "What is the company's remote work policy?",
+    "relevant_doc_ids": [
+      "HR-02"
+    ],
+    "relevant_passage_ids": [
+      "HR-02-V1-S01"
+    ],
+    "relevant_response_id": "R03",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q018",
+    "query": "Can I work from home permanently?",
+    "relevant_doc_ids": [
+      "HR-02"
+    ],
+    "relevant_passage_ids": [
+      "HR-02-V1-S01"
+    ],
+    "relevant_response_id": "R03",
+    "department": "HR",
+    "query_type": "semantic_paraphrase",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q019",
+    "query": "Do I need approval to work remotely for a few weeks?",
+    "relevant_doc_ids": [
+      "HR-02"
+    ],
+    "relevant_passage_ids": [
+      "HR-02-V1-S01"
+    ],
+    "relevant_response_id": "R03",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q020",
+    "query": "What equipment do I need to work from home?",
+    "relevant_doc_ids": [
+      "HR-02"
+    ],
+    "relevant_passage_ids": [
+      "HR-02-V1-S01"
+    ],
+    "relevant_response_id": "R03",
+    "department": "HR",
+    "query_type": "semantic_paraphrase",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q021",
+    "query": "Are remote employees expected to attend in-office events?",
+    "relevant_doc_ids": [
+      "HR-02"
+    ],
+    "relevant_passage_ids": [
+      "HR-02-V1-S01"
+    ],
+    "relevant_response_id": "R03",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q022",
+    "query": "Is remote work the same as work-from-home?",
+    "relevant_doc_ids": [
+      "HR-02"
+    ],
+    "relevant_passage_ids": [
+      "HR-02-V1-S01"
+    ],
+    "relevant_response_id": "R03",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q023",
+    "query": "How do I request an extended remote work period?",
+    "relevant_doc_ids": [
+      "HR-02"
+    ],
+    "relevant_passage_ids": [
+      "HR-02-V1-S01"
+    ],
+    "relevant_response_id": "R03",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q024",
+    "query": "Does remote work apply to all departments equally?",
+    "relevant_doc_ids": [
+      "HR-02"
+    ],
+    "relevant_passage_ids": [
+      "HR-02-V1-S01"
+    ],
+    "relevant_response_id": "R03",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q033",
+    "query": "What are the general office conduct expectations?",
+    "relevant_doc_ids": [
+      "HR-03"
+    ],
+    "relevant_passage_ids": [
+      "HR-03-V1-S01"
+    ],
+    "relevant_response_id": "R05",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q034",
+    "query": "Is there a code of behavior I need to follow at work?",
+    "relevant_doc_ids": [
+      "HR-03"
+    ],
+    "relevant_passage_ids": [
+      "HR-03-V1-S01"
+    ],
+    "relevant_response_id": "R05",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q035",
+    "query": "Can I take personal calls at my desk?",
+    "relevant_doc_ids": [
+      "HR-03"
+    ],
+    "relevant_passage_ids": [
+      "HR-03-V1-S01"
+    ],
+    "relevant_response_id": "R05",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q036",
+    "query": "What counts as inappropriate behavior in the office?",
+    "relevant_doc_ids": [
+      "HR-03"
+    ],
+    "relevant_passage_ids": [
+      "HR-03-V1-S01"
+    ],
+    "relevant_response_id": "R05",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q037",
+    "query": "How should I treat visitors and clients on-site?",
+    "relevant_doc_ids": [
+      "HR-03"
+    ],
+    "relevant_passage_ids": [
+      "HR-03-V1-S01"
+    ],
+    "relevant_response_id": "R05",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q038",
+    "query": "Are there rules about noise levels in the office?",
+    "relevant_doc_ids": [
+      "HR-03"
+    ],
+    "relevant_passage_ids": [
+      "HR-03-V1-S01"
+    ],
+    "relevant_response_id": "R05",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q039",
+    "query": "What happens if someone behaves unprofessionally at work?",
+    "relevant_doc_ids": [
+      "HR-03"
+    ],
+    "relevant_passage_ids": [
+      "HR-03-V1-S01"
+    ],
+    "relevant_response_id": "R05",
+    "department": "HR",
+    "query_type": "semantic_paraphrase",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q040",
+    "query": "Do office conduct rules apply during virtual meetings too?",
+    "relevant_doc_ids": [
+      "HR-03"
+    ],
+    "relevant_passage_ids": [
+      "HR-03-V1-S01"
+    ],
+    "relevant_response_id": "R05",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q065",
+    "query": "How many sick leaves am I entitled to annually?",
+    "relevant_doc_ids": [
+      "HR-04"
+    ],
+    "relevant_passage_ids": [
+      "HR-04-V2-S02"
+    ],
+    "relevant_response_id": "R09",
+    "department": "HR",
+    "query_type": "semantic_paraphrase",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q066",
+    "query": "Do I need a medical certificate for sick leave?",
+    "relevant_doc_ids": [
+      "HR-04"
+    ],
+    "relevant_passage_ids": [
+      "HR-04-V2-S02"
+    ],
+    "relevant_response_id": "R09",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q067",
+    "query": "Can I use sick leave for a family member's illness?",
+    "relevant_doc_ids": [
+      "HR-04"
+    ],
+    "relevant_passage_ids": [
+      "HR-04-V2-S02"
+    ],
+    "relevant_response_id": "R09",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q068",
+    "query": "What if I'm sick for more than 2 days in a row?",
+    "relevant_doc_ids": [
+      "HR-04"
+    ],
+    "relevant_passage_ids": [
+      "HR-04-V2-S02"
+    ],
+    "relevant_response_id": "R09",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q069",
+    "query": "How should I inform my manager if I'm sick?",
+    "relevant_doc_ids": [
+      "HR-04"
+    ],
+    "relevant_passage_ids": [
+      "HR-04-V2-S02"
+    ],
+    "relevant_response_id": "R09",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q070",
+    "query": "Does unused sick leave carry forward?",
+    "relevant_doc_ids": [
+      "HR-04"
+    ],
+    "relevant_passage_ids": [
+      "HR-04-V2-S02"
+    ],
+    "relevant_response_id": "R09",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q071",
+    "query": "Can sick leave be combined with casual leave?",
+    "relevant_doc_ids": [
+      "HR-04"
+    ],
+    "relevant_passage_ids": [
+      "HR-04-V2-S02"
+    ],
+    "relevant_response_id": "R09",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q072",
+    "query": "What support is available for long-term illness?",
+    "relevant_doc_ids": [
+      "HR-04"
+    ],
+    "relevant_passage_ids": [
+      "HR-04-V2-S02"
+    ],
+    "relevant_response_id": "R09",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q089",
+    "query": "How much paternity leave is provided to new fathers?",
+    "relevant_doc_ids": [
+      "HR-04"
+    ],
+    "relevant_passage_ids": [
+      "HR-04-V2-S05"
+    ],
+    "relevant_response_id": "R12",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q090",
+    "query": "Can paternity leave be split into multiple periods?",
+    "relevant_doc_ids": [
+      "HR-04"
+    ],
+    "relevant_passage_ids": [
+      "HR-04-V2-S05"
+    ],
+    "relevant_response_id": "R12",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q091",
+    "query": "What documents do I need for paternity leave?",
+    "relevant_doc_ids": [
+      "HR-04"
+    ],
+    "relevant_passage_ids": [
+      "HR-04-V2-S05"
+    ],
+    "relevant_response_id": "R12",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q092",
+    "query": "How soon after childbirth can I take paternity leave?",
+    "relevant_doc_ids": [
+      "HR-04"
+    ],
+    "relevant_passage_ids": [
+      "HR-04-V2-S05"
+    ],
+    "relevant_response_id": "R12",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q093",
+    "query": "Is paternity leave paid in full?",
+    "relevant_doc_ids": [
+      "HR-04"
+    ],
+    "relevant_passage_ids": [
+      "HR-04-V2-S05"
+    ],
+    "relevant_response_id": "R12",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q094",
+    "query": "Do I need advance notice for paternity leave?",
+    "relevant_doc_ids": [
+      "HR-04"
+    ],
+    "relevant_passage_ids": [
+      "HR-04-V2-S05"
+    ],
+    "relevant_response_id": "R12",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q095",
+    "query": "Does paternity leave apply to adoptive fathers?",
+    "relevant_doc_ids": [
+      "HR-04"
+    ],
+    "relevant_passage_ids": [
+      "HR-04-V2-S05"
+    ],
+    "relevant_response_id": "R12",
+    "department": "HR",
+    "query_type": "semantic_paraphrase",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q096",
+    "query": "Is paternity leave separate from my casual leave balance?",
+    "relevant_doc_ids": [
+      "HR-04"
+    ],
+    "relevant_passage_ids": [
+      "HR-04-V2-S05"
+    ],
+    "relevant_response_id": "R12",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q121",
+    "query": "When is salary credited each month?",
+    "relevant_doc_ids": [
+      "FIN-01"
+    ],
+    "relevant_passage_ids": [
+      "FIN-01-V1-S01"
+    ],
+    "relevant_response_id": "R16",
+    "department": "Finance",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q122",
+    "query": "What is the company's pay cycle?",
+    "relevant_doc_ids": [
+      "FIN-01"
+    ],
+    "relevant_passage_ids": [
+      "FIN-01-V1-S01"
+    ],
+    "relevant_response_id": "R16",
+    "department": "Finance",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q123",
+    "query": "What happens if payday falls on a weekend?",
+    "relevant_doc_ids": [
+      "FIN-01"
+    ],
+    "relevant_passage_ids": [
+      "FIN-01-V1-S01"
+    ],
+    "relevant_response_id": "R16",
+    "department": "Finance",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q124",
+    "query": "How do I update my bank details for salary?",
+    "relevant_doc_ids": [
+      "FIN-01"
+    ],
+    "relevant_passage_ids": [
+      "FIN-01-V1-S01"
+    ],
+    "relevant_response_id": "R16",
+    "department": "Finance",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q125",
+    "query": "Who do I contact for salary discrepancies?",
+    "relevant_doc_ids": [
+      "FIN-01"
+    ],
+    "relevant_passage_ids": [
+      "FIN-01-V1-S01"
+    ],
+    "relevant_response_id": "R16",
+    "department": "Finance",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q126",
+    "query": "Is salary paid weekly or monthly?",
+    "relevant_doc_ids": [
+      "FIN-01"
+    ],
+    "relevant_passage_ids": [
+      "FIN-01-V1-S01"
+    ],
+    "relevant_response_id": "R16",
+    "department": "Finance",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q127",
+    "query": "How soon should I report a payroll error?",
+    "relevant_doc_ids": [
+      "FIN-01"
+    ],
+    "relevant_passage_ids": [
+      "FIN-01-V1-S01"
+    ],
+    "relevant_response_id": "R16",
+    "department": "Finance",
+    "query_type": "semantic_paraphrase",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q128",
+    "query": "Does the pay period start from the 1st of the month?",
+    "relevant_doc_ids": [
+      "FIN-01"
+    ],
+    "relevant_passage_ids": [
+      "FIN-01-V1-S01"
+    ],
+    "relevant_response_id": "R16",
+    "department": "Finance",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q145",
+    "query": "When are annual bonuses paid out?",
+    "relevant_doc_ids": [
+      "FIN-02"
+    ],
+    "relevant_passage_ids": [
+      "FIN-02-V1-S01"
+    ],
+    "relevant_response_id": "R19",
+    "department": "Finance",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q146",
+    "query": "How is my bonus amount calculated?",
+    "relevant_doc_ids": [
+      "FIN-02"
+    ],
+    "relevant_passage_ids": [
+      "FIN-02-V1-S01"
+    ],
+    "relevant_response_id": "R19",
+    "department": "Finance",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q147",
+    "query": "Am I eligible for a bonus if I joined recently?",
+    "relevant_doc_ids": [
+      "FIN-02"
+    ],
+    "relevant_passage_ids": [
+      "FIN-02-V1-S01"
+    ],
+    "relevant_response_id": "R19",
+    "department": "Finance",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q148",
+    "query": "Do bonuses depend on individual or company performance?",
+    "relevant_doc_ids": [
+      "FIN-02"
+    ],
+    "relevant_passage_ids": [
+      "FIN-02-V1-S01"
+    ],
+    "relevant_response_id": "R19",
+    "department": "Finance",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q149",
+    "query": "Is the bonus taxable?",
+    "relevant_doc_ids": [
+      "FIN-02"
+    ],
+    "relevant_passage_ids": [
+      "FIN-02-V1-S01"
+    ],
+    "relevant_response_id": "R19",
+    "department": "Finance",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q150",
+    "query": "What's the typical bonus percentage range?",
+    "relevant_doc_ids": [
+      "FIN-02"
+    ],
+    "relevant_passage_ids": [
+      "FIN-02-V1-S01"
+    ],
+    "relevant_response_id": "R19",
+    "department": "Finance",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q151",
+    "query": "Do I need to be employed on the payout date to receive a bonus?",
+    "relevant_doc_ids": [
+      "FIN-02"
+    ],
+    "relevant_passage_ids": [
+      "FIN-02-V1-S01"
+    ],
+    "relevant_response_id": "R19",
+    "department": "Finance",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q152",
+    "query": "Who decides my bonus target for the year?",
+    "relevant_doc_ids": [
+      "FIN-02"
+    ],
+    "relevant_passage_ids": [
+      "FIN-02-V1-S01"
+    ],
+    "relevant_response_id": "R19",
+    "department": "Finance",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q177",
+    "query": "What does the company's health insurance cover?",
+    "relevant_doc_ids": [
+      "HR-10"
+    ],
+    "relevant_passage_ids": [
+      "HR-10-V1-S01"
+    ],
+    "relevant_response_id": "R23",
+    "department": "HR",
+    "query_type": "semantic_paraphrase",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q178",
+    "query": "Can I add my parents to my health insurance?",
+    "relevant_doc_ids": [
+      "HR-10"
+    ],
+    "relevant_passage_ids": [
+      "HR-10-V1-S01"
+    ],
+    "relevant_response_id": "R23",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q179",
+    "query": "How do I enroll my spouse for insurance coverage?",
+    "relevant_doc_ids": [
+      "HR-10"
+    ],
+    "relevant_passage_ids": [
+      "HR-10-V1-S01"
+    ],
+    "relevant_response_id": "R23",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q180",
+    "query": "Is health insurance cashless at all hospitals?",
+    "relevant_doc_ids": [
+      "HR-10"
+    ],
+    "relevant_passage_ids": [
+      "HR-10-V1-S01"
+    ],
+    "relevant_response_id": "R23",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q181",
+    "query": "What's the sum insured under the group policy?",
+    "relevant_doc_ids": [
+      "HR-10"
+    ],
+    "relevant_passage_ids": [
+      "HR-10-V1-S01"
+    ],
+    "relevant_response_id": "R23",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q182",
+    "query": "How soon after joining can I add dependents?",
+    "relevant_doc_ids": [
+      "HR-10"
+    ],
+    "relevant_passage_ids": [
+      "HR-10-V1-S01"
+    ],
+    "relevant_response_id": "R23",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q183",
+    "query": "Can I upgrade my health insurance coverage?",
+    "relevant_doc_ids": [
+      "HR-10"
+    ],
+    "relevant_passage_ids": [
+      "HR-10-V1-S01"
+    ],
+    "relevant_response_id": "R23",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q184",
+    "query": "Who do I contact for help with an insurance claim?",
+    "relevant_doc_ids": [
+      "HR-10"
+    ],
+    "relevant_passage_ids": [
+      "HR-10-V1-S01"
+    ],
+    "relevant_response_id": "R23",
+    "department": "HR",
+    "query_type": "semantic_paraphrase",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q185",
+    "query": "Is dental care covered under my health benefits?",
+    "relevant_doc_ids": [
+      "HR-10"
+    ],
+    "relevant_passage_ids": [
+      "HR-10-V1-S02"
+    ],
+    "relevant_response_id": "R24",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q186",
+    "query": "What dental procedures are included in the coverage?",
+    "relevant_doc_ids": [
+      "HR-10"
+    ],
+    "relevant_passage_ids": [
+      "HR-10-V1-S02"
+    ],
+    "relevant_response_id": "R24",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q187",
+    "query": "Is there an annual limit for dental claims?",
+    "relevant_doc_ids": [
+      "HR-10"
+    ],
+    "relevant_passage_ids": [
+      "HR-10-V1-S02"
+    ],
+    "relevant_response_id": "R24",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q188",
+    "query": "Can I get cashless dental treatment?",
+    "relevant_doc_ids": [
+      "HR-10"
+    ],
+    "relevant_passage_ids": [
+      "HR-10-V1-S02"
+    ],
+    "relevant_response_id": "R24",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q189",
+    "query": "Does dental coverage include my family members?",
+    "relevant_doc_ids": [
+      "HR-10"
+    ],
+    "relevant_passage_ids": [
+      "HR-10-V1-S02"
+    ],
+    "relevant_response_id": "R24",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q190",
+    "query": "How do I claim reimbursement for a dental procedure?",
+    "relevant_doc_ids": [
+      "HR-10"
+    ],
+    "relevant_passage_ids": [
+      "HR-10-V1-S02"
+    ],
+    "relevant_response_id": "R24",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q191",
+    "query": "Are orthodontic treatments covered?",
+    "relevant_doc_ids": [
+      "HR-10"
+    ],
+    "relevant_passage_ids": [
+      "HR-10-V1-S02"
+    ],
+    "relevant_response_id": "R24",
+    "department": "HR",
+    "query_type": "semantic_paraphrase",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q192",
+    "query": "Do I need pre-authorization for major dental work?",
+    "relevant_doc_ids": [
+      "HR-10"
+    ],
+    "relevant_passage_ids": [
+      "HR-10-V1-S02"
+    ],
+    "relevant_response_id": "R24",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q225",
+    "query": "What does the interview process look like at the company?",
+    "relevant_doc_ids": [
+      "HR-06"
+    ],
+    "relevant_passage_ids": [
+      "HR-06-V1-S01"
+    ],
+    "relevant_response_id": "R29",
+    "department": "HR",
+    "query_type": "semantic_paraphrase",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q226",
+    "query": "How many interview rounds should I expect?",
+    "relevant_doc_ids": [
+      "HR-06"
+    ],
+    "relevant_passage_ids": [
+      "HR-06-V1-S01"
+    ],
+    "relevant_response_id": "R29",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q227",
+    "query": "How long does the hiring process usually take?",
+    "relevant_doc_ids": [
+      "HR-06"
+    ],
+    "relevant_passage_ids": [
+      "HR-06-V1-S01"
+    ],
+    "relevant_response_id": "R29",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q228",
+    "query": "Is there a coding test for technical roles?",
+    "relevant_doc_ids": [
+      "HR-06"
+    ],
+    "relevant_passage_ids": [
+      "HR-06-V1-S01"
+    ],
+    "relevant_response_id": "R29",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q229",
+    "query": "Who conducts the final interview round?",
+    "relevant_doc_ids": [
+      "HR-06"
+    ],
+    "relevant_passage_ids": [
+      "HR-06-V1-S01"
+    ],
+    "relevant_response_id": "R29",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q230",
+    "query": "Will I get feedback after each interview stage?",
+    "relevant_doc_ids": [
+      "HR-06"
+    ],
+    "relevant_passage_ids": [
+      "HR-06-V1-S01"
+    ],
+    "relevant_response_id": "R29",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q231",
+    "query": "Does the interview process vary by role level?",
+    "relevant_doc_ids": [
+      "HR-06"
+    ],
+    "relevant_passage_ids": [
+      "HR-06-V1-S01"
+    ],
+    "relevant_response_id": "R29",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q232",
+    "query": "How soon after applying will I hear back?",
+    "relevant_doc_ids": [
+      "HR-06"
+    ],
+    "relevant_passage_ids": [
+      "HR-06-V1-S01"
+    ],
+    "relevant_response_id": "R29",
+    "department": "HR",
+    "query_type": "semantic_paraphrase",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q257",
+    "query": "How long is the probation period for new employees?",
+    "relevant_doc_ids": [
+      "HR-05"
+    ],
+    "relevant_passage_ids": [
+      "HR-05-V1-S02"
+    ],
+    "relevant_response_id": "R33",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q258",
+    "query": "What benefits am I eligible for during probation?",
+    "relevant_doc_ids": [
+      "HR-05"
+    ],
+    "relevant_passage_ids": [
+      "HR-05-V1-S02"
+    ],
+    "relevant_response_id": "R33",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q259",
+    "query": "When will my probation review happen?",
+    "relevant_doc_ids": [
+      "HR-05"
+    ],
+    "relevant_passage_ids": [
+      "HR-05-V1-S02"
+    ],
+    "relevant_response_id": "R33",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q260",
+    "query": "Can my probation period be extended?",
+    "relevant_doc_ids": [
+      "HR-05"
+    ],
+    "relevant_passage_ids": [
+      "HR-05-V1-S02"
+    ],
+    "relevant_response_id": "R33",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q261",
+    "query": "What happens if I don't pass probation?",
+    "relevant_doc_ids": [
+      "HR-05"
+    ],
+    "relevant_passage_ids": [
+      "HR-05-V1-S02"
+    ],
+    "relevant_response_id": "R33",
+    "department": "HR",
+    "query_type": "semantic_paraphrase",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q262",
+    "query": "Is the notice required to resign different while I'm on probation?",
+    "relevant_doc_ids": [
+      "HR-05"
+    ],
+    "relevant_passage_ids": [
+      "HR-05-V1-S02"
+    ],
+    "relevant_response_id": "R33",
+    "department": "HR",
+    "query_type": "semantic_paraphrase",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q263",
+    "query": "Will I get a confirmation letter after probation?",
+    "relevant_doc_ids": [
+      "HR-05"
+    ],
+    "relevant_passage_ids": [
+      "HR-05-V1-S02"
+    ],
+    "relevant_response_id": "R33",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q264",
+    "query": "Are bonuses applicable during the probation period?",
+    "relevant_doc_ids": [
+      "HR-05"
+    ],
+    "relevant_passage_ids": [
+      "HR-05-V1-S02"
+    ],
+    "relevant_response_id": "R33",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q273",
+    "query": "How often are performance reviews conducted?",
+    "relevant_doc_ids": [
+      "HR-07"
+    ],
+    "relevant_passage_ids": [
+      "HR-07-V1-S01"
+    ],
+    "relevant_response_id": "R35",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q274",
+    "query": "What does the performance review process involve?",
+    "relevant_doc_ids": [
+      "HR-07"
+    ],
+    "relevant_passage_ids": [
+      "HR-07-V1-S01"
+    ],
+    "relevant_response_id": "R35",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q275",
+    "query": "Do performance reviews include peer feedback?",
+    "relevant_doc_ids": [
+      "HR-07"
+    ],
+    "relevant_passage_ids": [
+      "HR-07-V1-S01"
+    ],
+    "relevant_response_id": "R35",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q276",
+    "query": "How are performance ratings determined?",
+    "relevant_doc_ids": [
+      "HR-07"
+    ],
+    "relevant_passage_ids": [
+      "HR-07-V1-S01"
+    ],
+    "relevant_response_id": "R35",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q277",
+    "query": "Do performance reviews affect my salary or bonus?",
+    "relevant_doc_ids": [
+      "HR-07"
+    ],
+    "relevant_passage_ids": [
+      "HR-07-V1-S01"
+    ],
+    "relevant_response_id": "R35",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q278",
+    "query": "How should I prepare for my performance review?",
+    "relevant_doc_ids": [
+      "HR-07"
+    ],
+    "relevant_passage_ids": [
+      "HR-07-V1-S01"
+    ],
+    "relevant_response_id": "R35",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q279",
+    "query": "Is self-assessment part of the review process?",
+    "relevant_doc_ids": [
+      "HR-07"
+    ],
+    "relevant_passage_ids": [
+      "HR-07-V1-S01"
+    ],
+    "relevant_response_id": "R35",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q280",
+    "query": "When are the review cycles scheduled each year?",
+    "relevant_doc_ids": [
+      "HR-07"
+    ],
+    "relevant_passage_ids": [
+      "HR-07-V1-S01"
+    ],
+    "relevant_response_id": "R35",
+    "department": "HR",
+    "query_type": "semantic_paraphrase",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q297",
+    "query": "When do salary revisions happen each year?",
+    "relevant_doc_ids": [
+      "HR-08"
+    ],
+    "relevant_passage_ids": [
+      "HR-08-V1-S01"
+    ],
+    "relevant_response_id": "R38",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q298",
+    "query": "How is my salary increment percentage decided?",
+    "relevant_doc_ids": [
+      "HR-08"
+    ],
+    "relevant_passage_ids": [
+      "HR-08-V1-S01"
+    ],
+    "relevant_response_id": "R38",
+    "department": "HR",
+    "query_type": "semantic_paraphrase",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q299",
+    "query": "Can I get a salary revision outside the annual cycle?",
+    "relevant_doc_ids": [
+      "HR-08"
+    ],
+    "relevant_passage_ids": [
+      "HR-08-V1-S01"
+    ],
+    "relevant_response_id": "R38",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q300",
+    "query": "Is salary revision linked to my performance rating?",
+    "relevant_doc_ids": [
+      "HR-08"
+    ],
+    "relevant_passage_ids": [
+      "HR-08-V1-S01"
+    ],
+    "relevant_response_id": "R38",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q301",
+    "query": "How will I be notified of my new salary?",
+    "relevant_doc_ids": [
+      "HR-08"
+    ],
+    "relevant_passage_ids": [
+      "HR-08-V1-S01"
+    ],
+    "relevant_response_id": "R38",
+    "department": "HR",
+    "query_type": "semantic_paraphrase",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q302",
+    "query": "Does company performance affect my increment?",
+    "relevant_doc_ids": [
+      "HR-08"
+    ],
+    "relevant_passage_ids": [
+      "HR-08-V1-S01"
+    ],
+    "relevant_response_id": "R38",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q303",
+    "query": "When does a revised salary become effective?",
+    "relevant_doc_ids": [
+      "HR-08"
+    ],
+    "relevant_passage_ids": [
+      "HR-08-V1-S01"
+    ],
+    "relevant_response_id": "R38",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q304",
+    "query": "Are salary revisions guaranteed every year?",
+    "relevant_doc_ids": [
+      "HR-08"
+    ],
+    "relevant_passage_ids": [
+      "HR-08-V1-S01"
+    ],
+    "relevant_response_id": "R38",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q321",
+    "query": "Does the company reimburse professional certifications?",
+    "relevant_doc_ids": [
+      "HR-09"
+    ],
+    "relevant_passage_ids": [
+      "HR-09-V1-S02"
+    ],
+    "relevant_response_id": "R41",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q322",
+    "query": "What certifications are eligible for reimbursement?",
+    "relevant_doc_ids": [
+      "HR-09"
+    ],
+    "relevant_passage_ids": [
+      "HR-09-V1-S02"
+    ],
+    "relevant_response_id": "R41",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q323",
+    "query": "How much can I claim for a certification?",
+    "relevant_doc_ids": [
+      "HR-09"
+    ],
+    "relevant_passage_ids": [
+      "HR-09-V1-S02"
+    ],
+    "relevant_response_id": "R41",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q324",
+    "query": "Do I need approval before pursuing a certification?",
+    "relevant_doc_ids": [
+      "HR-09"
+    ],
+    "relevant_passage_ids": [
+      "HR-09-V1-S02"
+    ],
+    "relevant_response_id": "R41",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q325",
+    "query": "Is there a service commitment after certification reimbursement?",
+    "relevant_doc_ids": [
+      "HR-09"
+    ],
+    "relevant_passage_ids": [
+      "HR-09-V1-S02"
+    ],
+    "relevant_response_id": "R41",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q326",
+    "query": "How do I submit my certification reimbursement claim?",
+    "relevant_doc_ids": [
+      "HR-09"
+    ],
+    "relevant_passage_ids": [
+      "HR-09-V1-S02"
+    ],
+    "relevant_response_id": "R41",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q327",
+    "query": "What happens if I leave the company after certification?",
+    "relevant_doc_ids": [
+      "HR-09"
+    ],
+    "relevant_passage_ids": [
+      "HR-09-V1-S02"
+    ],
+    "relevant_response_id": "R41",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q328",
+    "query": "Are cloud certifications covered under this policy?",
+    "relevant_doc_ids": [
+      "HR-09"
+    ],
+    "relevant_passage_ids": [
+      "HR-09-V1-S02"
+    ],
+    "relevant_response_id": "R41",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q345",
+    "query": "How do I book travel for a business trip?",
+    "relevant_doc_ids": [
+      "FIN-03"
+    ],
+    "relevant_passage_ids": [
+      "FIN-03-V2-S02"
+    ],
+    "relevant_response_id": "R44",
+    "department": "Finance",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q346",
+    "query": "Do I need approval before booking business travel?",
+    "relevant_doc_ids": [
+      "FIN-03"
+    ],
+    "relevant_passage_ids": [
+      "FIN-03-V2-S02"
+    ],
+    "relevant_response_id": "R44",
+    "department": "Finance",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q347",
+    "query": "How far in advance should I book my trip?",
+    "relevant_doc_ids": [
+      "FIN-03"
+    ],
+    "relevant_passage_ids": [
+      "FIN-03-V2-S02"
+    ],
+    "relevant_response_id": "R44",
+    "department": "Finance",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q348",
+    "query": "Does travel class depend on my job level?",
+    "relevant_doc_ids": [
+      "FIN-03"
+    ],
+    "relevant_passage_ids": [
+      "FIN-03-V2-S02"
+    ],
+    "relevant_response_id": "R44",
+    "department": "Finance",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q349",
+    "query": "Is travel insurance provided for business trips?",
+    "relevant_doc_ids": [
+      "FIN-03"
+    ],
+    "relevant_passage_ids": [
+      "FIN-03-V2-S02"
+    ],
+    "relevant_response_id": "R44",
+    "department": "Finance",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q350",
+    "query": "Does the company help with visa arrangements?",
+    "relevant_doc_ids": [
+      "FIN-03"
+    ],
+    "relevant_passage_ids": [
+      "FIN-03-V2-S02"
+    ],
+    "relevant_response_id": "R44",
+    "department": "Finance",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q351",
+    "query": "Can I book travel outside the corporate portal?",
+    "relevant_doc_ids": [
+      "FIN-03"
+    ],
+    "relevant_passage_ids": [
+      "FIN-03-V2-S02"
+    ],
+    "relevant_response_id": "R44",
+    "department": "Finance",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q352",
+    "query": "What information do I need to submit for travel approval?",
+    "relevant_doc_ids": [
+      "FIN-03"
+    ],
+    "relevant_passage_ids": [
+      "FIN-03-V2-S02"
+    ],
+    "relevant_response_id": "R44",
+    "department": "Finance",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q353",
+    "query": "How do I submit expense claims after a business trip?",
+    "relevant_doc_ids": [
+      "FIN-03"
+    ],
+    "relevant_passage_ids": [
+      "FIN-03-V2-S03"
+    ],
+    "relevant_response_id": "R45",
+    "department": "Finance",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q354",
+    "query": "What's the deadline for filing travel expense claims?",
+    "relevant_doc_ids": [
+      "FIN-03"
+    ],
+    "relevant_passage_ids": [
+      "FIN-03-V2-S03"
+    ],
+    "relevant_response_id": "R45",
+    "department": "Finance",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q355",
+    "query": "Do I need receipts for every expense?",
+    "relevant_doc_ids": [
+      "FIN-03"
+    ],
+    "relevant_passage_ids": [
+      "FIN-03-V2-S03"
+    ],
+    "relevant_response_id": "R45",
+    "department": "Finance",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q356",
+    "query": "Is there a daily meal allowance for travel?",
+    "relevant_doc_ids": [
+      "FIN-03"
+    ],
+    "relevant_passage_ids": [
+      "FIN-03-V2-S03"
+    ],
+    "relevant_response_id": "R45",
+    "department": "Finance",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q357",
+    "query": "How long does expense reimbursement take?",
+    "relevant_doc_ids": [
+      "FIN-03"
+    ],
+    "relevant_passage_ids": [
+      "FIN-03-V2-S03"
+    ],
+    "relevant_response_id": "R45",
+    "department": "Finance",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q358",
+    "query": "Can personal expenses be included in a travel claim?",
+    "relevant_doc_ids": [
+      "FIN-03"
+    ],
+    "relevant_passage_ids": [
+      "FIN-03-V2-S03"
+    ],
+    "relevant_response_id": "R45",
+    "department": "Finance",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q359",
+    "query": "Who reviews my expense claims before reimbursement?",
+    "relevant_doc_ids": [
+      "FIN-03"
+    ],
+    "relevant_passage_ids": [
+      "FIN-03-V2-S03"
+    ],
+    "relevant_response_id": "R45",
+    "department": "Finance",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q360",
+    "query": "What happens if I lose a receipt during travel?",
+    "relevant_doc_ids": [
+      "FIN-03"
+    ],
+    "relevant_passage_ids": [
+      "FIN-03-V2-S03"
+    ],
+    "relevant_response_id": "R45",
+    "department": "Finance",
+    "query_type": "semantic_paraphrase",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q385",
+    "query": "Can I use my company laptop for personal tasks?",
+    "relevant_doc_ids": [
+      "IT-01"
+    ],
+    "relevant_passage_ids": [
+      "IT-01-V1-S02"
+    ],
+    "relevant_response_id": "R49",
+    "department": "IT",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q386",
+    "query": "What software am I allowed to install on my work laptop?",
+    "relevant_doc_ids": [
+      "IT-01"
+    ],
+    "relevant_passage_ids": [
+      "IT-01-V1-S02"
+    ],
+    "relevant_response_id": "R49",
+    "department": "IT",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q387",
+    "query": "What should I do if I lose my company device?",
+    "relevant_doc_ids": [
+      "IT-01"
+    ],
+    "relevant_passage_ids": [
+      "IT-01-V1-S02"
+    ],
+    "relevant_response_id": "R49",
+    "department": "IT",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q388",
+    "query": "Do personal devices need to be registered for work use?",
+    "relevant_doc_ids": [
+      "IT-01"
+    ],
+    "relevant_passage_ids": [
+      "IT-01-V1-S02"
+    ],
+    "relevant_response_id": "R49",
+    "department": "IT",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q389",
+    "query": "Is antivirus software mandatory on company devices?",
+    "relevant_doc_ids": [
+      "IT-01"
+    ],
+    "relevant_passage_ids": [
+      "IT-01-V1-S02"
+    ],
+    "relevant_response_id": "R49",
+    "department": "IT",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q390",
+    "query": "Can I access any website on my work laptop?",
+    "relevant_doc_ids": [
+      "IT-01"
+    ],
+    "relevant_passage_ids": [
+      "IT-01-V1-S02"
+    ],
+    "relevant_response_id": "R49",
+    "department": "IT",
+    "query_type": "semantic_paraphrase",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q391",
+    "query": "What happens if my device is stolen?",
+    "relevant_doc_ids": [
+      "IT-01"
+    ],
+    "relevant_passage_ids": [
+      "IT-01-V1-S02"
+    ],
+    "relevant_response_id": "R49",
+    "department": "IT",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q392",
+    "query": "Does IT manage security software remotely?",
+    "relevant_doc_ids": [
+      "IT-01"
+    ],
+    "relevant_passage_ids": [
+      "IT-01-V1-S02"
+    ],
+    "relevant_response_id": "R49",
+    "department": "IT",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q393",
+    "query": "What are my responsibilities for protecting company data?",
+    "relevant_doc_ids": [
+      "POL-01"
+    ],
+    "relevant_passage_ids": [
+      "POL-01-V1-S01"
+    ],
+    "relevant_response_id": "R50",
+    "department": "Company Policies",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q394",
+    "query": "Can I store work files on personal cloud storage?",
+    "relevant_doc_ids": [
+      "POL-01"
+    ],
+    "relevant_passage_ids": [
+      "POL-01-V1-S01"
+    ],
+    "relevant_response_id": "R50",
+    "department": "Company Policies",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q395",
+    "query": "How do I report a data breach?",
+    "relevant_doc_ids": [
+      "POL-01"
+    ],
+    "relevant_passage_ids": [
+      "POL-01-V1-S01"
+    ],
+    "relevant_response_id": "R50",
+    "department": "Company Policies",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q396",
+    "query": "Is data security training mandatory?",
+    "relevant_doc_ids": [
+      "POL-01"
+    ],
+    "relevant_passage_ids": [
+      "POL-01-V1-S01"
+    ],
+    "relevant_response_id": "R50",
+    "department": "Company Policies",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q397",
+    "query": "Can I share confidential files over personal email?",
+    "relevant_doc_ids": [
+      "POL-01"
+    ],
+    "relevant_passage_ids": [
+      "POL-01-V1-S01"
+    ],
+    "relevant_response_id": "R50",
+    "department": "Company Policies",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q398",
+    "query": "What does 'least privilege' access mean?",
+    "relevant_doc_ids": [
+      "POL-01"
+    ],
+    "relevant_passage_ids": [
+      "POL-01-V1-S01"
+    ],
+    "relevant_response_id": "R50",
+    "department": "Company Policies",
+    "query_type": "semantic_paraphrase",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q399",
+    "query": "How quickly must I report a suspected data breach?",
+    "relevant_doc_ids": [
+      "POL-01"
+    ],
+    "relevant_passage_ids": [
+      "POL-01-V1-S01"
+    ],
+    "relevant_response_id": "R50",
+    "department": "Company Policies",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q400",
+    "query": "Are USB drives allowed for storing sensitive data?",
+    "relevant_doc_ids": [
+      "POL-01"
+    ],
+    "relevant_passage_ids": [
+      "POL-01-V1-S01"
+    ],
+    "relevant_response_id": "R50",
+    "department": "Company Policies",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q425",
+    "query": "How do I report workplace harassment?",
+    "relevant_doc_ids": [
+      "HR-11"
+    ],
+    "relevant_passage_ids": [
+      "HR-11-V1-S02"
+    ],
+    "relevant_response_id": "R54",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q426",
+    "query": "Does the company have an Internal Committee for harassment cases?",
+    "relevant_doc_ids": [
+      "HR-11"
+    ],
+    "relevant_passage_ids": [
+      "HR-11-V1-S02"
+    ],
+    "relevant_response_id": "R54",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q427",
+    "query": "Is harassment reporting confidential?",
+    "relevant_doc_ids": [
+      "HR-11"
+    ],
+    "relevant_passage_ids": [
+      "HR-11-V1-S02"
+    ],
+    "relevant_response_id": "R54",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q428",
+    "query": "What happens if a harassment complaint is proven true?",
+    "relevant_doc_ids": [
+      "HR-11"
+    ],
+    "relevant_passage_ids": [
+      "HR-11-V1-S02"
+    ],
+    "relevant_response_id": "R54",
+    "department": "HR",
+    "query_type": "semantic_paraphrase",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q429",
+    "query": "Am I protected from retaliation if I report harassment?",
+    "relevant_doc_ids": [
+      "HR-11"
+    ],
+    "relevant_passage_ids": [
+      "HR-11-V1-S02"
+    ],
+    "relevant_response_id": "R54",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q430",
+    "query": "Is anti-harassment training mandatory?",
+    "relevant_doc_ids": [
+      "HR-11"
+    ],
+    "relevant_passage_ids": [
+      "HR-11-V1-S02"
+    ],
+    "relevant_response_id": "R54",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q431",
+    "query": "How long does a harassment investigation take?",
+    "relevant_doc_ids": [
+      "HR-11"
+    ],
+    "relevant_passage_ids": [
+      "HR-11-V1-S02"
+    ],
+    "relevant_response_id": "R54",
+    "department": "HR",
+    "query_type": "semantic_paraphrase",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q432",
+    "query": "Does the harassment policy cover discrimination too?",
+    "relevant_doc_ids": [
+      "HR-11"
+    ],
+    "relevant_passage_ids": [
+      "HR-11-V1-S02"
+    ],
+    "relevant_response_id": "R54",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q489",
+    "query": "How do I get my experience letter after leaving?",
+    "relevant_doc_ids": [
+      "HR-12"
+    ],
+    "relevant_passage_ids": [
+      "HR-12-V2-S05"
+    ],
+    "relevant_response_id": "R62",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q490",
+    "query": "How long does it take to receive an experience letter?",
+    "relevant_doc_ids": [
+      "HR-12"
+    ],
+    "relevant_passage_ids": [
+      "HR-12-V2-S05"
+    ],
+    "relevant_response_id": "R62",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q491",
+    "query": "Can I request a customized experience letter?",
+    "relevant_doc_ids": [
+      "HR-12"
+    ],
+    "relevant_passage_ids": [
+      "HR-12-V2-S05"
+    ],
+    "relevant_response_id": "R62",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q492",
+    "query": "Where can I download my experience letter?",
+    "relevant_doc_ids": [
+      "HR-12"
+    ],
+    "relevant_passage_ids": [
+      "HR-12-V2-S05"
+    ],
+    "relevant_response_id": "R62",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q493",
+    "query": "Can I get a duplicate experience letter years after leaving?",
+    "relevant_doc_ids": [
+      "HR-12"
+    ],
+    "relevant_passage_ids": [
+      "HR-12-V2-S05"
+    ],
+    "relevant_response_id": "R62",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q494",
+    "query": "Does the experience letter include my job responsibilities?",
+    "relevant_doc_ids": [
+      "HR-12"
+    ],
+    "relevant_passage_ids": [
+      "HR-12-V2-S05"
+    ],
+    "relevant_response_id": "R62",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q495",
+    "query": "Is the experience letter issued automatically after exit?",
+    "relevant_doc_ids": [
+      "HR-12"
+    ],
+    "relevant_passage_ids": [
+      "HR-12-V2-S05"
+    ],
+    "relevant_response_id": "R62",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q496",
+    "query": "Who do I contact for experience letter requests?",
+    "relevant_doc_ids": [
+      "HR-12"
+    ],
+    "relevant_passage_ids": [
+      "HR-12-V2-S05"
+    ],
+    "relevant_response_id": "R62",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q497",
+    "query": "What is a relieving letter and when do I get it?",
+    "relevant_doc_ids": [
+      "HR-12"
+    ],
+    "relevant_passage_ids": [
+      "HR-12-V2-S06"
+    ],
+    "relevant_response_id": "R63",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q498",
+    "query": "Is the relieving letter different from the experience letter?",
+    "relevant_doc_ids": [
+      "HR-12"
+    ],
+    "relevant_passage_ids": [
+      "HR-12-V2-S06"
+    ],
+    "relevant_response_id": "R63",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q499",
+    "query": "What could delay my relieving letter?",
+    "relevant_doc_ids": [
+      "HR-12"
+    ],
+    "relevant_passage_ids": [
+      "HR-12-V2-S06"
+    ],
+    "relevant_response_id": "R63",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q500",
+    "query": "Do I need to return my laptop before getting a relieving letter?",
+    "relevant_doc_ids": [
+      "HR-12"
+    ],
+    "relevant_passage_ids": [
+      "HR-12-V2-S06"
+    ],
+    "relevant_response_id": "R63",
+    "department": "HR",
+    "query_type": "semantic_paraphrase",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q501",
+    "query": "Where can I download my relieving letter?",
+    "relevant_doc_ids": [
+      "HR-12"
+    ],
+    "relevant_passage_ids": [
+      "HR-12-V2-S06"
+    ],
+    "relevant_response_id": "R63",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q502",
+    "query": "Will my new employer ask for a relieving letter?",
+    "relevant_doc_ids": [
+      "HR-12"
+    ],
+    "relevant_passage_ids": [
+      "HR-12-V2-S06"
+    ],
+    "relevant_response_id": "R63",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q503",
+    "query": "How soon after my last day will I get the relieving letter?",
+    "relevant_doc_ids": [
+      "HR-12"
+    ],
+    "relevant_passage_ids": [
+      "HR-12-V2-S06"
+    ],
+    "relevant_response_id": "R63",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q504",
+    "query": "Who confirms handover completion for the relieving letter?",
+    "relevant_doc_ids": [
+      "HR-12"
+    ],
+    "relevant_passage_ids": [
+      "HR-12-V2-S06"
+    ],
+    "relevant_response_id": "R63",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q505",
+    "query": "How many days of paid leave am I entitled to per year?",
+    "relevant_doc_ids": [
+      "HR-04"
+    ],
+    "relevant_passage_ids": [
+      "HR-04-V2-S09"
+    ],
+    "relevant_response_id": "R64",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q506",
+    "query": "What is the total paid leave I get in a year?",
+    "relevant_doc_ids": [
+      "HR-04"
+    ],
+    "relevant_passage_ids": [
+      "HR-04-V2-S09"
+    ],
+    "relevant_response_id": "R64",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q507",
+    "query": "How many vacation days do I get annually?",
+    "relevant_doc_ids": [
+      "HR-04"
+    ],
+    "relevant_passage_ids": [
+      "HR-04-V2-S09"
+    ],
+    "relevant_response_id": "R64",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q508",
+    "query": "What's my total annual leave allowance?",
+    "relevant_doc_ids": [
+      "HR-04"
+    ],
+    "relevant_passage_ids": [
+      "HR-04-V2-S09"
+    ],
+    "relevant_response_id": "R64",
+    "department": "HR",
+    "query_type": "semantic_paraphrase",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q509",
+    "query": "How many total leave days does the company provide?",
+    "relevant_doc_ids": [
+      "HR-04"
+    ],
+    "relevant_passage_ids": [
+      "HR-04-V2-S09"
+    ],
+    "relevant_response_id": "R64",
+    "department": "HR",
+    "query_type": "semantic_paraphrase",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q510",
+    "query": "Can you break down all the paid leave types I have?",
+    "relevant_doc_ids": [
+      "HR-04"
+    ],
+    "relevant_passage_ids": [
+      "HR-04-V2-S09"
+    ],
+    "relevant_response_id": "R64",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q511",
+    "query": "What paid time off am I entitled to as a full-time employee?",
+    "relevant_doc_ids": [
+      "HR-04"
+    ],
+    "relevant_passage_ids": [
+      "HR-04-V2-S09"
+    ],
+    "relevant_response_id": "R64",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  },
+  {
+    "question_id": "Q512",
+    "query": "Is there a summary of all my leave entitlements?",
+    "relevant_doc_ids": [
+      "HR-04"
+    ],
+    "relevant_passage_ids": [
+      "HR-04-V2-S09"
+    ],
+    "relevant_response_id": "R64",
+    "department": "HR",
+    "query_type": "exact_keyword",
+    "user_role": "Administrator",
+    "expected_authorized_docs": [
+      "FIN-01",
+      "FIN-02",
+      "FIN-03",
+      "HR-01",
+      "HR-02",
+      "HR-03",
+      "HR-04",
+      "HR-05",
+      "HR-06",
+      "HR-07",
+      "HR-08",
+      "HR-09",
+      "HR-10",
+      "HR-11",
+      "HR-12",
+      "IT-01",
+      "POL-01"
+    ],
+    "expected_unauthorized_docs": []
+  }
+]

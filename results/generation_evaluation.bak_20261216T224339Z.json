@@ -1,0 +1,23 @@
+{
+  "evaluation_mode": [
+    "demo_extractive_fallback",
+    "threshold_refusal"
+  ],
+  "retrieval_mode": "hybrid",
+  "use_reranker": false,
+  "n_answerable_evaluated": 50,
+  "answer_rate": 1.0,
+  "answer_correctness_token_f1": 0.6896,
+  "answer_correctness_rouge_l": 0.5766,
+  "faithfulness_groundedness": 0.9848,
+  "citation_correctness_rate": 1.0,
+  "gold_doc_citation_rate": 1.0,
+  "mean_context_relevance": 0.7055,
+  "unanswerable_total": 10,
+  "unanswerable_refusal_accuracy": 0.1,
+  "access_control_total": 38,
+  "access_control_generation_ok": 38,
+  "version_tests_total": 24,
+  "version_v2_primary_citation": 24,
+  "version_archived_v1_leaks": 0
+}

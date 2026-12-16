@@ -1,0 +1,881 @@
+method,method_label,question_id,department,query_type,gold_doc,gold_passage,rank_passage,rank_doc,top1_passage
+tfidf,TF-IDF (Baseline),Q001,HR,exact_keyword,HR-01,HR-01-V1-S01,1.0,1.0,HR-01-V1-S01
+tfidf,TF-IDF (Baseline),Q002,HR,semantic_paraphrase,HR-01,HR-01-V1-S01,6.0,6.0,FIN-02-V1-S01
+tfidf,TF-IDF (Baseline),Q003,HR,exact_keyword,HR-01,HR-01-V1-S01,1.0,1.0,HR-01-V1-S01
+tfidf,TF-IDF (Baseline),Q004,HR,exact_keyword,HR-01,HR-01-V1-S01,1.0,1.0,HR-01-V1-S01
+tfidf,TF-IDF (Baseline),Q005,HR,semantic_paraphrase,HR-01,HR-01-V1-S01,2.0,1.0,HR-01-V1-S03
+tfidf,TF-IDF (Baseline),Q006,HR,exact_keyword,HR-01,HR-01-V1-S01,1.0,1.0,HR-01-V1-S01
+tfidf,TF-IDF (Baseline),Q007,HR,exact_keyword,HR-01,HR-01-V1-S01,2.0,2.0,HR-02-V1-S02
+tfidf,TF-IDF (Baseline),Q008,HR,exact_keyword,HR-01,HR-01-V1-S01,1.0,1.0,HR-01-V1-S01
+tfidf,TF-IDF (Baseline),Q017,HR,exact_keyword,HR-02,HR-02-V1-S01,1.0,1.0,HR-02-V1-S01
+tfidf,TF-IDF (Baseline),Q018,HR,semantic_paraphrase,HR-02,HR-02-V1-S01,1.0,1.0,HR-02-V1-S01
+tfidf,TF-IDF (Baseline),Q019,HR,exact_keyword,HR-02,HR-02-V1-S01,1.0,1.0,HR-02-V1-S01
+tfidf,TF-IDF (Baseline),Q020,HR,semantic_paraphrase,HR-02,HR-02-V1-S01,1.0,1.0,HR-02-V1-S01
+tfidf,TF-IDF (Baseline),Q021,HR,exact_keyword,HR-02,HR-02-V1-S01,1.0,1.0,HR-02-V1-S01
+tfidf,TF-IDF (Baseline),Q022,HR,exact_keyword,HR-02,HR-02-V1-S01,1.0,1.0,HR-02-V1-S01
+tfidf,TF-IDF (Baseline),Q023,HR,exact_keyword,HR-02,HR-02-V1-S01,1.0,1.0,HR-02-V1-S01
+tfidf,TF-IDF (Baseline),Q024,HR,exact_keyword,HR-02,HR-02-V1-S01,1.0,1.0,HR-02-V1-S01
+tfidf,TF-IDF (Baseline),Q033,HR,exact_keyword,HR-03,HR-03-V1-S01,3.0,1.0,HR-03-V1-S04
+tfidf,TF-IDF (Baseline),Q034,HR,exact_keyword,HR-03,HR-03-V1-S01,2.0,1.0,HR-03-V1-S04
+tfidf,TF-IDF (Baseline),Q035,HR,exact_keyword,HR-03,HR-03-V1-S01,1.0,1.0,HR-03-V1-S01
+tfidf,TF-IDF (Baseline),Q036,HR,exact_keyword,HR-03,HR-03-V1-S01,1.0,1.0,HR-03-V1-S01
+tfidf,TF-IDF (Baseline),Q037,HR,exact_keyword,HR-03,HR-03-V1-S01,1.0,1.0,HR-03-V1-S01
+tfidf,TF-IDF (Baseline),Q038,HR,exact_keyword,HR-03,HR-03-V1-S01,1.0,1.0,HR-03-V1-S01
+tfidf,TF-IDF (Baseline),Q039,HR,semantic_paraphrase,HR-03,HR-03-V1-S01,,5.0,HR-02-V1-S01
+tfidf,TF-IDF (Baseline),Q040,HR,exact_keyword,HR-03,HR-03-V1-S01,1.0,1.0,HR-03-V1-S01
+tfidf,TF-IDF (Baseline),Q065,HR,semantic_paraphrase,HR-04,HR-04-V2-S02,1.0,1.0,HR-04-V2-S02
+tfidf,TF-IDF (Baseline),Q066,HR,exact_keyword,HR-04,HR-04-V2-S02,1.0,1.0,HR-04-V2-S02
+tfidf,TF-IDF (Baseline),Q067,HR,exact_keyword,HR-04,HR-04-V2-S02,1.0,1.0,HR-04-V2-S02
+tfidf,TF-IDF (Baseline),Q068,HR,exact_keyword,HR-04,HR-04-V2-S02,1.0,1.0,HR-04-V2-S02
+tfidf,TF-IDF (Baseline),Q069,HR,exact_keyword,HR-04,HR-04-V2-S02,1.0,1.0,HR-04-V2-S02
+tfidf,TF-IDF (Baseline),Q070,HR,exact_keyword,HR-04,HR-04-V2-S02,1.0,1.0,HR-04-V2-S02
+tfidf,TF-IDF (Baseline),Q071,HR,exact_keyword,HR-04,HR-04-V2-S02,1.0,1.0,HR-04-V2-S02
+tfidf,TF-IDF (Baseline),Q072,HR,exact_keyword,HR-04,HR-04-V2-S02,2.0,2.0,HR-10-V1-S05
+tfidf,TF-IDF (Baseline),Q089,HR,exact_keyword,HR-04,HR-04-V2-S05,1.0,1.0,HR-04-V2-S05
+tfidf,TF-IDF (Baseline),Q090,HR,exact_keyword,HR-04,HR-04-V2-S05,1.0,1.0,HR-04-V2-S05
+tfidf,TF-IDF (Baseline),Q091,HR,exact_keyword,HR-04,HR-04-V2-S05,1.0,1.0,HR-04-V2-S05
+tfidf,TF-IDF (Baseline),Q092,HR,exact_keyword,HR-04,HR-04-V2-S05,1.0,1.0,HR-04-V2-S05
+tfidf,TF-IDF (Baseline),Q093,HR,exact_keyword,HR-04,HR-04-V2-S05,1.0,1.0,HR-04-V2-S05
+tfidf,TF-IDF (Baseline),Q094,HR,exact_keyword,HR-04,HR-04-V2-S05,1.0,1.0,HR-04-V2-S05
+tfidf,TF-IDF (Baseline),Q095,HR,semantic_paraphrase,HR-04,HR-04-V2-S05,1.0,1.0,HR-04-V2-S05
+tfidf,TF-IDF (Baseline),Q096,HR,exact_keyword,HR-04,HR-04-V2-S05,1.0,1.0,HR-04-V2-S05
+tfidf,TF-IDF (Baseline),Q121,Finance,exact_keyword,FIN-01,FIN-01-V1-S01,1.0,1.0,FIN-01-V1-S01
+tfidf,TF-IDF (Baseline),Q122,Finance,exact_keyword,FIN-01,FIN-01-V1-S01,1.0,1.0,FIN-01-V1-S01
+tfidf,TF-IDF (Baseline),Q123,Finance,exact_keyword,FIN-01,FIN-01-V1-S01,1.0,1.0,FIN-01-V1-S01
+tfidf,TF-IDF (Baseline),Q124,Finance,exact_keyword,FIN-01,FIN-01-V1-S01,1.0,1.0,FIN-01-V1-S01
+tfidf,TF-IDF (Baseline),Q125,Finance,exact_keyword,FIN-01,FIN-01-V1-S01,2.0,2.0,HR-08-V1-S01
+tfidf,TF-IDF (Baseline),Q126,Finance,exact_keyword,FIN-01,FIN-01-V1-S01,2.0,2.0,HR-08-V1-S01
+tfidf,TF-IDF (Baseline),Q127,Finance,semantic_paraphrase,FIN-01,FIN-01-V1-S01,1.0,1.0,FIN-01-V1-S01
+tfidf,TF-IDF (Baseline),Q128,Finance,exact_keyword,FIN-01,FIN-01-V1-S01,1.0,1.0,FIN-01-V1-S01
+tfidf,TF-IDF (Baseline),Q145,Finance,exact_keyword,FIN-02,FIN-02-V1-S01,2.0,1.0,FIN-02-V1-S02
+tfidf,TF-IDF (Baseline),Q146,Finance,exact_keyword,FIN-02,FIN-02-V1-S01,1.0,1.0,FIN-02-V1-S01
+tfidf,TF-IDF (Baseline),Q147,Finance,exact_keyword,FIN-02,FIN-02-V1-S01,1.0,1.0,FIN-02-V1-S01
+tfidf,TF-IDF (Baseline),Q148,Finance,exact_keyword,FIN-02,FIN-02-V1-S01,1.0,1.0,FIN-02-V1-S01
+tfidf,TF-IDF (Baseline),Q149,Finance,exact_keyword,FIN-02,FIN-02-V1-S01,1.0,1.0,FIN-02-V1-S01
+tfidf,TF-IDF (Baseline),Q150,Finance,exact_keyword,FIN-02,FIN-02-V1-S01,1.0,1.0,FIN-02-V1-S01
+tfidf,TF-IDF (Baseline),Q151,Finance,exact_keyword,FIN-02,FIN-02-V1-S01,1.0,1.0,FIN-02-V1-S01
+tfidf,TF-IDF (Baseline),Q152,Finance,exact_keyword,FIN-02,FIN-02-V1-S01,1.0,1.0,FIN-02-V1-S01
+tfidf,TF-IDF (Baseline),Q177,HR,semantic_paraphrase,HR-10,HR-10-V1-S01,1.0,1.0,HR-10-V1-S01
+tfidf,TF-IDF (Baseline),Q178,HR,exact_keyword,HR-10,HR-10-V1-S01,1.0,1.0,HR-10-V1-S01
+tfidf,TF-IDF (Baseline),Q179,HR,exact_keyword,HR-10,HR-10-V1-S01,1.0,1.0,HR-10-V1-S01
+tfidf,TF-IDF (Baseline),Q180,HR,exact_keyword,HR-10,HR-10-V1-S01,1.0,1.0,HR-10-V1-S01
+tfidf,TF-IDF (Baseline),Q181,HR,exact_keyword,HR-10,HR-10-V1-S01,1.0,1.0,HR-10-V1-S01
+tfidf,TF-IDF (Baseline),Q182,HR,exact_keyword,HR-10,HR-10-V1-S01,1.0,1.0,HR-10-V1-S01
+tfidf,TF-IDF (Baseline),Q183,HR,exact_keyword,HR-10,HR-10-V1-S01,1.0,1.0,HR-10-V1-S01
+tfidf,TF-IDF (Baseline),Q184,HR,semantic_paraphrase,HR-10,HR-10-V1-S01,2.0,2.0,FIN-03-V2-S04
+tfidf,TF-IDF (Baseline),Q185,HR,exact_keyword,HR-10,HR-10-V1-S02,1.0,1.0,HR-10-V1-S02
+tfidf,TF-IDF (Baseline),Q186,HR,exact_keyword,HR-10,HR-10-V1-S02,1.0,1.0,HR-10-V1-S02
+tfidf,TF-IDF (Baseline),Q187,HR,exact_keyword,HR-10,HR-10-V1-S02,1.0,1.0,HR-10-V1-S02
+tfidf,TF-IDF (Baseline),Q188,HR,exact_keyword,HR-10,HR-10-V1-S02,1.0,1.0,HR-10-V1-S02
+tfidf,TF-IDF (Baseline),Q189,HR,exact_keyword,HR-10,HR-10-V1-S02,1.0,1.0,HR-10-V1-S02
+tfidf,TF-IDF (Baseline),Q190,HR,exact_keyword,HR-10,HR-10-V1-S02,1.0,1.0,HR-10-V1-S02
+tfidf,TF-IDF (Baseline),Q191,HR,semantic_paraphrase,HR-10,HR-10-V1-S02,2.0,1.0,HR-10-V1-S03
+tfidf,TF-IDF (Baseline),Q192,HR,exact_keyword,HR-10,HR-10-V1-S02,1.0,1.0,HR-10-V1-S02
+tfidf,TF-IDF (Baseline),Q225,HR,semantic_paraphrase,HR-06,HR-06-V1-S01,1.0,1.0,HR-06-V1-S01
+tfidf,TF-IDF (Baseline),Q226,HR,exact_keyword,HR-06,HR-06-V1-S01,1.0,1.0,HR-06-V1-S01
+tfidf,TF-IDF (Baseline),Q227,HR,exact_keyword,HR-06,HR-06-V1-S01,1.0,1.0,HR-06-V1-S01
+tfidf,TF-IDF (Baseline),Q228,HR,exact_keyword,HR-06,HR-06-V1-S01,1.0,1.0,HR-06-V1-S01
+tfidf,TF-IDF (Baseline),Q229,HR,exact_keyword,HR-06,HR-06-V1-S01,1.0,1.0,HR-06-V1-S01
+tfidf,TF-IDF (Baseline),Q230,HR,exact_keyword,HR-06,HR-06-V1-S01,2.0,2.0,HR-12-V2-S03
+tfidf,TF-IDF (Baseline),Q231,HR,exact_keyword,HR-06,HR-06-V1-S01,1.0,1.0,HR-06-V1-S01
+tfidf,TF-IDF (Baseline),Q232,HR,semantic_paraphrase,HR-06,HR-06-V1-S01,,,HR-12-V2-S01
+tfidf,TF-IDF (Baseline),Q257,HR,exact_keyword,HR-05,HR-05-V1-S02,1.0,1.0,HR-05-V1-S02
+tfidf,TF-IDF (Baseline),Q258,HR,exact_keyword,HR-05,HR-05-V1-S02,1.0,1.0,HR-05-V1-S02
+tfidf,TF-IDF (Baseline),Q259,HR,exact_keyword,HR-05,HR-05-V1-S02,1.0,1.0,HR-05-V1-S02
+tfidf,TF-IDF (Baseline),Q260,HR,exact_keyword,HR-05,HR-05-V1-S02,1.0,1.0,HR-05-V1-S02
+tfidf,TF-IDF (Baseline),Q261,HR,semantic_paraphrase,HR-05,HR-05-V1-S02,1.0,1.0,HR-05-V1-S02
+tfidf,TF-IDF (Baseline),Q262,HR,semantic_paraphrase,HR-05,HR-05-V1-S02,1.0,1.0,HR-05-V1-S02
+tfidf,TF-IDF (Baseline),Q263,HR,exact_keyword,HR-05,HR-05-V1-S02,1.0,1.0,HR-05-V1-S02
+tfidf,TF-IDF (Baseline),Q264,HR,exact_keyword,HR-05,HR-05-V1-S02,1.0,1.0,HR-05-V1-S02
+tfidf,TF-IDF (Baseline),Q273,HR,exact_keyword,HR-07,HR-07-V1-S01,1.0,1.0,HR-07-V1-S01
+tfidf,TF-IDF (Baseline),Q274,HR,exact_keyword,HR-07,HR-07-V1-S01,2.0,2.0,FIN-02-V1-S01
+tfidf,TF-IDF (Baseline),Q275,HR,exact_keyword,HR-07,HR-07-V1-S01,1.0,1.0,HR-07-V1-S01
+tfidf,TF-IDF (Baseline),Q276,HR,exact_keyword,HR-07,HR-07-V1-S01,2.0,2.0,FIN-02-V1-S01
+tfidf,TF-IDF (Baseline),Q277,HR,exact_keyword,HR-07,HR-07-V1-S01,1.0,1.0,HR-07-V1-S01
+tfidf,TF-IDF (Baseline),Q278,HR,exact_keyword,HR-07,HR-07-V1-S01,1.0,1.0,HR-07-V1-S01
+tfidf,TF-IDF (Baseline),Q279,HR,exact_keyword,HR-07,HR-07-V1-S01,1.0,1.0,HR-07-V1-S01
+tfidf,TF-IDF (Baseline),Q280,HR,semantic_paraphrase,HR-07,HR-07-V1-S01,6.0,6.0,HR-04-V2-S01
+tfidf,TF-IDF (Baseline),Q297,HR,exact_keyword,HR-08,HR-08-V1-S01,1.0,1.0,HR-08-V1-S01
+tfidf,TF-IDF (Baseline),Q298,HR,semantic_paraphrase,HR-08,HR-08-V1-S01,1.0,1.0,HR-08-V1-S01
+tfidf,TF-IDF (Baseline),Q299,HR,exact_keyword,HR-08,HR-08-V1-S01,1.0,1.0,HR-08-V1-S01
+tfidf,TF-IDF (Baseline),Q300,HR,exact_keyword,HR-08,HR-08-V1-S01,1.0,1.0,HR-08-V1-S01
+tfidf,TF-IDF (Baseline),Q301,HR,semantic_paraphrase,HR-08,HR-08-V1-S01,1.0,1.0,HR-08-V1-S01
+tfidf,TF-IDF (Baseline),Q302,HR,exact_keyword,HR-08,HR-08-V1-S01,2.0,2.0,FIN-02-V1-S01
+tfidf,TF-IDF (Baseline),Q303,HR,exact_keyword,HR-08,HR-08-V1-S01,1.0,1.0,HR-08-V1-S01
+tfidf,TF-IDF (Baseline),Q304,HR,exact_keyword,HR-08,HR-08-V1-S01,1.0,1.0,HR-08-V1-S01
+tfidf,TF-IDF (Baseline),Q321,HR,exact_keyword,HR-09,HR-09-V1-S02,1.0,1.0,HR-09-V1-S02
+tfidf,TF-IDF (Baseline),Q322,HR,exact_keyword,HR-09,HR-09-V1-S02,1.0,1.0,HR-09-V1-S02
+tfidf,TF-IDF (Baseline),Q323,HR,exact_keyword,HR-09,HR-09-V1-S02,1.0,1.0,HR-09-V1-S02
+tfidf,TF-IDF (Baseline),Q324,HR,exact_keyword,HR-09,HR-09-V1-S02,1.0,1.0,HR-09-V1-S02
+tfidf,TF-IDF (Baseline),Q325,HR,exact_keyword,HR-09,HR-09-V1-S02,1.0,1.0,HR-09-V1-S02
+tfidf,TF-IDF (Baseline),Q326,HR,exact_keyword,HR-09,HR-09-V1-S02,1.0,1.0,HR-09-V1-S02
+tfidf,TF-IDF (Baseline),Q327,HR,exact_keyword,HR-09,HR-09-V1-S02,1.0,1.0,HR-09-V1-S02
+tfidf,TF-IDF (Baseline),Q328,HR,exact_keyword,HR-09,HR-09-V1-S02,1.0,1.0,HR-09-V1-S02
+tfidf,TF-IDF (Baseline),Q345,Finance,exact_keyword,FIN-03,FIN-03-V2-S02,1.0,1.0,FIN-03-V2-S02
+tfidf,TF-IDF (Baseline),Q346,Finance,exact_keyword,FIN-03,FIN-03-V2-S02,1.0,1.0,FIN-03-V2-S02
+tfidf,TF-IDF (Baseline),Q347,Finance,exact_keyword,FIN-03,FIN-03-V2-S02,1.0,1.0,FIN-03-V2-S02
+tfidf,TF-IDF (Baseline),Q348,Finance,exact_keyword,FIN-03,FIN-03-V2-S02,1.0,1.0,FIN-03-V2-S02
+tfidf,TF-IDF (Baseline),Q349,Finance,exact_keyword,FIN-03,FIN-03-V2-S02,1.0,1.0,FIN-03-V2-S02
+tfidf,TF-IDF (Baseline),Q350,Finance,exact_keyword,FIN-03,FIN-03-V2-S02,3.0,3.0,HR-05-V1-S03
+tfidf,TF-IDF (Baseline),Q351,Finance,exact_keyword,FIN-03,FIN-03-V2-S02,1.0,1.0,FIN-03-V2-S02
+tfidf,TF-IDF (Baseline),Q352,Finance,exact_keyword,FIN-03,FIN-03-V2-S02,2.0,1.0,FIN-03-V2-S05
+tfidf,TF-IDF (Baseline),Q353,Finance,exact_keyword,FIN-03,FIN-03-V2-S03,1.0,1.0,FIN-03-V2-S03
+tfidf,TF-IDF (Baseline),Q354,Finance,exact_keyword,FIN-03,FIN-03-V2-S03,1.0,1.0,FIN-03-V2-S03
+tfidf,TF-IDF (Baseline),Q355,Finance,exact_keyword,FIN-03,FIN-03-V2-S03,2.0,1.0,FIN-03-V2-S01
+tfidf,TF-IDF (Baseline),Q356,Finance,exact_keyword,FIN-03,FIN-03-V2-S03,1.0,1.0,FIN-03-V2-S03
+tfidf,TF-IDF (Baseline),Q357,Finance,exact_keyword,FIN-03,FIN-03-V2-S03,3.0,1.0,FIN-03-V2-S01
+tfidf,TF-IDF (Baseline),Q358,Finance,exact_keyword,FIN-03,FIN-03-V2-S03,1.0,1.0,FIN-03-V2-S03
+tfidf,TF-IDF (Baseline),Q359,Finance,exact_keyword,FIN-03,FIN-03-V2-S03,1.0,1.0,FIN-03-V2-S03
+tfidf,TF-IDF (Baseline),Q360,Finance,semantic_paraphrase,FIN-03,FIN-03-V2-S03,3.0,1.0,FIN-03-V2-S02
+tfidf,TF-IDF (Baseline),Q385,IT,exact_keyword,IT-01,IT-01-V1-S02,1.0,1.0,IT-01-V1-S02
+tfidf,TF-IDF (Baseline),Q386,IT,exact_keyword,IT-01,IT-01-V1-S02,1.0,1.0,IT-01-V1-S02
+tfidf,TF-IDF (Baseline),Q387,IT,exact_keyword,IT-01,IT-01-V1-S02,1.0,1.0,IT-01-V1-S02
+tfidf,TF-IDF (Baseline),Q388,IT,exact_keyword,IT-01,IT-01-V1-S02,1.0,1.0,IT-01-V1-S02
+tfidf,TF-IDF (Baseline),Q389,IT,exact_keyword,IT-01,IT-01-V1-S02,1.0,1.0,IT-01-V1-S02
+tfidf,TF-IDF (Baseline),Q390,IT,semantic_paraphrase,IT-01,IT-01-V1-S02,8.0,8.0,HR-02-V1-S01
+tfidf,TF-IDF (Baseline),Q391,IT,exact_keyword,IT-01,IT-01-V1-S02,1.0,1.0,IT-01-V1-S02
+tfidf,TF-IDF (Baseline),Q392,IT,exact_keyword,IT-01,IT-01-V1-S02,1.0,1.0,IT-01-V1-S02
+tfidf,TF-IDF (Baseline),Q393,Company Policies,exact_keyword,POL-01,POL-01-V1-S01,1.0,1.0,POL-01-V1-S01
+tfidf,TF-IDF (Baseline),Q394,Company Policies,exact_keyword,POL-01,POL-01-V1-S01,1.0,1.0,POL-01-V1-S01
+tfidf,TF-IDF (Baseline),Q395,Company Policies,exact_keyword,POL-01,POL-01-V1-S01,1.0,1.0,POL-01-V1-S01
+tfidf,TF-IDF (Baseline),Q396,Company Policies,exact_keyword,POL-01,POL-01-V1-S01,1.0,1.0,POL-01-V1-S01
+tfidf,TF-IDF (Baseline),Q397,Company Policies,exact_keyword,POL-01,POL-01-V1-S01,1.0,1.0,POL-01-V1-S01
+tfidf,TF-IDF (Baseline),Q398,Company Policies,semantic_paraphrase,POL-01,POL-01-V1-S01,4.0,4.0,HR-05-V1-S01
+tfidf,TF-IDF (Baseline),Q399,Company Policies,exact_keyword,POL-01,POL-01-V1-S01,1.0,1.0,POL-01-V1-S01
+tfidf,TF-IDF (Baseline),Q400,Company Policies,exact_keyword,POL-01,POL-01-V1-S01,1.0,1.0,POL-01-V1-S01
+tfidf,TF-IDF (Baseline),Q425,HR,exact_keyword,HR-11,HR-11-V1-S02,1.0,1.0,HR-11-V1-S02
+tfidf,TF-IDF (Baseline),Q426,HR,exact_keyword,HR-11,HR-11-V1-S02,1.0,1.0,HR-11-V1-S02
+tfidf,TF-IDF (Baseline),Q427,HR,exact_keyword,HR-11,HR-11-V1-S02,1.0,1.0,HR-11-V1-S02
+tfidf,TF-IDF (Baseline),Q428,HR,semantic_paraphrase,HR-11,HR-11-V1-S02,1.0,1.0,HR-11-V1-S02
+tfidf,TF-IDF (Baseline),Q429,HR,exact_keyword,HR-11,HR-11-V1-S02,1.0,1.0,HR-11-V1-S02
+tfidf,TF-IDF (Baseline),Q430,HR,exact_keyword,HR-11,HR-11-V1-S02,1.0,1.0,HR-11-V1-S02
+tfidf,TF-IDF (Baseline),Q431,HR,semantic_paraphrase,HR-11,HR-11-V1-S02,1.0,1.0,HR-11-V1-S02
+tfidf,TF-IDF (Baseline),Q432,HR,exact_keyword,HR-11,HR-11-V1-S02,1.0,1.0,HR-11-V1-S02
+tfidf,TF-IDF (Baseline),Q489,HR,exact_keyword,HR-12,HR-12-V2-S05,1.0,1.0,HR-12-V2-S05
+tfidf,TF-IDF (Baseline),Q490,HR,exact_keyword,HR-12,HR-12-V2-S05,1.0,1.0,HR-12-V2-S05
+tfidf,TF-IDF (Baseline),Q491,HR,exact_keyword,HR-12,HR-12-V2-S05,1.0,1.0,HR-12-V2-S05
+tfidf,TF-IDF (Baseline),Q492,HR,exact_keyword,HR-12,HR-12-V2-S05,1.0,1.0,HR-12-V2-S05
+tfidf,TF-IDF (Baseline),Q493,HR,exact_keyword,HR-12,HR-12-V2-S05,1.0,1.0,HR-12-V2-S05
+tfidf,TF-IDF (Baseline),Q494,HR,exact_keyword,HR-12,HR-12-V2-S05,1.0,1.0,HR-12-V2-S05
+tfidf,TF-IDF (Baseline),Q495,HR,exact_keyword,HR-12,HR-12-V2-S05,1.0,1.0,HR-12-V2-S05
+tfidf,TF-IDF (Baseline),Q496,HR,exact_keyword,HR-12,HR-12-V2-S05,1.0,1.0,HR-12-V2-S05
+tfidf,TF-IDF (Baseline),Q497,HR,exact_keyword,HR-12,HR-12-V2-S06,1.0,1.0,HR-12-V2-S06
+tfidf,TF-IDF (Baseline),Q498,HR,exact_keyword,HR-12,HR-12-V2-S06,1.0,1.0,HR-12-V2-S06
+tfidf,TF-IDF (Baseline),Q499,HR,exact_keyword,HR-12,HR-12-V2-S06,1.0,1.0,HR-12-V2-S06
+tfidf,TF-IDF (Baseline),Q500,HR,semantic_paraphrase,HR-12,HR-12-V2-S06,1.0,1.0,HR-12-V2-S06
+tfidf,TF-IDF (Baseline),Q501,HR,exact_keyword,HR-12,HR-12-V2-S06,1.0,1.0,HR-12-V2-S06
+tfidf,TF-IDF (Baseline),Q502,HR,exact_keyword,HR-12,HR-12-V2-S06,1.0,1.0,HR-12-V2-S06
+tfidf,TF-IDF (Baseline),Q503,HR,exact_keyword,HR-12,HR-12-V2-S06,1.0,1.0,HR-12-V2-S06
+tfidf,TF-IDF (Baseline),Q504,HR,exact_keyword,HR-12,HR-12-V2-S06,1.0,1.0,HR-12-V2-S06
+tfidf,TF-IDF (Baseline),Q505,HR,exact_keyword,HR-04,HR-04-V2-S09,1.0,1.0,HR-04-V2-S09
+tfidf,TF-IDF (Baseline),Q506,HR,exact_keyword,HR-04,HR-04-V2-S09,1.0,1.0,HR-04-V2-S09
+tfidf,TF-IDF (Baseline),Q507,HR,exact_keyword,HR-04,HR-04-V2-S09,1.0,1.0,HR-04-V2-S09
+tfidf,TF-IDF (Baseline),Q508,HR,semantic_paraphrase,HR-04,HR-04-V2-S09,1.0,1.0,HR-04-V2-S09
+tfidf,TF-IDF (Baseline),Q509,HR,semantic_paraphrase,HR-04,HR-04-V2-S09,1.0,1.0,HR-04-V2-S09
+tfidf,TF-IDF (Baseline),Q510,HR,exact_keyword,HR-04,HR-04-V2-S09,1.0,1.0,HR-04-V2-S09
+tfidf,TF-IDF (Baseline),Q511,HR,exact_keyword,HR-04,HR-04-V2-S09,2.0,1.0,HR-04-V2-S06
+tfidf,TF-IDF (Baseline),Q512,HR,exact_keyword,HR-04,HR-04-V2-S09,1.0,1.0,HR-04-V2-S09
+bm25,BM25 (Keyword),Q001,HR,exact_keyword,HR-01,HR-01-V1-S01,1.0,1.0,HR-01-V1-S01
+bm25,BM25 (Keyword),Q002,HR,semantic_paraphrase,HR-01,HR-01-V1-S01,5.0,5.0,FIN-02-V1-S01
+bm25,BM25 (Keyword),Q003,HR,exact_keyword,HR-01,HR-01-V1-S01,1.0,1.0,HR-01-V1-S01
+bm25,BM25 (Keyword),Q004,HR,exact_keyword,HR-01,HR-01-V1-S01,1.0,1.0,HR-01-V1-S01
+bm25,BM25 (Keyword),Q005,HR,semantic_paraphrase,HR-01,HR-01-V1-S01,5.0,1.0,HR-01-V1-S03
+bm25,BM25 (Keyword),Q006,HR,exact_keyword,HR-01,HR-01-V1-S01,1.0,1.0,HR-01-V1-S01
+bm25,BM25 (Keyword),Q007,HR,exact_keyword,HR-01,HR-01-V1-S01,2.0,2.0,HR-02-V1-S02
+bm25,BM25 (Keyword),Q008,HR,exact_keyword,HR-01,HR-01-V1-S01,1.0,1.0,HR-01-V1-S01
+bm25,BM25 (Keyword),Q017,HR,exact_keyword,HR-02,HR-02-V1-S01,1.0,1.0,HR-02-V1-S01
+bm25,BM25 (Keyword),Q018,HR,semantic_paraphrase,HR-02,HR-02-V1-S01,2.0,2.0,FIN-01-V1-S02
+bm25,BM25 (Keyword),Q019,HR,exact_keyword,HR-02,HR-02-V1-S01,1.0,1.0,HR-02-V1-S01
+bm25,BM25 (Keyword),Q020,HR,semantic_paraphrase,HR-02,HR-02-V1-S01,3.0,1.0,HR-02-V1-S02
+bm25,BM25 (Keyword),Q021,HR,exact_keyword,HR-02,HR-02-V1-S01,1.0,1.0,HR-02-V1-S01
+bm25,BM25 (Keyword),Q022,HR,exact_keyword,HR-02,HR-02-V1-S01,1.0,1.0,HR-02-V1-S01
+bm25,BM25 (Keyword),Q023,HR,exact_keyword,HR-02,HR-02-V1-S01,1.0,1.0,HR-02-V1-S01
+bm25,BM25 (Keyword),Q024,HR,exact_keyword,HR-02,HR-02-V1-S01,1.0,1.0,HR-02-V1-S01
+bm25,BM25 (Keyword),Q033,HR,exact_keyword,HR-03,HR-03-V1-S01,2.0,1.0,HR-03-V1-S04
+bm25,BM25 (Keyword),Q034,HR,exact_keyword,HR-03,HR-03-V1-S01,1.0,1.0,HR-03-V1-S01
+bm25,BM25 (Keyword),Q035,HR,exact_keyword,HR-03,HR-03-V1-S01,1.0,1.0,HR-03-V1-S01
+bm25,BM25 (Keyword),Q036,HR,exact_keyword,HR-03,HR-03-V1-S01,1.0,1.0,HR-03-V1-S01
+bm25,BM25 (Keyword),Q037,HR,exact_keyword,HR-03,HR-03-V1-S01,1.0,1.0,HR-03-V1-S01
+bm25,BM25 (Keyword),Q038,HR,exact_keyword,HR-03,HR-03-V1-S01,1.0,1.0,HR-03-V1-S01
+bm25,BM25 (Keyword),Q039,HR,semantic_paraphrase,HR-03,HR-03-V1-S01,,6.0,HR-02-V1-S01
+bm25,BM25 (Keyword),Q040,HR,exact_keyword,HR-03,HR-03-V1-S01,1.0,1.0,HR-03-V1-S01
+bm25,BM25 (Keyword),Q065,HR,semantic_paraphrase,HR-04,HR-04-V2-S02,2.0,1.0,HR-04-V2-S09
+bm25,BM25 (Keyword),Q066,HR,exact_keyword,HR-04,HR-04-V2-S02,1.0,1.0,HR-04-V2-S02
+bm25,BM25 (Keyword),Q067,HR,exact_keyword,HR-04,HR-04-V2-S02,2.0,1.0,HR-04-V2-S06
+bm25,BM25 (Keyword),Q068,HR,exact_keyword,HR-04,HR-04-V2-S02,1.0,1.0,HR-04-V2-S02
+bm25,BM25 (Keyword),Q069,HR,exact_keyword,HR-04,HR-04-V2-S02,1.0,1.0,HR-04-V2-S02
+bm25,BM25 (Keyword),Q070,HR,exact_keyword,HR-04,HR-04-V2-S02,1.0,1.0,HR-04-V2-S02
+bm25,BM25 (Keyword),Q071,HR,exact_keyword,HR-04,HR-04-V2-S02,1.0,1.0,HR-04-V2-S02
+bm25,BM25 (Keyword),Q072,HR,exact_keyword,HR-04,HR-04-V2-S02,1.0,1.0,HR-04-V2-S02
+bm25,BM25 (Keyword),Q089,HR,exact_keyword,HR-04,HR-04-V2-S05,1.0,1.0,HR-04-V2-S05
+bm25,BM25 (Keyword),Q090,HR,exact_keyword,HR-04,HR-04-V2-S05,1.0,1.0,HR-04-V2-S05
+bm25,BM25 (Keyword),Q091,HR,exact_keyword,HR-04,HR-04-V2-S05,1.0,1.0,HR-04-V2-S05
+bm25,BM25 (Keyword),Q092,HR,exact_keyword,HR-04,HR-04-V2-S05,1.0,1.0,HR-04-V2-S05
+bm25,BM25 (Keyword),Q093,HR,exact_keyword,HR-04,HR-04-V2-S05,1.0,1.0,HR-04-V2-S05
+bm25,BM25 (Keyword),Q094,HR,exact_keyword,HR-04,HR-04-V2-S05,1.0,1.0,HR-04-V2-S05
+bm25,BM25 (Keyword),Q095,HR,semantic_paraphrase,HR-04,HR-04-V2-S05,1.0,1.0,HR-04-V2-S05
+bm25,BM25 (Keyword),Q096,HR,exact_keyword,HR-04,HR-04-V2-S05,1.0,1.0,HR-04-V2-S05
+bm25,BM25 (Keyword),Q121,Finance,exact_keyword,FIN-01,FIN-01-V1-S01,1.0,1.0,FIN-01-V1-S01
+bm25,BM25 (Keyword),Q122,Finance,exact_keyword,FIN-01,FIN-01-V1-S01,1.0,1.0,FIN-01-V1-S01
+bm25,BM25 (Keyword),Q123,Finance,exact_keyword,FIN-01,FIN-01-V1-S01,1.0,1.0,FIN-01-V1-S01
+bm25,BM25 (Keyword),Q124,Finance,exact_keyword,FIN-01,FIN-01-V1-S01,1.0,1.0,FIN-01-V1-S01
+bm25,BM25 (Keyword),Q125,Finance,exact_keyword,FIN-01,FIN-01-V1-S01,1.0,1.0,FIN-01-V1-S01
+bm25,BM25 (Keyword),Q126,Finance,exact_keyword,FIN-01,FIN-01-V1-S01,2.0,2.0,HR-08-V1-S02
+bm25,BM25 (Keyword),Q127,Finance,semantic_paraphrase,FIN-01,FIN-01-V1-S01,4.0,4.0,HR-01-V1-S02
+bm25,BM25 (Keyword),Q128,Finance,exact_keyword,FIN-01,FIN-01-V1-S01,1.0,1.0,FIN-01-V1-S01
+bm25,BM25 (Keyword),Q145,Finance,exact_keyword,FIN-02,FIN-02-V1-S01,1.0,1.0,FIN-02-V1-S01
+bm25,BM25 (Keyword),Q146,Finance,exact_keyword,FIN-02,FIN-02-V1-S01,1.0,1.0,FIN-02-V1-S01
+bm25,BM25 (Keyword),Q147,Finance,exact_keyword,FIN-02,FIN-02-V1-S01,1.0,1.0,FIN-02-V1-S01
+bm25,BM25 (Keyword),Q148,Finance,exact_keyword,FIN-02,FIN-02-V1-S01,1.0,1.0,FIN-02-V1-S01
+bm25,BM25 (Keyword),Q149,Finance,exact_keyword,FIN-02,FIN-02-V1-S01,1.0,1.0,FIN-02-V1-S01
+bm25,BM25 (Keyword),Q150,Finance,exact_keyword,FIN-02,FIN-02-V1-S01,1.0,1.0,FIN-02-V1-S01
+bm25,BM25 (Keyword),Q151,Finance,exact_keyword,FIN-02,FIN-02-V1-S01,1.0,1.0,FIN-02-V1-S01
+bm25,BM25 (Keyword),Q152,Finance,exact_keyword,FIN-02,FIN-02-V1-S01,1.0,1.0,FIN-02-V1-S01
+bm25,BM25 (Keyword),Q177,HR,semantic_paraphrase,HR-10,HR-10-V1-S01,2.0,1.0,HR-10-V1-S03
+bm25,BM25 (Keyword),Q178,HR,exact_keyword,HR-10,HR-10-V1-S01,1.0,1.0,HR-10-V1-S01
+bm25,BM25 (Keyword),Q179,HR,exact_keyword,HR-10,HR-10-V1-S01,1.0,1.0,HR-10-V1-S01
+bm25,BM25 (Keyword),Q180,HR,exact_keyword,HR-10,HR-10-V1-S01,1.0,1.0,HR-10-V1-S01
+bm25,BM25 (Keyword),Q181,HR,exact_keyword,HR-10,HR-10-V1-S01,1.0,1.0,HR-10-V1-S01
+bm25,BM25 (Keyword),Q182,HR,exact_keyword,HR-10,HR-10-V1-S01,1.0,1.0,HR-10-V1-S01
+bm25,BM25 (Keyword),Q183,HR,exact_keyword,HR-10,HR-10-V1-S01,1.0,1.0,HR-10-V1-S01
+bm25,BM25 (Keyword),Q184,HR,semantic_paraphrase,HR-10,HR-10-V1-S01,2.0,1.0,HR-10-V1-S03
+bm25,BM25 (Keyword),Q185,HR,exact_keyword,HR-10,HR-10-V1-S02,1.0,1.0,HR-10-V1-S02
+bm25,BM25 (Keyword),Q186,HR,exact_keyword,HR-10,HR-10-V1-S02,1.0,1.0,HR-10-V1-S02
+bm25,BM25 (Keyword),Q187,HR,exact_keyword,HR-10,HR-10-V1-S02,1.0,1.0,HR-10-V1-S02
+bm25,BM25 (Keyword),Q188,HR,exact_keyword,HR-10,HR-10-V1-S02,1.0,1.0,HR-10-V1-S02
+bm25,BM25 (Keyword),Q189,HR,exact_keyword,HR-10,HR-10-V1-S02,1.0,1.0,HR-10-V1-S02
+bm25,BM25 (Keyword),Q190,HR,exact_keyword,HR-10,HR-10-V1-S02,1.0,1.0,HR-10-V1-S02
+bm25,BM25 (Keyword),Q191,HR,semantic_paraphrase,HR-10,HR-10-V1-S02,2.0,1.0,HR-10-V1-S03
+bm25,BM25 (Keyword),Q192,HR,exact_keyword,HR-10,HR-10-V1-S02,1.0,1.0,HR-10-V1-S02
+bm25,BM25 (Keyword),Q225,HR,semantic_paraphrase,HR-06,HR-06-V1-S01,1.0,1.0,HR-06-V1-S01
+bm25,BM25 (Keyword),Q226,HR,exact_keyword,HR-06,HR-06-V1-S01,1.0,1.0,HR-06-V1-S01
+bm25,BM25 (Keyword),Q227,HR,exact_keyword,HR-06,HR-06-V1-S01,1.0,1.0,HR-06-V1-S01
+bm25,BM25 (Keyword),Q228,HR,exact_keyword,HR-06,HR-06-V1-S01,1.0,1.0,HR-06-V1-S01
+bm25,BM25 (Keyword),Q229,HR,exact_keyword,HR-06,HR-06-V1-S01,1.0,1.0,HR-06-V1-S01
+bm25,BM25 (Keyword),Q230,HR,exact_keyword,HR-06,HR-06-V1-S01,1.0,1.0,HR-06-V1-S01
+bm25,BM25 (Keyword),Q231,HR,exact_keyword,HR-06,HR-06-V1-S01,1.0,1.0,HR-06-V1-S01
+bm25,BM25 (Keyword),Q232,HR,semantic_paraphrase,HR-06,HR-06-V1-S01,,,HR-01-V1-S02
+bm25,BM25 (Keyword),Q257,HR,exact_keyword,HR-05,HR-05-V1-S02,1.0,1.0,HR-05-V1-S02
+bm25,BM25 (Keyword),Q258,HR,exact_keyword,HR-05,HR-05-V1-S02,1.0,1.0,HR-05-V1-S02
+bm25,BM25 (Keyword),Q259,HR,exact_keyword,HR-05,HR-05-V1-S02,1.0,1.0,HR-05-V1-S02
+bm25,BM25 (Keyword),Q260,HR,exact_keyword,HR-05,HR-05-V1-S02,1.0,1.0,HR-05-V1-S02
+bm25,BM25 (Keyword),Q261,HR,semantic_paraphrase,HR-05,HR-05-V1-S02,2.0,2.0,FIN-03-V2-S03
+bm25,BM25 (Keyword),Q262,HR,semantic_paraphrase,HR-05,HR-05-V1-S02,2.0,2.0,HR-12-V2-S02
+bm25,BM25 (Keyword),Q263,HR,exact_keyword,HR-05,HR-05-V1-S02,1.0,1.0,HR-05-V1-S02
+bm25,BM25 (Keyword),Q264,HR,exact_keyword,HR-05,HR-05-V1-S02,1.0,1.0,HR-05-V1-S02
+bm25,BM25 (Keyword),Q273,HR,exact_keyword,HR-07,HR-07-V1-S01,1.0,1.0,HR-07-V1-S01
+bm25,BM25 (Keyword),Q274,HR,exact_keyword,HR-07,HR-07-V1-S01,1.0,1.0,HR-07-V1-S01
+bm25,BM25 (Keyword),Q275,HR,exact_keyword,HR-07,HR-07-V1-S01,1.0,1.0,HR-07-V1-S01
+bm25,BM25 (Keyword),Q276,HR,exact_keyword,HR-07,HR-07-V1-S01,2.0,2.0,FIN-02-V1-S01
+bm25,BM25 (Keyword),Q277,HR,exact_keyword,HR-07,HR-07-V1-S01,2.0,2.0,FIN-02-V1-S01
+bm25,BM25 (Keyword),Q278,HR,exact_keyword,HR-07,HR-07-V1-S01,1.0,1.0,HR-07-V1-S01
+bm25,BM25 (Keyword),Q279,HR,exact_keyword,HR-07,HR-07-V1-S01,1.0,1.0,HR-07-V1-S01
+bm25,BM25 (Keyword),Q280,HR,semantic_paraphrase,HR-07,HR-07-V1-S01,8.0,8.0,FIN-01-V1-S01
+bm25,BM25 (Keyword),Q297,HR,exact_keyword,HR-08,HR-08-V1-S01,1.0,1.0,HR-08-V1-S01
+bm25,BM25 (Keyword),Q298,HR,semantic_paraphrase,HR-08,HR-08-V1-S01,2.0,2.0,HR-02-V1-S02
+bm25,BM25 (Keyword),Q299,HR,exact_keyword,HR-08,HR-08-V1-S01,1.0,1.0,HR-08-V1-S01
+bm25,BM25 (Keyword),Q300,HR,exact_keyword,HR-08,HR-08-V1-S01,1.0,1.0,HR-08-V1-S01
+bm25,BM25 (Keyword),Q301,HR,semantic_paraphrase,HR-08,HR-08-V1-S01,2.0,2.0,FIN-01-V1-S04
+bm25,BM25 (Keyword),Q302,HR,exact_keyword,HR-08,HR-08-V1-S01,5.0,2.0,FIN-02-V1-S01
+bm25,BM25 (Keyword),Q303,HR,exact_keyword,HR-08,HR-08-V1-S01,1.0,1.0,HR-08-V1-S01
+bm25,BM25 (Keyword),Q304,HR,exact_keyword,HR-08,HR-08-V1-S01,1.0,1.0,HR-08-V1-S01
+bm25,BM25 (Keyword),Q321,HR,exact_keyword,HR-09,HR-09-V1-S02,1.0,1.0,HR-09-V1-S02
+bm25,BM25 (Keyword),Q322,HR,exact_keyword,HR-09,HR-09-V1-S02,1.0,1.0,HR-09-V1-S02
+bm25,BM25 (Keyword),Q323,HR,exact_keyword,HR-09,HR-09-V1-S02,1.0,1.0,HR-09-V1-S02
+bm25,BM25 (Keyword),Q324,HR,exact_keyword,HR-09,HR-09-V1-S02,1.0,1.0,HR-09-V1-S02
+bm25,BM25 (Keyword),Q325,HR,exact_keyword,HR-09,HR-09-V1-S02,1.0,1.0,HR-09-V1-S02
+bm25,BM25 (Keyword),Q326,HR,exact_keyword,HR-09,HR-09-V1-S02,1.0,1.0,HR-09-V1-S02
+bm25,BM25 (Keyword),Q327,HR,exact_keyword,HR-09,HR-09-V1-S02,1.0,1.0,HR-09-V1-S02
+bm25,BM25 (Keyword),Q328,HR,exact_keyword,HR-09,HR-09-V1-S02,1.0,1.0,HR-09-V1-S02
+bm25,BM25 (Keyword),Q345,Finance,exact_keyword,FIN-03,FIN-03-V2-S02,1.0,1.0,FIN-03-V2-S02
+bm25,BM25 (Keyword),Q346,Finance,exact_keyword,FIN-03,FIN-03-V2-S02,2.0,1.0,FIN-03-V2-S05
+bm25,BM25 (Keyword),Q347,Finance,exact_keyword,FIN-03,FIN-03-V2-S02,1.0,1.0,FIN-03-V2-S02
+bm25,BM25 (Keyword),Q348,Finance,exact_keyword,FIN-03,FIN-03-V2-S02,1.0,1.0,FIN-03-V2-S02
+bm25,BM25 (Keyword),Q349,Finance,exact_keyword,FIN-03,FIN-03-V2-S02,1.0,1.0,FIN-03-V2-S02
+bm25,BM25 (Keyword),Q350,Finance,exact_keyword,FIN-03,FIN-03-V2-S02,3.0,3.0,HR-04-V2-S04
+bm25,BM25 (Keyword),Q351,Finance,exact_keyword,FIN-03,FIN-03-V2-S02,1.0,1.0,FIN-03-V2-S02
+bm25,BM25 (Keyword),Q352,Finance,exact_keyword,FIN-03,FIN-03-V2-S02,2.0,1.0,FIN-03-V2-S05
+bm25,BM25 (Keyword),Q353,Finance,exact_keyword,FIN-03,FIN-03-V2-S03,1.0,1.0,FIN-03-V2-S03
+bm25,BM25 (Keyword),Q354,Finance,exact_keyword,FIN-03,FIN-03-V2-S03,1.0,1.0,FIN-03-V2-S03
+bm25,BM25 (Keyword),Q355,Finance,exact_keyword,FIN-03,FIN-03-V2-S03,1.0,1.0,FIN-03-V2-S03
+bm25,BM25 (Keyword),Q356,Finance,exact_keyword,FIN-03,FIN-03-V2-S03,1.0,1.0,FIN-03-V2-S03
+bm25,BM25 (Keyword),Q357,Finance,exact_keyword,FIN-03,FIN-03-V2-S03,3.0,1.0,FIN-03-V2-S01
+bm25,BM25 (Keyword),Q358,Finance,exact_keyword,FIN-03,FIN-03-V2-S03,1.0,1.0,FIN-03-V2-S03
+bm25,BM25 (Keyword),Q359,Finance,exact_keyword,FIN-03,FIN-03-V2-S03,1.0,1.0,FIN-03-V2-S03
+bm25,BM25 (Keyword),Q360,Finance,semantic_paraphrase,FIN-03,FIN-03-V2-S03,3.0,1.0,FIN-03-V2-S02
+bm25,BM25 (Keyword),Q385,IT,exact_keyword,IT-01,IT-01-V1-S02,1.0,1.0,IT-01-V1-S02
+bm25,BM25 (Keyword),Q386,IT,exact_keyword,IT-01,IT-01-V1-S02,1.0,1.0,IT-01-V1-S02
+bm25,BM25 (Keyword),Q387,IT,exact_keyword,IT-01,IT-01-V1-S02,1.0,1.0,IT-01-V1-S02
+bm25,BM25 (Keyword),Q388,IT,exact_keyword,IT-01,IT-01-V1-S02,1.0,1.0,IT-01-V1-S02
+bm25,BM25 (Keyword),Q389,IT,exact_keyword,IT-01,IT-01-V1-S02,1.0,1.0,IT-01-V1-S02
+bm25,BM25 (Keyword),Q390,IT,semantic_paraphrase,IT-01,IT-01-V1-S02,10.0,10.0,HR-05-V1-S01
+bm25,BM25 (Keyword),Q391,IT,exact_keyword,IT-01,IT-01-V1-S02,1.0,1.0,IT-01-V1-S02
+bm25,BM25 (Keyword),Q392,IT,exact_keyword,IT-01,IT-01-V1-S02,1.0,1.0,IT-01-V1-S02
+bm25,BM25 (Keyword),Q393,Company Policies,exact_keyword,POL-01,POL-01-V1-S01,1.0,1.0,POL-01-V1-S01
+bm25,BM25 (Keyword),Q394,Company Policies,exact_keyword,POL-01,POL-01-V1-S01,1.0,1.0,POL-01-V1-S01
+bm25,BM25 (Keyword),Q395,Company Policies,exact_keyword,POL-01,POL-01-V1-S01,1.0,1.0,POL-01-V1-S01
+bm25,BM25 (Keyword),Q396,Company Policies,exact_keyword,POL-01,POL-01-V1-S01,1.0,1.0,POL-01-V1-S01
+bm25,BM25 (Keyword),Q397,Company Policies,exact_keyword,POL-01,POL-01-V1-S01,1.0,1.0,POL-01-V1-S01
+bm25,BM25 (Keyword),Q398,Company Policies,semantic_paraphrase,POL-01,POL-01-V1-S01,4.0,4.0,HR-04-V2-S03
+bm25,BM25 (Keyword),Q399,Company Policies,exact_keyword,POL-01,POL-01-V1-S01,1.0,1.0,POL-01-V1-S01
+bm25,BM25 (Keyword),Q400,Company Policies,exact_keyword,POL-01,POL-01-V1-S01,1.0,1.0,POL-01-V1-S01
+bm25,BM25 (Keyword),Q425,HR,exact_keyword,HR-11,HR-11-V1-S02,1.0,1.0,HR-11-V1-S02
+bm25,BM25 (Keyword),Q426,HR,exact_keyword,HR-11,HR-11-V1-S02,1.0,1.0,HR-11-V1-S02
+bm25,BM25 (Keyword),Q427,HR,exact_keyword,HR-11,HR-11-V1-S02,1.0,1.0,HR-11-V1-S02
+bm25,BM25 (Keyword),Q428,HR,semantic_paraphrase,HR-11,HR-11-V1-S02,1.0,1.0,HR-11-V1-S02
+bm25,BM25 (Keyword),Q429,HR,exact_keyword,HR-11,HR-11-V1-S02,1.0,1.0,HR-11-V1-S02
+bm25,BM25 (Keyword),Q430,HR,exact_keyword,HR-11,HR-11-V1-S02,1.0,1.0,HR-11-V1-S02
+bm25,BM25 (Keyword),Q431,HR,semantic_paraphrase,HR-11,HR-11-V1-S02,1.0,1.0,HR-11-V1-S02
+bm25,BM25 (Keyword),Q432,HR,exact_keyword,HR-11,HR-11-V1-S02,1.0,1.0,HR-11-V1-S02
+bm25,BM25 (Keyword),Q489,HR,exact_keyword,HR-12,HR-12-V2-S05,1.0,1.0,HR-12-V2-S05
+bm25,BM25 (Keyword),Q490,HR,exact_keyword,HR-12,HR-12-V2-S05,1.0,1.0,HR-12-V2-S05
+bm25,BM25 (Keyword),Q491,HR,exact_keyword,HR-12,HR-12-V2-S05,1.0,1.0,HR-12-V2-S05
+bm25,BM25 (Keyword),Q492,HR,exact_keyword,HR-12,HR-12-V2-S05,2.0,1.0,HR-12-V2-S06
+bm25,BM25 (Keyword),Q493,HR,exact_keyword,HR-12,HR-12-V2-S05,1.0,1.0,HR-12-V2-S05
+bm25,BM25 (Keyword),Q494,HR,exact_keyword,HR-12,HR-12-V2-S05,1.0,1.0,HR-12-V2-S05
+bm25,BM25 (Keyword),Q495,HR,exact_keyword,HR-12,HR-12-V2-S05,2.0,1.0,HR-12-V2-S06
+bm25,BM25 (Keyword),Q496,HR,exact_keyword,HR-12,HR-12-V2-S05,1.0,1.0,HR-12-V2-S05
+bm25,BM25 (Keyword),Q497,HR,exact_keyword,HR-12,HR-12-V2-S06,1.0,1.0,HR-12-V2-S06
+bm25,BM25 (Keyword),Q498,HR,exact_keyword,HR-12,HR-12-V2-S06,1.0,1.0,HR-12-V2-S06
+bm25,BM25 (Keyword),Q499,HR,exact_keyword,HR-12,HR-12-V2-S06,1.0,1.0,HR-12-V2-S06
+bm25,BM25 (Keyword),Q500,HR,semantic_paraphrase,HR-12,HR-12-V2-S06,1.0,1.0,HR-12-V2-S06
+bm25,BM25 (Keyword),Q501,HR,exact_keyword,HR-12,HR-12-V2-S06,1.0,1.0,HR-12-V2-S06
+bm25,BM25 (Keyword),Q502,HR,exact_keyword,HR-12,HR-12-V2-S06,1.0,1.0,HR-12-V2-S06
+bm25,BM25 (Keyword),Q503,HR,exact_keyword,HR-12,HR-12-V2-S06,1.0,1.0,HR-12-V2-S06
+bm25,BM25 (Keyword),Q504,HR,exact_keyword,HR-12,HR-12-V2-S06,1.0,1.0,HR-12-V2-S06
+bm25,BM25 (Keyword),Q505,HR,exact_keyword,HR-04,HR-04-V2-S09,1.0,1.0,HR-04-V2-S09
+bm25,BM25 (Keyword),Q506,HR,exact_keyword,HR-04,HR-04-V2-S09,1.0,1.0,HR-04-V2-S09
+bm25,BM25 (Keyword),Q507,HR,exact_keyword,HR-04,HR-04-V2-S09,2.0,1.0,HR-04-V2-S02
+bm25,BM25 (Keyword),Q508,HR,semantic_paraphrase,HR-04,HR-04-V2-S09,8.0,1.0,HR-04-V2-S06
+bm25,BM25 (Keyword),Q509,HR,semantic_paraphrase,HR-04,HR-04-V2-S09,5.0,1.0,HR-04-V2-S01
+bm25,BM25 (Keyword),Q510,HR,exact_keyword,HR-04,HR-04-V2-S09,1.0,1.0,HR-04-V2-S09
+bm25,BM25 (Keyword),Q511,HR,exact_keyword,HR-04,HR-04-V2-S09,2.0,1.0,HR-04-V2-S06
+bm25,BM25 (Keyword),Q512,HR,exact_keyword,HR-04,HR-04-V2-S09,1.0,1.0,HR-04-V2-S09
+semantic,Semantic (BGE-small + Qdrant),Q001,HR,exact_keyword,HR-01,HR-01-V1-S01,1.0,1.0,HR-01-V1-S01
+semantic,Semantic (BGE-small + Qdrant),Q002,HR,semantic_paraphrase,HR-01,HR-01-V1-S01,1.0,1.0,HR-01-V1-S01
+semantic,Semantic (BGE-small + Qdrant),Q003,HR,exact_keyword,HR-01,HR-01-V1-S01,2.0,1.0,HR-01-V1-S03
+semantic,Semantic (BGE-small + Qdrant),Q004,HR,exact_keyword,HR-01,HR-01-V1-S01,1.0,1.0,HR-01-V1-S01
+semantic,Semantic (BGE-small + Qdrant),Q005,HR,semantic_paraphrase,HR-01,HR-01-V1-S01,3.0,1.0,HR-01-V1-S03
+semantic,Semantic (BGE-small + Qdrant),Q006,HR,exact_keyword,HR-01,HR-01-V1-S01,1.0,1.0,HR-01-V1-S01
+semantic,Semantic (BGE-small + Qdrant),Q007,HR,exact_keyword,HR-01,HR-01-V1-S01,1.0,1.0,HR-01-V1-S01
+semantic,Semantic (BGE-small + Qdrant),Q008,HR,exact_keyword,HR-01,HR-01-V1-S01,1.0,1.0,HR-01-V1-S01
+semantic,Semantic (BGE-small + Qdrant),Q017,HR,exact_keyword,HR-02,HR-02-V1-S01,1.0,1.0,HR-02-V1-S01
+semantic,Semantic (BGE-small + Qdrant),Q018,HR,semantic_paraphrase,HR-02,HR-02-V1-S01,2.0,1.0,HR-02-V1-S02
+semantic,Semantic (BGE-small + Qdrant),Q019,HR,exact_keyword,HR-02,HR-02-V1-S01,3.0,1.0,HR-02-V1-S02
+semantic,Semantic (BGE-small + Qdrant),Q020,HR,semantic_paraphrase,HR-02,HR-02-V1-S01,2.0,2.0,IT-01-V1-S02
+semantic,Semantic (BGE-small + Qdrant),Q021,HR,exact_keyword,HR-02,HR-02-V1-S01,2.0,1.0,HR-02-V1-S02
+semantic,Semantic (BGE-small + Qdrant),Q022,HR,exact_keyword,HR-02,HR-02-V1-S01,1.0,1.0,HR-02-V1-S01
+semantic,Semantic (BGE-small + Qdrant),Q023,HR,exact_keyword,HR-02,HR-02-V1-S01,1.0,1.0,HR-02-V1-S01
+semantic,Semantic (BGE-small + Qdrant),Q024,HR,exact_keyword,HR-02,HR-02-V1-S01,1.0,1.0,HR-02-V1-S01
+semantic,Semantic (BGE-small + Qdrant),Q033,HR,exact_keyword,HR-03,HR-03-V1-S01,2.0,1.0,HR-03-V1-S04
+semantic,Semantic (BGE-small + Qdrant),Q034,HR,exact_keyword,HR-03,HR-03-V1-S01,2.0,1.0,HR-03-V1-S04
+semantic,Semantic (BGE-small + Qdrant),Q035,HR,exact_keyword,HR-03,HR-03-V1-S01,2.0,2.0,IT-01-V1-S02
+semantic,Semantic (BGE-small + Qdrant),Q036,HR,exact_keyword,HR-03,HR-03-V1-S01,1.0,1.0,HR-03-V1-S01
+semantic,Semantic (BGE-small + Qdrant),Q037,HR,exact_keyword,HR-03,HR-03-V1-S01,1.0,1.0,HR-03-V1-S01
+semantic,Semantic (BGE-small + Qdrant),Q038,HR,exact_keyword,HR-03,HR-03-V1-S01,1.0,1.0,HR-03-V1-S01
+semantic,Semantic (BGE-small + Qdrant),Q039,HR,semantic_paraphrase,HR-03,HR-03-V1-S01,1.0,1.0,HR-03-V1-S01
+semantic,Semantic (BGE-small + Qdrant),Q040,HR,exact_keyword,HR-03,HR-03-V1-S01,1.0,1.0,HR-03-V1-S01
+semantic,Semantic (BGE-small + Qdrant),Q065,HR,semantic_paraphrase,HR-04,HR-04-V2-S02,1.0,1.0,HR-04-V2-S02
+semantic,Semantic (BGE-small + Qdrant),Q066,HR,exact_keyword,HR-04,HR-04-V2-S02,1.0,1.0,HR-04-V2-S02
+semantic,Semantic (BGE-small + Qdrant),Q067,HR,exact_keyword,HR-04,HR-04-V2-S02,1.0,1.0,HR-04-V2-S02
+semantic,Semantic (BGE-small + Qdrant),Q068,HR,exact_keyword,HR-04,HR-04-V2-S02,1.0,1.0,HR-04-V2-S02
+semantic,Semantic (BGE-small + Qdrant),Q069,HR,exact_keyword,HR-04,HR-04-V2-S02,1.0,1.0,HR-04-V2-S02
+semantic,Semantic (BGE-small + Qdrant),Q070,HR,exact_keyword,HR-04,HR-04-V2-S02,1.0,1.0,HR-04-V2-S02
+semantic,Semantic (BGE-small + Qdrant),Q071,HR,exact_keyword,HR-04,HR-04-V2-S02,1.0,1.0,HR-04-V2-S02
+semantic,Semantic (BGE-small + Qdrant),Q072,HR,exact_keyword,HR-04,HR-04-V2-S02,1.0,1.0,HR-04-V2-S02
+semantic,Semantic (BGE-small + Qdrant),Q089,HR,exact_keyword,HR-04,HR-04-V2-S05,1.0,1.0,HR-04-V2-S05
+semantic,Semantic (BGE-small + Qdrant),Q090,HR,exact_keyword,HR-04,HR-04-V2-S05,1.0,1.0,HR-04-V2-S05
+semantic,Semantic (BGE-small + Qdrant),Q091,HR,exact_keyword,HR-04,HR-04-V2-S05,1.0,1.0,HR-04-V2-S05
+semantic,Semantic (BGE-small + Qdrant),Q092,HR,exact_keyword,HR-04,HR-04-V2-S05,1.0,1.0,HR-04-V2-S05
+semantic,Semantic (BGE-small + Qdrant),Q093,HR,exact_keyword,HR-04,HR-04-V2-S05,1.0,1.0,HR-04-V2-S05
+semantic,Semantic (BGE-small + Qdrant),Q094,HR,exact_keyword,HR-04,HR-04-V2-S05,1.0,1.0,HR-04-V2-S05
+semantic,Semantic (BGE-small + Qdrant),Q095,HR,semantic_paraphrase,HR-04,HR-04-V2-S05,1.0,1.0,HR-04-V2-S05
+semantic,Semantic (BGE-small + Qdrant),Q096,HR,exact_keyword,HR-04,HR-04-V2-S05,1.0,1.0,HR-04-V2-S05
+semantic,Semantic (BGE-small + Qdrant),Q121,Finance,exact_keyword,FIN-01,FIN-01-V1-S01,1.0,1.0,FIN-01-V1-S01
+semantic,Semantic (BGE-small + Qdrant),Q122,Finance,exact_keyword,FIN-01,FIN-01-V1-S01,1.0,1.0,FIN-01-V1-S01
+semantic,Semantic (BGE-small + Qdrant),Q123,Finance,exact_keyword,FIN-01,FIN-01-V1-S01,1.0,1.0,FIN-01-V1-S01
+semantic,Semantic (BGE-small + Qdrant),Q124,Finance,exact_keyword,FIN-01,FIN-01-V1-S01,3.0,2.0,HR-08-V1-S01
+semantic,Semantic (BGE-small + Qdrant),Q125,Finance,exact_keyword,FIN-01,FIN-01-V1-S01,2.0,2.0,HR-08-V1-S01
+semantic,Semantic (BGE-small + Qdrant),Q126,Finance,exact_keyword,FIN-01,FIN-01-V1-S01,1.0,1.0,FIN-01-V1-S01
+semantic,Semantic (BGE-small + Qdrant),Q127,Finance,semantic_paraphrase,FIN-01,FIN-01-V1-S01,2.0,2.0,HR-12-V2-S04
+semantic,Semantic (BGE-small + Qdrant),Q128,Finance,exact_keyword,FIN-01,FIN-01-V1-S01,1.0,1.0,FIN-01-V1-S01
+semantic,Semantic (BGE-small + Qdrant),Q145,Finance,exact_keyword,FIN-02,FIN-02-V1-S01,1.0,1.0,FIN-02-V1-S01
+semantic,Semantic (BGE-small + Qdrant),Q146,Finance,exact_keyword,FIN-02,FIN-02-V1-S01,1.0,1.0,FIN-02-V1-S01
+semantic,Semantic (BGE-small + Qdrant),Q147,Finance,exact_keyword,FIN-02,FIN-02-V1-S01,1.0,1.0,FIN-02-V1-S01
+semantic,Semantic (BGE-small + Qdrant),Q148,Finance,exact_keyword,FIN-02,FIN-02-V1-S01,1.0,1.0,FIN-02-V1-S01
+semantic,Semantic (BGE-small + Qdrant),Q149,Finance,exact_keyword,FIN-02,FIN-02-V1-S01,1.0,1.0,FIN-02-V1-S01
+semantic,Semantic (BGE-small + Qdrant),Q150,Finance,exact_keyword,FIN-02,FIN-02-V1-S01,1.0,1.0,FIN-02-V1-S01
+semantic,Semantic (BGE-small + Qdrant),Q151,Finance,exact_keyword,FIN-02,FIN-02-V1-S01,1.0,1.0,FIN-02-V1-S01
+semantic,Semantic (BGE-small + Qdrant),Q152,Finance,exact_keyword,FIN-02,FIN-02-V1-S01,1.0,1.0,FIN-02-V1-S01
+semantic,Semantic (BGE-small + Qdrant),Q177,HR,semantic_paraphrase,HR-10,HR-10-V1-S01,1.0,1.0,HR-10-V1-S01
+semantic,Semantic (BGE-small + Qdrant),Q178,HR,exact_keyword,HR-10,HR-10-V1-S01,1.0,1.0,HR-10-V1-S01
+semantic,Semantic (BGE-small + Qdrant),Q179,HR,exact_keyword,HR-10,HR-10-V1-S01,1.0,1.0,HR-10-V1-S01
+semantic,Semantic (BGE-small + Qdrant),Q180,HR,exact_keyword,HR-10,HR-10-V1-S01,1.0,1.0,HR-10-V1-S01
+semantic,Semantic (BGE-small + Qdrant),Q181,HR,exact_keyword,HR-10,HR-10-V1-S01,1.0,1.0,HR-10-V1-S01
+semantic,Semantic (BGE-small + Qdrant),Q182,HR,exact_keyword,HR-10,HR-10-V1-S01,4.0,4.0,HR-04-V2-S03
+semantic,Semantic (BGE-small + Qdrant),Q183,HR,exact_keyword,HR-10,HR-10-V1-S01,1.0,1.0,HR-10-V1-S01
+semantic,Semantic (BGE-small + Qdrant),Q184,HR,semantic_paraphrase,HR-10,HR-10-V1-S01,7.0,4.0,FIN-03-V2-S04
+semantic,Semantic (BGE-small + Qdrant),Q185,HR,exact_keyword,HR-10,HR-10-V1-S02,1.0,1.0,HR-10-V1-S02
+semantic,Semantic (BGE-small + Qdrant),Q186,HR,exact_keyword,HR-10,HR-10-V1-S02,1.0,1.0,HR-10-V1-S02
+semantic,Semantic (BGE-small + Qdrant),Q187,HR,exact_keyword,HR-10,HR-10-V1-S02,1.0,1.0,HR-10-V1-S02
+semantic,Semantic (BGE-small + Qdrant),Q188,HR,exact_keyword,HR-10,HR-10-V1-S02,1.0,1.0,HR-10-V1-S02
+semantic,Semantic (BGE-small + Qdrant),Q189,HR,exact_keyword,HR-10,HR-10-V1-S02,1.0,1.0,HR-10-V1-S02
+semantic,Semantic (BGE-small + Qdrant),Q190,HR,exact_keyword,HR-10,HR-10-V1-S02,3.0,3.0,FIN-03-V2-S01
+semantic,Semantic (BGE-small + Qdrant),Q191,HR,semantic_paraphrase,HR-10,HR-10-V1-S02,1.0,1.0,HR-10-V1-S02
+semantic,Semantic (BGE-small + Qdrant),Q192,HR,exact_keyword,HR-10,HR-10-V1-S02,1.0,1.0,HR-10-V1-S02
+semantic,Semantic (BGE-small + Qdrant),Q225,HR,semantic_paraphrase,HR-06,HR-06-V1-S01,1.0,1.0,HR-06-V1-S01
+semantic,Semantic (BGE-small + Qdrant),Q226,HR,exact_keyword,HR-06,HR-06-V1-S01,1.0,1.0,HR-06-V1-S01
+semantic,Semantic (BGE-small + Qdrant),Q227,HR,exact_keyword,HR-06,HR-06-V1-S01,1.0,1.0,HR-06-V1-S01
+semantic,Semantic (BGE-small + Qdrant),Q228,HR,exact_keyword,HR-06,HR-06-V1-S01,5.0,5.0,HR-03-V1-S03
+semantic,Semantic (BGE-small + Qdrant),Q229,HR,exact_keyword,HR-06,HR-06-V1-S01,2.0,2.0,HR-12-V2-S03
+semantic,Semantic (BGE-small + Qdrant),Q230,HR,exact_keyword,HR-06,HR-06-V1-S01,2.0,2.0,HR-12-V2-S03
+semantic,Semantic (BGE-small + Qdrant),Q231,HR,exact_keyword,HR-06,HR-06-V1-S01,1.0,1.0,HR-06-V1-S01
+semantic,Semantic (BGE-small + Qdrant),Q232,HR,semantic_paraphrase,HR-06,HR-06-V1-S01,2.0,1.0,HR-06-V1-S02
+semantic,Semantic (BGE-small + Qdrant),Q257,HR,exact_keyword,HR-05,HR-05-V1-S02,1.0,1.0,HR-05-V1-S02
+semantic,Semantic (BGE-small + Qdrant),Q258,HR,exact_keyword,HR-05,HR-05-V1-S02,1.0,1.0,HR-05-V1-S02
+semantic,Semantic (BGE-small + Qdrant),Q259,HR,exact_keyword,HR-05,HR-05-V1-S02,1.0,1.0,HR-05-V1-S02
+semantic,Semantic (BGE-small + Qdrant),Q260,HR,exact_keyword,HR-05,HR-05-V1-S02,1.0,1.0,HR-05-V1-S02
+semantic,Semantic (BGE-small + Qdrant),Q261,HR,semantic_paraphrase,HR-05,HR-05-V1-S02,1.0,1.0,HR-05-V1-S02
+semantic,Semantic (BGE-small + Qdrant),Q262,HR,semantic_paraphrase,HR-05,HR-05-V1-S02,2.0,2.0,HR-12-V2-S02
+semantic,Semantic (BGE-small + Qdrant),Q263,HR,exact_keyword,HR-05,HR-05-V1-S02,1.0,1.0,HR-05-V1-S02
+semantic,Semantic (BGE-small + Qdrant),Q264,HR,exact_keyword,HR-05,HR-05-V1-S02,1.0,1.0,HR-05-V1-S02
+semantic,Semantic (BGE-small + Qdrant),Q273,HR,exact_keyword,HR-07,HR-07-V1-S01,1.0,1.0,HR-07-V1-S01
+semantic,Semantic (BGE-small + Qdrant),Q274,HR,exact_keyword,HR-07,HR-07-V1-S01,1.0,1.0,HR-07-V1-S01
+semantic,Semantic (BGE-small + Qdrant),Q275,HR,exact_keyword,HR-07,HR-07-V1-S01,1.0,1.0,HR-07-V1-S01
+semantic,Semantic (BGE-small + Qdrant),Q276,HR,exact_keyword,HR-07,HR-07-V1-S01,1.0,1.0,HR-07-V1-S01
+semantic,Semantic (BGE-small + Qdrant),Q277,HR,exact_keyword,HR-07,HR-07-V1-S01,2.0,2.0,FIN-02-V1-S01
+semantic,Semantic (BGE-small + Qdrant),Q278,HR,exact_keyword,HR-07,HR-07-V1-S01,1.0,1.0,HR-07-V1-S01
+semantic,Semantic (BGE-small + Qdrant),Q279,HR,exact_keyword,HR-07,HR-07-V1-S01,1.0,1.0,HR-07-V1-S01
+semantic,Semantic (BGE-small + Qdrant),Q280,HR,semantic_paraphrase,HR-07,HR-07-V1-S01,2.0,1.0,HR-07-V1-S03
+semantic,Semantic (BGE-small + Qdrant),Q297,HR,exact_keyword,HR-08,HR-08-V1-S01,1.0,1.0,HR-08-V1-S01
+semantic,Semantic (BGE-small + Qdrant),Q298,HR,semantic_paraphrase,HR-08,HR-08-V1-S01,1.0,1.0,HR-08-V1-S01
+semantic,Semantic (BGE-small + Qdrant),Q299,HR,exact_keyword,HR-08,HR-08-V1-S01,1.0,1.0,HR-08-V1-S01
+semantic,Semantic (BGE-small + Qdrant),Q300,HR,exact_keyword,HR-08,HR-08-V1-S01,1.0,1.0,HR-08-V1-S01
+semantic,Semantic (BGE-small + Qdrant),Q301,HR,semantic_paraphrase,HR-08,HR-08-V1-S01,1.0,1.0,HR-08-V1-S01
+semantic,Semantic (BGE-small + Qdrant),Q302,HR,exact_keyword,HR-08,HR-08-V1-S01,2.0,2.0,FIN-02-V1-S01
+semantic,Semantic (BGE-small + Qdrant),Q303,HR,exact_keyword,HR-08,HR-08-V1-S01,1.0,1.0,HR-08-V1-S01
+semantic,Semantic (BGE-small + Qdrant),Q304,HR,exact_keyword,HR-08,HR-08-V1-S01,1.0,1.0,HR-08-V1-S01
+semantic,Semantic (BGE-small + Qdrant),Q321,HR,exact_keyword,HR-09,HR-09-V1-S02,1.0,1.0,HR-09-V1-S02
+semantic,Semantic (BGE-small + Qdrant),Q322,HR,exact_keyword,HR-09,HR-09-V1-S02,1.0,1.0,HR-09-V1-S02
+semantic,Semantic (BGE-small + Qdrant),Q323,HR,exact_keyword,HR-09,HR-09-V1-S02,1.0,1.0,HR-09-V1-S02
+semantic,Semantic (BGE-small + Qdrant),Q324,HR,exact_keyword,HR-09,HR-09-V1-S02,2.0,2.0,HR-06-V1-S03
+semantic,Semantic (BGE-small + Qdrant),Q325,HR,exact_keyword,HR-09,HR-09-V1-S02,1.0,1.0,HR-09-V1-S02
+semantic,Semantic (BGE-small + Qdrant),Q326,HR,exact_keyword,HR-09,HR-09-V1-S02,1.0,1.0,HR-09-V1-S02
+semantic,Semantic (BGE-small + Qdrant),Q327,HR,exact_keyword,HR-09,HR-09-V1-S02,2.0,2.0,HR-12-V2-S01
+semantic,Semantic (BGE-small + Qdrant),Q328,HR,exact_keyword,HR-09,HR-09-V1-S02,1.0,1.0,HR-09-V1-S02
+semantic,Semantic (BGE-small + Qdrant),Q345,Finance,exact_keyword,FIN-03,FIN-03-V2-S02,1.0,1.0,FIN-03-V2-S02
+semantic,Semantic (BGE-small + Qdrant),Q346,Finance,exact_keyword,FIN-03,FIN-03-V2-S02,1.0,1.0,FIN-03-V2-S02
+semantic,Semantic (BGE-small + Qdrant),Q347,Finance,exact_keyword,FIN-03,FIN-03-V2-S02,1.0,1.0,FIN-03-V2-S02
+semantic,Semantic (BGE-small + Qdrant),Q348,Finance,exact_keyword,FIN-03,FIN-03-V2-S02,1.0,1.0,FIN-03-V2-S02
+semantic,Semantic (BGE-small + Qdrant),Q349,Finance,exact_keyword,FIN-03,FIN-03-V2-S02,2.0,1.0,FIN-03-V2-S03
+semantic,Semantic (BGE-small + Qdrant),Q350,Finance,exact_keyword,FIN-03,FIN-03-V2-S02,1.0,1.0,FIN-03-V2-S02
+semantic,Semantic (BGE-small + Qdrant),Q351,Finance,exact_keyword,FIN-03,FIN-03-V2-S02,1.0,1.0,FIN-03-V2-S02
+semantic,Semantic (BGE-small + Qdrant),Q352,Finance,exact_keyword,FIN-03,FIN-03-V2-S02,2.0,1.0,FIN-03-V2-S05
+semantic,Semantic (BGE-small + Qdrant),Q353,Finance,exact_keyword,FIN-03,FIN-03-V2-S03,1.0,1.0,FIN-03-V2-S03
+semantic,Semantic (BGE-small + Qdrant),Q354,Finance,exact_keyword,FIN-03,FIN-03-V2-S03,2.0,1.0,FIN-03-V2-S04
+semantic,Semantic (BGE-small + Qdrant),Q355,Finance,exact_keyword,FIN-03,FIN-03-V2-S03,1.0,1.0,FIN-03-V2-S03
+semantic,Semantic (BGE-small + Qdrant),Q356,Finance,exact_keyword,FIN-03,FIN-03-V2-S03,1.0,1.0,FIN-03-V2-S03
+semantic,Semantic (BGE-small + Qdrant),Q357,Finance,exact_keyword,FIN-03,FIN-03-V2-S03,3.0,1.0,FIN-03-V2-S01
+semantic,Semantic (BGE-small + Qdrant),Q358,Finance,exact_keyword,FIN-03,FIN-03-V2-S03,1.0,1.0,FIN-03-V2-S03
+semantic,Semantic (BGE-small + Qdrant),Q359,Finance,exact_keyword,FIN-03,FIN-03-V2-S03,3.0,1.0,FIN-03-V2-S01
+semantic,Semantic (BGE-small + Qdrant),Q360,Finance,semantic_paraphrase,FIN-03,FIN-03-V2-S03,1.0,1.0,FIN-03-V2-S03
+semantic,Semantic (BGE-small + Qdrant),Q385,IT,exact_keyword,IT-01,IT-01-V1-S02,1.0,1.0,IT-01-V1-S02
+semantic,Semantic (BGE-small + Qdrant),Q386,IT,exact_keyword,IT-01,IT-01-V1-S02,1.0,1.0,IT-01-V1-S02
+semantic,Semantic (BGE-small + Qdrant),Q387,IT,exact_keyword,IT-01,IT-01-V1-S02,1.0,1.0,IT-01-V1-S02
+semantic,Semantic (BGE-small + Qdrant),Q388,IT,exact_keyword,IT-01,IT-01-V1-S02,1.0,1.0,IT-01-V1-S02
+semantic,Semantic (BGE-small + Qdrant),Q389,IT,exact_keyword,IT-01,IT-01-V1-S02,1.0,1.0,IT-01-V1-S02
+semantic,Semantic (BGE-small + Qdrant),Q390,IT,semantic_paraphrase,IT-01,IT-01-V1-S02,1.0,1.0,IT-01-V1-S02
+semantic,Semantic (BGE-small + Qdrant),Q391,IT,exact_keyword,IT-01,IT-01-V1-S02,1.0,1.0,IT-01-V1-S02
+semantic,Semantic (BGE-small + Qdrant),Q392,IT,exact_keyword,IT-01,IT-01-V1-S02,2.0,2.0,HR-02-V1-S01
+semantic,Semantic (BGE-small + Qdrant),Q393,Company Policies,exact_keyword,POL-01,POL-01-V1-S01,1.0,1.0,POL-01-V1-S01
+semantic,Semantic (BGE-small + Qdrant),Q394,Company Policies,exact_keyword,POL-01,POL-01-V1-S01,3.0,3.0,HR-02-V1-S01
+semantic,Semantic (BGE-small + Qdrant),Q395,Company Policies,exact_keyword,POL-01,POL-01-V1-S01,2.0,2.0,IT-01-V1-S03
+semantic,Semantic (BGE-small + Qdrant),Q396,Company Policies,exact_keyword,POL-01,POL-01-V1-S01,2.0,2.0,IT-01-V1-S03
+semantic,Semantic (BGE-small + Qdrant),Q397,Company Policies,exact_keyword,POL-01,POL-01-V1-S01,1.0,1.0,POL-01-V1-S01
+semantic,Semantic (BGE-small + Qdrant),Q398,Company Policies,semantic_paraphrase,POL-01,POL-01-V1-S01,4.0,4.0,IT-01-V1-S01
+semantic,Semantic (BGE-small + Qdrant),Q399,Company Policies,exact_keyword,POL-01,POL-01-V1-S01,2.0,2.0,HR-11-V1-S04
+semantic,Semantic (BGE-small + Qdrant),Q400,Company Policies,exact_keyword,POL-01,POL-01-V1-S01,2.0,2.0,IT-01-V1-S02
+semantic,Semantic (BGE-small + Qdrant),Q425,HR,exact_keyword,HR-11,HR-11-V1-S02,1.0,1.0,HR-11-V1-S02
+semantic,Semantic (BGE-small + Qdrant),Q426,HR,exact_keyword,HR-11,HR-11-V1-S02,1.0,1.0,HR-11-V1-S02
+semantic,Semantic (BGE-small + Qdrant),Q427,HR,exact_keyword,HR-11,HR-11-V1-S02,1.0,1.0,HR-11-V1-S02
+semantic,Semantic (BGE-small + Qdrant),Q428,HR,semantic_paraphrase,HR-11,HR-11-V1-S02,1.0,1.0,HR-11-V1-S02
+semantic,Semantic (BGE-small + Qdrant),Q429,HR,exact_keyword,HR-11,HR-11-V1-S02,1.0,1.0,HR-11-V1-S02
+semantic,Semantic (BGE-small + Qdrant),Q430,HR,exact_keyword,HR-11,HR-11-V1-S02,1.0,1.0,HR-11-V1-S02
+semantic,Semantic (BGE-small + Qdrant),Q431,HR,semantic_paraphrase,HR-11,HR-11-V1-S02,1.0,1.0,HR-11-V1-S02
+semantic,Semantic (BGE-small + Qdrant),Q432,HR,exact_keyword,HR-11,HR-11-V1-S02,1.0,1.0,HR-11-V1-S02
+semantic,Semantic (BGE-small + Qdrant),Q489,HR,exact_keyword,HR-12,HR-12-V2-S05,1.0,1.0,HR-12-V2-S05
+semantic,Semantic (BGE-small + Qdrant),Q490,HR,exact_keyword,HR-12,HR-12-V2-S05,1.0,1.0,HR-12-V2-S05
+semantic,Semantic (BGE-small + Qdrant),Q491,HR,exact_keyword,HR-12,HR-12-V2-S05,1.0,1.0,HR-12-V2-S05
+semantic,Semantic (BGE-small + Qdrant),Q492,HR,exact_keyword,HR-12,HR-12-V2-S05,1.0,1.0,HR-12-V2-S05
+semantic,Semantic (BGE-small + Qdrant),Q493,HR,exact_keyword,HR-12,HR-12-V2-S05,1.0,1.0,HR-12-V2-S05
+semantic,Semantic (BGE-small + Qdrant),Q494,HR,exact_keyword,HR-12,HR-12-V2-S05,1.0,1.0,HR-12-V2-S05
+semantic,Semantic (BGE-small + Qdrant),Q495,HR,exact_keyword,HR-12,HR-12-V2-S05,1.0,1.0,HR-12-V2-S05
+semantic,Semantic (BGE-small + Qdrant),Q496,HR,exact_keyword,HR-12,HR-12-V2-S05,1.0,1.0,HR-12-V2-S05
+semantic,Semantic (BGE-small + Qdrant),Q497,HR,exact_keyword,HR-12,HR-12-V2-S06,1.0,1.0,HR-12-V2-S06
+semantic,Semantic (BGE-small + Qdrant),Q498,HR,exact_keyword,HR-12,HR-12-V2-S06,1.0,1.0,HR-12-V2-S06
+semantic,Semantic (BGE-small + Qdrant),Q499,HR,exact_keyword,HR-12,HR-12-V2-S06,1.0,1.0,HR-12-V2-S06
+semantic,Semantic (BGE-small + Qdrant),Q500,HR,semantic_paraphrase,HR-12,HR-12-V2-S06,1.0,1.0,HR-12-V2-S06
+semantic,Semantic (BGE-small + Qdrant),Q501,HR,exact_keyword,HR-12,HR-12-V2-S06,1.0,1.0,HR-12-V2-S06
+semantic,Semantic (BGE-small + Qdrant),Q502,HR,exact_keyword,HR-12,HR-12-V2-S06,1.0,1.0,HR-12-V2-S06
+semantic,Semantic (BGE-small + Qdrant),Q503,HR,exact_keyword,HR-12,HR-12-V2-S06,1.0,1.0,HR-12-V2-S06
+semantic,Semantic (BGE-small + Qdrant),Q504,HR,exact_keyword,HR-12,HR-12-V2-S06,1.0,1.0,HR-12-V2-S06
+semantic,Semantic (BGE-small + Qdrant),Q505,HR,exact_keyword,HR-04,HR-04-V2-S09,2.0,1.0,HR-04-V2-S03
+semantic,Semantic (BGE-small + Qdrant),Q506,HR,exact_keyword,HR-04,HR-04-V2-S09,2.0,1.0,HR-04-V2-S03
+semantic,Semantic (BGE-small + Qdrant),Q507,HR,exact_keyword,HR-04,HR-04-V2-S09,2.0,1.0,HR-04-V2-S03
+semantic,Semantic (BGE-small + Qdrant),Q508,HR,semantic_paraphrase,HR-04,HR-04-V2-S09,2.0,1.0,HR-04-V2-S03
+semantic,Semantic (BGE-small + Qdrant),Q509,HR,semantic_paraphrase,HR-04,HR-04-V2-S09,1.0,1.0,HR-04-V2-S09
+semantic,Semantic (BGE-small + Qdrant),Q510,HR,exact_keyword,HR-04,HR-04-V2-S09,1.0,1.0,HR-04-V2-S09
+semantic,Semantic (BGE-small + Qdrant),Q511,HR,exact_keyword,HR-04,HR-04-V2-S09,2.0,1.0,HR-04-V2-S03
+semantic,Semantic (BGE-small + Qdrant),Q512,HR,exact_keyword,HR-04,HR-04-V2-S09,3.0,1.0,HR-04-V2-S03
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q001,HR,exact_keyword,HR-01,HR-01-V1-S01,1.0,1.0,HR-01-V1-S01
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q002,HR,semantic_paraphrase,HR-01,HR-01-V1-S01,1.0,1.0,HR-01-V1-S01
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q003,HR,exact_keyword,HR-01,HR-01-V1-S01,1.0,1.0,HR-01-V1-S01
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q004,HR,exact_keyword,HR-01,HR-01-V1-S01,1.0,1.0,HR-01-V1-S01
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q005,HR,semantic_paraphrase,HR-01,HR-01-V1-S01,2.0,1.0,HR-01-V1-S03
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q006,HR,exact_keyword,HR-01,HR-01-V1-S01,1.0,1.0,HR-01-V1-S01
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q007,HR,exact_keyword,HR-01,HR-01-V1-S01,1.0,1.0,HR-01-V1-S01
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q008,HR,exact_keyword,HR-01,HR-01-V1-S01,1.0,1.0,HR-01-V1-S01
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q017,HR,exact_keyword,HR-02,HR-02-V1-S01,1.0,1.0,HR-02-V1-S01
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q018,HR,semantic_paraphrase,HR-02,HR-02-V1-S01,2.0,1.0,HR-02-V1-S02
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q019,HR,exact_keyword,HR-02,HR-02-V1-S01,2.0,1.0,HR-02-V1-S02
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q020,HR,semantic_paraphrase,HR-02,HR-02-V1-S01,2.0,1.0,HR-02-V1-S02
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q021,HR,exact_keyword,HR-02,HR-02-V1-S01,2.0,1.0,HR-02-V1-S02
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q022,HR,exact_keyword,HR-02,HR-02-V1-S01,1.0,1.0,HR-02-V1-S01
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q023,HR,exact_keyword,HR-02,HR-02-V1-S01,1.0,1.0,HR-02-V1-S01
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q024,HR,exact_keyword,HR-02,HR-02-V1-S01,1.0,1.0,HR-02-V1-S01
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q033,HR,exact_keyword,HR-03,HR-03-V1-S01,2.0,1.0,HR-03-V1-S04
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q034,HR,exact_keyword,HR-03,HR-03-V1-S01,1.0,1.0,HR-03-V1-S01
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q035,HR,exact_keyword,HR-03,HR-03-V1-S01,1.0,1.0,HR-03-V1-S01
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q036,HR,exact_keyword,HR-03,HR-03-V1-S01,1.0,1.0,HR-03-V1-S01
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q037,HR,exact_keyword,HR-03,HR-03-V1-S01,1.0,1.0,HR-03-V1-S01
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q038,HR,exact_keyword,HR-03,HR-03-V1-S01,1.0,1.0,HR-03-V1-S01
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q039,HR,semantic_paraphrase,HR-03,HR-03-V1-S01,5.0,1.0,HR-03-V1-S03
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q040,HR,exact_keyword,HR-03,HR-03-V1-S01,1.0,1.0,HR-03-V1-S01
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q065,HR,semantic_paraphrase,HR-04,HR-04-V2-S02,1.0,1.0,HR-04-V2-S02
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q066,HR,exact_keyword,HR-04,HR-04-V2-S02,1.0,1.0,HR-04-V2-S02
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q067,HR,exact_keyword,HR-04,HR-04-V2-S02,1.0,1.0,HR-04-V2-S02
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q068,HR,exact_keyword,HR-04,HR-04-V2-S02,1.0,1.0,HR-04-V2-S02
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q069,HR,exact_keyword,HR-04,HR-04-V2-S02,1.0,1.0,HR-04-V2-S02
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q070,HR,exact_keyword,HR-04,HR-04-V2-S02,1.0,1.0,HR-04-V2-S02
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q071,HR,exact_keyword,HR-04,HR-04-V2-S02,1.0,1.0,HR-04-V2-S02
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q072,HR,exact_keyword,HR-04,HR-04-V2-S02,1.0,1.0,HR-04-V2-S02
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q089,HR,exact_keyword,HR-04,HR-04-V2-S05,1.0,1.0,HR-04-V2-S05
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q090,HR,exact_keyword,HR-04,HR-04-V2-S05,1.0,1.0,HR-04-V2-S05
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q091,HR,exact_keyword,HR-04,HR-04-V2-S05,1.0,1.0,HR-04-V2-S05
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q092,HR,exact_keyword,HR-04,HR-04-V2-S05,1.0,1.0,HR-04-V2-S05
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q093,HR,exact_keyword,HR-04,HR-04-V2-S05,1.0,1.0,HR-04-V2-S05
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q094,HR,exact_keyword,HR-04,HR-04-V2-S05,1.0,1.0,HR-04-V2-S05
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q095,HR,semantic_paraphrase,HR-04,HR-04-V2-S05,1.0,1.0,HR-04-V2-S05
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q096,HR,exact_keyword,HR-04,HR-04-V2-S05,1.0,1.0,HR-04-V2-S05
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q121,Finance,exact_keyword,FIN-01,FIN-01-V1-S01,1.0,1.0,FIN-01-V1-S01
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q122,Finance,exact_keyword,FIN-01,FIN-01-V1-S01,1.0,1.0,FIN-01-V1-S01
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q123,Finance,exact_keyword,FIN-01,FIN-01-V1-S01,1.0,1.0,FIN-01-V1-S01
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q124,Finance,exact_keyword,FIN-01,FIN-01-V1-S01,2.0,2.0,HR-08-V1-S01
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q125,Finance,exact_keyword,FIN-01,FIN-01-V1-S01,1.0,1.0,FIN-01-V1-S01
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q126,Finance,exact_keyword,FIN-01,FIN-01-V1-S01,1.0,1.0,FIN-01-V1-S01
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q127,Finance,semantic_paraphrase,FIN-01,FIN-01-V1-S01,1.0,1.0,FIN-01-V1-S01
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q128,Finance,exact_keyword,FIN-01,FIN-01-V1-S01,1.0,1.0,FIN-01-V1-S01
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q145,Finance,exact_keyword,FIN-02,FIN-02-V1-S01,1.0,1.0,FIN-02-V1-S01
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q146,Finance,exact_keyword,FIN-02,FIN-02-V1-S01,1.0,1.0,FIN-02-V1-S01
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q147,Finance,exact_keyword,FIN-02,FIN-02-V1-S01,1.0,1.0,FIN-02-V1-S01
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q148,Finance,exact_keyword,FIN-02,FIN-02-V1-S01,1.0,1.0,FIN-02-V1-S01
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q149,Finance,exact_keyword,FIN-02,FIN-02-V1-S01,1.0,1.0,FIN-02-V1-S01
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q150,Finance,exact_keyword,FIN-02,FIN-02-V1-S01,1.0,1.0,FIN-02-V1-S01
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q151,Finance,exact_keyword,FIN-02,FIN-02-V1-S01,1.0,1.0,FIN-02-V1-S01
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q152,Finance,exact_keyword,FIN-02,FIN-02-V1-S01,1.0,1.0,FIN-02-V1-S01
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q177,HR,semantic_paraphrase,HR-10,HR-10-V1-S01,1.0,1.0,HR-10-V1-S01
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q178,HR,exact_keyword,HR-10,HR-10-V1-S01,1.0,1.0,HR-10-V1-S01
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q179,HR,exact_keyword,HR-10,HR-10-V1-S01,1.0,1.0,HR-10-V1-S01
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q180,HR,exact_keyword,HR-10,HR-10-V1-S01,1.0,1.0,HR-10-V1-S01
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q181,HR,exact_keyword,HR-10,HR-10-V1-S01,1.0,1.0,HR-10-V1-S01
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q182,HR,exact_keyword,HR-10,HR-10-V1-S01,1.0,1.0,HR-10-V1-S01
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q183,HR,exact_keyword,HR-10,HR-10-V1-S01,1.0,1.0,HR-10-V1-S01
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q184,HR,semantic_paraphrase,HR-10,HR-10-V1-S01,3.0,2.0,FIN-03-V2-S04
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q185,HR,exact_keyword,HR-10,HR-10-V1-S02,1.0,1.0,HR-10-V1-S02
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q186,HR,exact_keyword,HR-10,HR-10-V1-S02,1.0,1.0,HR-10-V1-S02
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q187,HR,exact_keyword,HR-10,HR-10-V1-S02,1.0,1.0,HR-10-V1-S02
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q188,HR,exact_keyword,HR-10,HR-10-V1-S02,1.0,1.0,HR-10-V1-S02
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q189,HR,exact_keyword,HR-10,HR-10-V1-S02,1.0,1.0,HR-10-V1-S02
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q190,HR,exact_keyword,HR-10,HR-10-V1-S02,3.0,3.0,FIN-03-V2-S01
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q191,HR,semantic_paraphrase,HR-10,HR-10-V1-S02,1.0,1.0,HR-10-V1-S02
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q192,HR,exact_keyword,HR-10,HR-10-V1-S02,1.0,1.0,HR-10-V1-S02
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q225,HR,semantic_paraphrase,HR-06,HR-06-V1-S01,1.0,1.0,HR-06-V1-S01
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q226,HR,exact_keyword,HR-06,HR-06-V1-S01,1.0,1.0,HR-06-V1-S01
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q227,HR,exact_keyword,HR-06,HR-06-V1-S01,1.0,1.0,HR-06-V1-S01
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q228,HR,exact_keyword,HR-06,HR-06-V1-S01,1.0,1.0,HR-06-V1-S01
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q229,HR,exact_keyword,HR-06,HR-06-V1-S01,2.0,2.0,HR-12-V2-S03
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q230,HR,exact_keyword,HR-06,HR-06-V1-S01,2.0,2.0,HR-12-V2-S03
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q231,HR,exact_keyword,HR-06,HR-06-V1-S01,1.0,1.0,HR-06-V1-S01
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q232,HR,semantic_paraphrase,HR-06,HR-06-V1-S01,6.0,5.0,HR-12-V2-S01
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q257,HR,exact_keyword,HR-05,HR-05-V1-S02,1.0,1.0,HR-05-V1-S02
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q258,HR,exact_keyword,HR-05,HR-05-V1-S02,1.0,1.0,HR-05-V1-S02
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q259,HR,exact_keyword,HR-05,HR-05-V1-S02,1.0,1.0,HR-05-V1-S02
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q260,HR,exact_keyword,HR-05,HR-05-V1-S02,1.0,1.0,HR-05-V1-S02
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q261,HR,semantic_paraphrase,HR-05,HR-05-V1-S02,1.0,1.0,HR-05-V1-S02
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q262,HR,semantic_paraphrase,HR-05,HR-05-V1-S02,2.0,2.0,HR-12-V2-S02
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q263,HR,exact_keyword,HR-05,HR-05-V1-S02,1.0,1.0,HR-05-V1-S02
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q264,HR,exact_keyword,HR-05,HR-05-V1-S02,1.0,1.0,HR-05-V1-S02
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q273,HR,exact_keyword,HR-07,HR-07-V1-S01,1.0,1.0,HR-07-V1-S01
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q274,HR,exact_keyword,HR-07,HR-07-V1-S01,1.0,1.0,HR-07-V1-S01
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q275,HR,exact_keyword,HR-07,HR-07-V1-S01,1.0,1.0,HR-07-V1-S01
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q276,HR,exact_keyword,HR-07,HR-07-V1-S01,1.0,1.0,HR-07-V1-S01
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q277,HR,exact_keyword,HR-07,HR-07-V1-S01,2.0,2.0,FIN-02-V1-S01
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q278,HR,exact_keyword,HR-07,HR-07-V1-S01,1.0,1.0,HR-07-V1-S01
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q279,HR,exact_keyword,HR-07,HR-07-V1-S01,1.0,1.0,HR-07-V1-S01
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q280,HR,semantic_paraphrase,HR-07,HR-07-V1-S01,2.0,2.0,FIN-01-V1-S01
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q297,HR,exact_keyword,HR-08,HR-08-V1-S01,1.0,1.0,HR-08-V1-S01
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q298,HR,semantic_paraphrase,HR-08,HR-08-V1-S01,1.0,1.0,HR-08-V1-S01
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q299,HR,exact_keyword,HR-08,HR-08-V1-S01,1.0,1.0,HR-08-V1-S01
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q300,HR,exact_keyword,HR-08,HR-08-V1-S01,1.0,1.0,HR-08-V1-S01
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q301,HR,semantic_paraphrase,HR-08,HR-08-V1-S01,1.0,1.0,HR-08-V1-S01
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q302,HR,exact_keyword,HR-08,HR-08-V1-S01,2.0,2.0,FIN-02-V1-S01
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q303,HR,exact_keyword,HR-08,HR-08-V1-S01,1.0,1.0,HR-08-V1-S01
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q304,HR,exact_keyword,HR-08,HR-08-V1-S01,1.0,1.0,HR-08-V1-S01
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q321,HR,exact_keyword,HR-09,HR-09-V1-S02,1.0,1.0,HR-09-V1-S02
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q322,HR,exact_keyword,HR-09,HR-09-V1-S02,1.0,1.0,HR-09-V1-S02
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q323,HR,exact_keyword,HR-09,HR-09-V1-S02,1.0,1.0,HR-09-V1-S02
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q324,HR,exact_keyword,HR-09,HR-09-V1-S02,1.0,1.0,HR-09-V1-S02
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q325,HR,exact_keyword,HR-09,HR-09-V1-S02,1.0,1.0,HR-09-V1-S02
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q326,HR,exact_keyword,HR-09,HR-09-V1-S02,1.0,1.0,HR-09-V1-S02
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q327,HR,exact_keyword,HR-09,HR-09-V1-S02,1.0,1.0,HR-09-V1-S02
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q328,HR,exact_keyword,HR-09,HR-09-V1-S02,1.0,1.0,HR-09-V1-S02
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q345,Finance,exact_keyword,FIN-03,FIN-03-V2-S02,1.0,1.0,FIN-03-V2-S02
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q346,Finance,exact_keyword,FIN-03,FIN-03-V2-S02,1.0,1.0,FIN-03-V2-S02
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q347,Finance,exact_keyword,FIN-03,FIN-03-V2-S02,1.0,1.0,FIN-03-V2-S02
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q348,Finance,exact_keyword,FIN-03,FIN-03-V2-S02,1.0,1.0,FIN-03-V2-S02
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q349,Finance,exact_keyword,FIN-03,FIN-03-V2-S02,1.0,1.0,FIN-03-V2-S02
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q350,Finance,exact_keyword,FIN-03,FIN-03-V2-S02,1.0,1.0,FIN-03-V2-S02
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q351,Finance,exact_keyword,FIN-03,FIN-03-V2-S02,1.0,1.0,FIN-03-V2-S02
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q352,Finance,exact_keyword,FIN-03,FIN-03-V2-S02,2.0,1.0,FIN-03-V2-S05
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q353,Finance,exact_keyword,FIN-03,FIN-03-V2-S03,1.0,1.0,FIN-03-V2-S03
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q354,Finance,exact_keyword,FIN-03,FIN-03-V2-S03,1.0,1.0,FIN-03-V2-S03
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q355,Finance,exact_keyword,FIN-03,FIN-03-V2-S03,1.0,1.0,FIN-03-V2-S03
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q356,Finance,exact_keyword,FIN-03,FIN-03-V2-S03,1.0,1.0,FIN-03-V2-S03
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q357,Finance,exact_keyword,FIN-03,FIN-03-V2-S03,3.0,1.0,FIN-03-V2-S01
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q358,Finance,exact_keyword,FIN-03,FIN-03-V2-S03,1.0,1.0,FIN-03-V2-S03
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q359,Finance,exact_keyword,FIN-03,FIN-03-V2-S03,2.0,1.0,FIN-03-V2-S01
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q360,Finance,semantic_paraphrase,FIN-03,FIN-03-V2-S03,1.0,1.0,FIN-03-V2-S03
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q385,IT,exact_keyword,IT-01,IT-01-V1-S02,1.0,1.0,IT-01-V1-S02
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q386,IT,exact_keyword,IT-01,IT-01-V1-S02,1.0,1.0,IT-01-V1-S02
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q387,IT,exact_keyword,IT-01,IT-01-V1-S02,1.0,1.0,IT-01-V1-S02
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q388,IT,exact_keyword,IT-01,IT-01-V1-S02,1.0,1.0,IT-01-V1-S02
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q389,IT,exact_keyword,IT-01,IT-01-V1-S02,1.0,1.0,IT-01-V1-S02
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q390,IT,semantic_paraphrase,IT-01,IT-01-V1-S02,3.0,3.0,HR-02-V1-S01
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q391,IT,exact_keyword,IT-01,IT-01-V1-S02,1.0,1.0,IT-01-V1-S02
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q392,IT,exact_keyword,IT-01,IT-01-V1-S02,2.0,2.0,HR-02-V1-S01
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q393,Company Policies,exact_keyword,POL-01,POL-01-V1-S01,1.0,1.0,POL-01-V1-S01
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q394,Company Policies,exact_keyword,POL-01,POL-01-V1-S01,2.0,2.0,HR-02-V1-S01
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q395,Company Policies,exact_keyword,POL-01,POL-01-V1-S01,2.0,2.0,IT-01-V1-S03
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q396,Company Policies,exact_keyword,POL-01,POL-01-V1-S01,2.0,2.0,IT-01-V1-S03
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q397,Company Policies,exact_keyword,POL-01,POL-01-V1-S01,1.0,1.0,POL-01-V1-S01
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q398,Company Policies,semantic_paraphrase,POL-01,POL-01-V1-S01,2.0,2.0,HR-04-V2-S03
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q399,Company Policies,exact_keyword,POL-01,POL-01-V1-S01,1.0,1.0,POL-01-V1-S01
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q400,Company Policies,exact_keyword,POL-01,POL-01-V1-S01,1.0,1.0,POL-01-V1-S01
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q425,HR,exact_keyword,HR-11,HR-11-V1-S02,1.0,1.0,HR-11-V1-S02
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q426,HR,exact_keyword,HR-11,HR-11-V1-S02,1.0,1.0,HR-11-V1-S02
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q427,HR,exact_keyword,HR-11,HR-11-V1-S02,1.0,1.0,HR-11-V1-S02
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q428,HR,semantic_paraphrase,HR-11,HR-11-V1-S02,1.0,1.0,HR-11-V1-S02
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q429,HR,exact_keyword,HR-11,HR-11-V1-S02,1.0,1.0,HR-11-V1-S02
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q430,HR,exact_keyword,HR-11,HR-11-V1-S02,1.0,1.0,HR-11-V1-S02
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q431,HR,semantic_paraphrase,HR-11,HR-11-V1-S02,1.0,1.0,HR-11-V1-S02
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q432,HR,exact_keyword,HR-11,HR-11-V1-S02,1.0,1.0,HR-11-V1-S02
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q489,HR,exact_keyword,HR-12,HR-12-V2-S05,1.0,1.0,HR-12-V2-S05
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q490,HR,exact_keyword,HR-12,HR-12-V2-S05,1.0,1.0,HR-12-V2-S05
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q491,HR,exact_keyword,HR-12,HR-12-V2-S05,1.0,1.0,HR-12-V2-S05
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q492,HR,exact_keyword,HR-12,HR-12-V2-S05,1.0,1.0,HR-12-V2-S05
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q493,HR,exact_keyword,HR-12,HR-12-V2-S05,1.0,1.0,HR-12-V2-S05
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q494,HR,exact_keyword,HR-12,HR-12-V2-S05,1.0,1.0,HR-12-V2-S05
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q495,HR,exact_keyword,HR-12,HR-12-V2-S05,1.0,1.0,HR-12-V2-S05
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q496,HR,exact_keyword,HR-12,HR-12-V2-S05,1.0,1.0,HR-12-V2-S05
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q497,HR,exact_keyword,HR-12,HR-12-V2-S06,1.0,1.0,HR-12-V2-S06
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q498,HR,exact_keyword,HR-12,HR-12-V2-S06,1.0,1.0,HR-12-V2-S06
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q499,HR,exact_keyword,HR-12,HR-12-V2-S06,1.0,1.0,HR-12-V2-S06
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q500,HR,semantic_paraphrase,HR-12,HR-12-V2-S06,1.0,1.0,HR-12-V2-S06
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q501,HR,exact_keyword,HR-12,HR-12-V2-S06,1.0,1.0,HR-12-V2-S06
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q502,HR,exact_keyword,HR-12,HR-12-V2-S06,1.0,1.0,HR-12-V2-S06
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q503,HR,exact_keyword,HR-12,HR-12-V2-S06,1.0,1.0,HR-12-V2-S06
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q504,HR,exact_keyword,HR-12,HR-12-V2-S06,1.0,1.0,HR-12-V2-S06
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q505,HR,exact_keyword,HR-04,HR-04-V2-S09,1.0,1.0,HR-04-V2-S09
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q506,HR,exact_keyword,HR-04,HR-04-V2-S09,1.0,1.0,HR-04-V2-S09
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q507,HR,exact_keyword,HR-04,HR-04-V2-S09,1.0,1.0,HR-04-V2-S09
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q508,HR,semantic_paraphrase,HR-04,HR-04-V2-S09,1.0,1.0,HR-04-V2-S09
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q509,HR,semantic_paraphrase,HR-04,HR-04-V2-S09,2.0,1.0,HR-04-V2-S01
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q510,HR,exact_keyword,HR-04,HR-04-V2-S09,1.0,1.0,HR-04-V2-S09
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q511,HR,exact_keyword,HR-04,HR-04-V2-S09,1.0,1.0,HR-04-V2-S09
+hybrid_rrf,Hybrid (Semantic + BM25 RRF),Q512,HR,exact_keyword,HR-04,HR-04-V2-S09,2.0,1.0,HR-04-V2-S03
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q001,HR,exact_keyword,HR-01,HR-01-V1-S01,1.0,1.0,HR-01-V1-S01
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q002,HR,semantic_paraphrase,HR-01,HR-01-V1-S01,1.0,1.0,HR-01-V1-S01
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q003,HR,exact_keyword,HR-01,HR-01-V1-S01,1.0,1.0,HR-01-V1-S01
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q004,HR,exact_keyword,HR-01,HR-01-V1-S01,1.0,1.0,HR-01-V1-S01
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q005,HR,semantic_paraphrase,HR-01,HR-01-V1-S01,2.0,1.0,HR-01-V1-S03
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q006,HR,exact_keyword,HR-01,HR-01-V1-S01,1.0,1.0,HR-01-V1-S01
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q007,HR,exact_keyword,HR-01,HR-01-V1-S01,1.0,1.0,HR-01-V1-S01
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q008,HR,exact_keyword,HR-01,HR-01-V1-S01,1.0,1.0,HR-01-V1-S01
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q017,HR,exact_keyword,HR-02,HR-02-V1-S01,1.0,1.0,HR-02-V1-S01
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q018,HR,semantic_paraphrase,HR-02,HR-02-V1-S01,2.0,1.0,HR-02-V1-S02
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q019,HR,exact_keyword,HR-02,HR-02-V1-S01,2.0,1.0,HR-02-V1-S02
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q020,HR,semantic_paraphrase,HR-02,HR-02-V1-S01,3.0,2.0,IT-01-V1-S02
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q021,HR,exact_keyword,HR-02,HR-02-V1-S01,1.0,1.0,HR-02-V1-S01
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q022,HR,exact_keyword,HR-02,HR-02-V1-S01,1.0,1.0,HR-02-V1-S01
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q023,HR,exact_keyword,HR-02,HR-02-V1-S01,1.0,1.0,HR-02-V1-S01
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q024,HR,exact_keyword,HR-02,HR-02-V1-S01,1.0,1.0,HR-02-V1-S01
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q033,HR,exact_keyword,HR-03,HR-03-V1-S01,2.0,1.0,HR-03-V1-S04
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q034,HR,exact_keyword,HR-03,HR-03-V1-S01,1.0,1.0,HR-03-V1-S01
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q035,HR,exact_keyword,HR-03,HR-03-V1-S01,1.0,1.0,HR-03-V1-S01
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q036,HR,exact_keyword,HR-03,HR-03-V1-S01,1.0,1.0,HR-03-V1-S01
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q037,HR,exact_keyword,HR-03,HR-03-V1-S01,1.0,1.0,HR-03-V1-S01
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q038,HR,exact_keyword,HR-03,HR-03-V1-S01,1.0,1.0,HR-03-V1-S01
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q039,HR,semantic_paraphrase,HR-03,HR-03-V1-S01,1.0,1.0,HR-03-V1-S01
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q040,HR,exact_keyword,HR-03,HR-03-V1-S01,1.0,1.0,HR-03-V1-S01
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q065,HR,semantic_paraphrase,HR-04,HR-04-V2-S02,1.0,1.0,HR-04-V2-S02
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q066,HR,exact_keyword,HR-04,HR-04-V2-S02,1.0,1.0,HR-04-V2-S02
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q067,HR,exact_keyword,HR-04,HR-04-V2-S02,1.0,1.0,HR-04-V2-S02
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q068,HR,exact_keyword,HR-04,HR-04-V2-S02,1.0,1.0,HR-04-V2-S02
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q069,HR,exact_keyword,HR-04,HR-04-V2-S02,1.0,1.0,HR-04-V2-S02
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q070,HR,exact_keyword,HR-04,HR-04-V2-S02,1.0,1.0,HR-04-V2-S02
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q071,HR,exact_keyword,HR-04,HR-04-V2-S02,1.0,1.0,HR-04-V2-S02
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q072,HR,exact_keyword,HR-04,HR-04-V2-S02,1.0,1.0,HR-04-V2-S02
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q089,HR,exact_keyword,HR-04,HR-04-V2-S05,1.0,1.0,HR-04-V2-S05
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q090,HR,exact_keyword,HR-04,HR-04-V2-S05,1.0,1.0,HR-04-V2-S05
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q091,HR,exact_keyword,HR-04,HR-04-V2-S05,1.0,1.0,HR-04-V2-S05
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q092,HR,exact_keyword,HR-04,HR-04-V2-S05,1.0,1.0,HR-04-V2-S05
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q093,HR,exact_keyword,HR-04,HR-04-V2-S05,1.0,1.0,HR-04-V2-S05
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q094,HR,exact_keyword,HR-04,HR-04-V2-S05,1.0,1.0,HR-04-V2-S05
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q095,HR,semantic_paraphrase,HR-04,HR-04-V2-S05,1.0,1.0,HR-04-V2-S05
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q096,HR,exact_keyword,HR-04,HR-04-V2-S05,1.0,1.0,HR-04-V2-S05
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q121,Finance,exact_keyword,FIN-01,FIN-01-V1-S01,1.0,1.0,FIN-01-V1-S01
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q122,Finance,exact_keyword,FIN-01,FIN-01-V1-S01,1.0,1.0,FIN-01-V1-S01
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q123,Finance,exact_keyword,FIN-01,FIN-01-V1-S01,1.0,1.0,FIN-01-V1-S01
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q124,Finance,exact_keyword,FIN-01,FIN-01-V1-S01,1.0,1.0,FIN-01-V1-S01
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q125,Finance,exact_keyword,FIN-01,FIN-01-V1-S01,2.0,2.0,HR-08-V1-S01
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q126,Finance,exact_keyword,FIN-01,FIN-01-V1-S01,1.0,1.0,FIN-01-V1-S01
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q127,Finance,semantic_paraphrase,FIN-01,FIN-01-V1-S01,1.0,1.0,FIN-01-V1-S01
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q128,Finance,exact_keyword,FIN-01,FIN-01-V1-S01,1.0,1.0,FIN-01-V1-S01
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q145,Finance,exact_keyword,FIN-02,FIN-02-V1-S01,1.0,1.0,FIN-02-V1-S01
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q146,Finance,exact_keyword,FIN-02,FIN-02-V1-S01,1.0,1.0,FIN-02-V1-S01
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q147,Finance,exact_keyword,FIN-02,FIN-02-V1-S01,1.0,1.0,FIN-02-V1-S01
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q148,Finance,exact_keyword,FIN-02,FIN-02-V1-S01,1.0,1.0,FIN-02-V1-S01
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q149,Finance,exact_keyword,FIN-02,FIN-02-V1-S01,1.0,1.0,FIN-02-V1-S01
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q150,Finance,exact_keyword,FIN-02,FIN-02-V1-S01,1.0,1.0,FIN-02-V1-S01
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q151,Finance,exact_keyword,FIN-02,FIN-02-V1-S01,1.0,1.0,FIN-02-V1-S01
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q152,Finance,exact_keyword,FIN-02,FIN-02-V1-S01,1.0,1.0,FIN-02-V1-S01
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q177,HR,semantic_paraphrase,HR-10,HR-10-V1-S01,1.0,1.0,HR-10-V1-S01
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q178,HR,exact_keyword,HR-10,HR-10-V1-S01,1.0,1.0,HR-10-V1-S01
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q179,HR,exact_keyword,HR-10,HR-10-V1-S01,1.0,1.0,HR-10-V1-S01
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q180,HR,exact_keyword,HR-10,HR-10-V1-S01,1.0,1.0,HR-10-V1-S01
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q181,HR,exact_keyword,HR-10,HR-10-V1-S01,1.0,1.0,HR-10-V1-S01
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q182,HR,exact_keyword,HR-10,HR-10-V1-S01,1.0,1.0,HR-10-V1-S01
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q183,HR,exact_keyword,HR-10,HR-10-V1-S01,1.0,1.0,HR-10-V1-S01
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q184,HR,semantic_paraphrase,HR-10,HR-10-V1-S01,5.0,2.0,FIN-03-V2-S04
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q185,HR,exact_keyword,HR-10,HR-10-V1-S02,1.0,1.0,HR-10-V1-S02
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q186,HR,exact_keyword,HR-10,HR-10-V1-S02,1.0,1.0,HR-10-V1-S02
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q187,HR,exact_keyword,HR-10,HR-10-V1-S02,1.0,1.0,HR-10-V1-S02
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q188,HR,exact_keyword,HR-10,HR-10-V1-S02,1.0,1.0,HR-10-V1-S02
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q189,HR,exact_keyword,HR-10,HR-10-V1-S02,1.0,1.0,HR-10-V1-S02
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q190,HR,exact_keyword,HR-10,HR-10-V1-S02,1.0,1.0,HR-10-V1-S02
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q191,HR,semantic_paraphrase,HR-10,HR-10-V1-S02,1.0,1.0,HR-10-V1-S02
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q192,HR,exact_keyword,HR-10,HR-10-V1-S02,1.0,1.0,HR-10-V1-S02
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q225,HR,semantic_paraphrase,HR-06,HR-06-V1-S01,1.0,1.0,HR-06-V1-S01
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q226,HR,exact_keyword,HR-06,HR-06-V1-S01,1.0,1.0,HR-06-V1-S01
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q227,HR,exact_keyword,HR-06,HR-06-V1-S01,1.0,1.0,HR-06-V1-S01
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q228,HR,exact_keyword,HR-06,HR-06-V1-S01,2.0,2.0,HR-03-V1-S03
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q229,HR,exact_keyword,HR-06,HR-06-V1-S01,2.0,2.0,HR-12-V2-S03
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q230,HR,exact_keyword,HR-06,HR-06-V1-S01,1.0,1.0,HR-06-V1-S01
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q231,HR,exact_keyword,HR-06,HR-06-V1-S01,1.0,1.0,HR-06-V1-S01
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q232,HR,semantic_paraphrase,HR-06,HR-06-V1-S01,2.0,1.0,HR-06-V1-S02
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q257,HR,exact_keyword,HR-05,HR-05-V1-S02,1.0,1.0,HR-05-V1-S02
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q258,HR,exact_keyword,HR-05,HR-05-V1-S02,1.0,1.0,HR-05-V1-S02
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q259,HR,exact_keyword,HR-05,HR-05-V1-S02,1.0,1.0,HR-05-V1-S02
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q260,HR,exact_keyword,HR-05,HR-05-V1-S02,1.0,1.0,HR-05-V1-S02
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q261,HR,semantic_paraphrase,HR-05,HR-05-V1-S02,1.0,1.0,HR-05-V1-S02
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q262,HR,semantic_paraphrase,HR-05,HR-05-V1-S02,2.0,2.0,HR-12-V2-S02
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q263,HR,exact_keyword,HR-05,HR-05-V1-S02,1.0,1.0,HR-05-V1-S02
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q264,HR,exact_keyword,HR-05,HR-05-V1-S02,1.0,1.0,HR-05-V1-S02
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q273,HR,exact_keyword,HR-07,HR-07-V1-S01,1.0,1.0,HR-07-V1-S01
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q274,HR,exact_keyword,HR-07,HR-07-V1-S01,1.0,1.0,HR-07-V1-S01
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q275,HR,exact_keyword,HR-07,HR-07-V1-S01,1.0,1.0,HR-07-V1-S01
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q276,HR,exact_keyword,HR-07,HR-07-V1-S01,1.0,1.0,HR-07-V1-S01
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q277,HR,exact_keyword,HR-07,HR-07-V1-S01,2.0,2.0,FIN-02-V1-S01
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q278,HR,exact_keyword,HR-07,HR-07-V1-S01,1.0,1.0,HR-07-V1-S01
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q279,HR,exact_keyword,HR-07,HR-07-V1-S01,1.0,1.0,HR-07-V1-S01
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q280,HR,semantic_paraphrase,HR-07,HR-07-V1-S01,1.0,1.0,HR-07-V1-S01
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q297,HR,exact_keyword,HR-08,HR-08-V1-S01,1.0,1.0,HR-08-V1-S01
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q298,HR,semantic_paraphrase,HR-08,HR-08-V1-S01,1.0,1.0,HR-08-V1-S01
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q299,HR,exact_keyword,HR-08,HR-08-V1-S01,1.0,1.0,HR-08-V1-S01
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q300,HR,exact_keyword,HR-08,HR-08-V1-S01,1.0,1.0,HR-08-V1-S01
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q301,HR,semantic_paraphrase,HR-08,HR-08-V1-S01,1.0,1.0,HR-08-V1-S01
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q302,HR,exact_keyword,HR-08,HR-08-V1-S01,2.0,2.0,FIN-02-V1-S01
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q303,HR,exact_keyword,HR-08,HR-08-V1-S01,1.0,1.0,HR-08-V1-S01
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q304,HR,exact_keyword,HR-08,HR-08-V1-S01,1.0,1.0,HR-08-V1-S01
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q321,HR,exact_keyword,HR-09,HR-09-V1-S02,1.0,1.0,HR-09-V1-S02
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q322,HR,exact_keyword,HR-09,HR-09-V1-S02,1.0,1.0,HR-09-V1-S02
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q323,HR,exact_keyword,HR-09,HR-09-V1-S02,1.0,1.0,HR-09-V1-S02
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q324,HR,exact_keyword,HR-09,HR-09-V1-S02,1.0,1.0,HR-09-V1-S02
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q325,HR,exact_keyword,HR-09,HR-09-V1-S02,1.0,1.0,HR-09-V1-S02
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q326,HR,exact_keyword,HR-09,HR-09-V1-S02,1.0,1.0,HR-09-V1-S02
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q327,HR,exact_keyword,HR-09,HR-09-V1-S02,1.0,1.0,HR-09-V1-S02
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q328,HR,exact_keyword,HR-09,HR-09-V1-S02,1.0,1.0,HR-09-V1-S02
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q345,Finance,exact_keyword,FIN-03,FIN-03-V2-S02,1.0,1.0,FIN-03-V2-S02
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q346,Finance,exact_keyword,FIN-03,FIN-03-V2-S02,1.0,1.0,FIN-03-V2-S02
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q347,Finance,exact_keyword,FIN-03,FIN-03-V2-S02,1.0,1.0,FIN-03-V2-S02
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q348,Finance,exact_keyword,FIN-03,FIN-03-V2-S02,1.0,1.0,FIN-03-V2-S02
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q349,Finance,exact_keyword,FIN-03,FIN-03-V2-S02,1.0,1.0,FIN-03-V2-S02
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q350,Finance,exact_keyword,FIN-03,FIN-03-V2-S02,1.0,1.0,FIN-03-V2-S02
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q351,Finance,exact_keyword,FIN-03,FIN-03-V2-S02,1.0,1.0,FIN-03-V2-S02
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q352,Finance,exact_keyword,FIN-03,FIN-03-V2-S02,2.0,1.0,FIN-03-V2-S05
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q353,Finance,exact_keyword,FIN-03,FIN-03-V2-S03,1.0,1.0,FIN-03-V2-S03
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q354,Finance,exact_keyword,FIN-03,FIN-03-V2-S03,1.0,1.0,FIN-03-V2-S03
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q355,Finance,exact_keyword,FIN-03,FIN-03-V2-S03,1.0,1.0,FIN-03-V2-S03
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q356,Finance,exact_keyword,FIN-03,FIN-03-V2-S03,1.0,1.0,FIN-03-V2-S03
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q357,Finance,exact_keyword,FIN-03,FIN-03-V2-S03,3.0,1.0,FIN-03-V2-S01
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q358,Finance,exact_keyword,FIN-03,FIN-03-V2-S03,1.0,1.0,FIN-03-V2-S03
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q359,Finance,exact_keyword,FIN-03,FIN-03-V2-S03,2.0,1.0,FIN-03-V2-S01
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q360,Finance,semantic_paraphrase,FIN-03,FIN-03-V2-S03,1.0,1.0,FIN-03-V2-S03
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q385,IT,exact_keyword,IT-01,IT-01-V1-S02,1.0,1.0,IT-01-V1-S02
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q386,IT,exact_keyword,IT-01,IT-01-V1-S02,1.0,1.0,IT-01-V1-S02
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q387,IT,exact_keyword,IT-01,IT-01-V1-S02,1.0,1.0,IT-01-V1-S02
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q388,IT,exact_keyword,IT-01,IT-01-V1-S02,1.0,1.0,IT-01-V1-S02
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q389,IT,exact_keyword,IT-01,IT-01-V1-S02,1.0,1.0,IT-01-V1-S02
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q390,IT,semantic_paraphrase,IT-01,IT-01-V1-S02,1.0,1.0,IT-01-V1-S02
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q391,IT,exact_keyword,IT-01,IT-01-V1-S02,1.0,1.0,IT-01-V1-S02
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q392,IT,exact_keyword,IT-01,IT-01-V1-S02,1.0,1.0,IT-01-V1-S02
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q393,Company Policies,exact_keyword,POL-01,POL-01-V1-S01,1.0,1.0,POL-01-V1-S01
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q394,Company Policies,exact_keyword,POL-01,POL-01-V1-S01,1.0,1.0,POL-01-V1-S01
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q395,Company Policies,exact_keyword,POL-01,POL-01-V1-S01,1.0,1.0,POL-01-V1-S01
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q396,Company Policies,exact_keyword,POL-01,POL-01-V1-S01,1.0,1.0,POL-01-V1-S01
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q397,Company Policies,exact_keyword,POL-01,POL-01-V1-S01,1.0,1.0,POL-01-V1-S01
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q398,Company Policies,semantic_paraphrase,POL-01,POL-01-V1-S01,2.0,2.0,HR-04-V2-S03
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q399,Company Policies,exact_keyword,POL-01,POL-01-V1-S01,1.0,1.0,POL-01-V1-S01
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q400,Company Policies,exact_keyword,POL-01,POL-01-V1-S01,1.0,1.0,POL-01-V1-S01
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q425,HR,exact_keyword,HR-11,HR-11-V1-S02,1.0,1.0,HR-11-V1-S02
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q426,HR,exact_keyword,HR-11,HR-11-V1-S02,1.0,1.0,HR-11-V1-S02
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q427,HR,exact_keyword,HR-11,HR-11-V1-S02,1.0,1.0,HR-11-V1-S02
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q428,HR,semantic_paraphrase,HR-11,HR-11-V1-S02,1.0,1.0,HR-11-V1-S02
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q429,HR,exact_keyword,HR-11,HR-11-V1-S02,1.0,1.0,HR-11-V1-S02
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q430,HR,exact_keyword,HR-11,HR-11-V1-S02,1.0,1.0,HR-11-V1-S02
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q431,HR,semantic_paraphrase,HR-11,HR-11-V1-S02,1.0,1.0,HR-11-V1-S02
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q432,HR,exact_keyword,HR-11,HR-11-V1-S02,1.0,1.0,HR-11-V1-S02
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q489,HR,exact_keyword,HR-12,HR-12-V2-S05,1.0,1.0,HR-12-V2-S05
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q490,HR,exact_keyword,HR-12,HR-12-V2-S05,1.0,1.0,HR-12-V2-S05
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q491,HR,exact_keyword,HR-12,HR-12-V2-S05,1.0,1.0,HR-12-V2-S05
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q492,HR,exact_keyword,HR-12,HR-12-V2-S05,1.0,1.0,HR-12-V2-S05
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q493,HR,exact_keyword,HR-12,HR-12-V2-S05,1.0,1.0,HR-12-V2-S05
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q494,HR,exact_keyword,HR-12,HR-12-V2-S05,1.0,1.0,HR-12-V2-S05
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q495,HR,exact_keyword,HR-12,HR-12-V2-S05,1.0,1.0,HR-12-V2-S05
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q496,HR,exact_keyword,HR-12,HR-12-V2-S05,1.0,1.0,HR-12-V2-S05
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q497,HR,exact_keyword,HR-12,HR-12-V2-S06,1.0,1.0,HR-12-V2-S06
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q498,HR,exact_keyword,HR-12,HR-12-V2-S06,1.0,1.0,HR-12-V2-S06
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q499,HR,exact_keyword,HR-12,HR-12-V2-S06,1.0,1.0,HR-12-V2-S06
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q500,HR,semantic_paraphrase,HR-12,HR-12-V2-S06,1.0,1.0,HR-12-V2-S06
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q501,HR,exact_keyword,HR-12,HR-12-V2-S06,1.0,1.0,HR-12-V2-S06
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q502,HR,exact_keyword,HR-12,HR-12-V2-S06,1.0,1.0,HR-12-V2-S06
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q503,HR,exact_keyword,HR-12,HR-12-V2-S06,1.0,1.0,HR-12-V2-S06
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q504,HR,exact_keyword,HR-12,HR-12-V2-S06,1.0,1.0,HR-12-V2-S06
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q505,HR,exact_keyword,HR-04,HR-04-V2-S09,1.0,1.0,HR-04-V2-S09
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q506,HR,exact_keyword,HR-04,HR-04-V2-S09,1.0,1.0,HR-04-V2-S09
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q507,HR,exact_keyword,HR-04,HR-04-V2-S09,2.0,1.0,HR-04-V2-S02
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q508,HR,semantic_paraphrase,HR-04,HR-04-V2-S09,2.0,1.0,HR-04-V2-S03
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q509,HR,semantic_paraphrase,HR-04,HR-04-V2-S09,2.0,1.0,HR-04-V2-S03
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q510,HR,exact_keyword,HR-04,HR-04-V2-S09,1.0,1.0,HR-04-V2-S09
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q511,HR,exact_keyword,HR-04,HR-04-V2-S09,1.0,1.0,HR-04-V2-S09
+hybrid_weighted,Hybrid (Weighted 0.65/0.35),Q512,HR,exact_keyword,HR-04,HR-04-V2-S09,1.0,1.0,HR-04-V2-S09
