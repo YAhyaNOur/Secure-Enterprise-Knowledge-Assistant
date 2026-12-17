@@ -1,18 +1,22 @@
-# Environnement 
+# Environments and secrets
 .venv/
 .env
+*.env.local
+synthetic/user_credentials.json
 
 # Python
 __pycache__/
-*.pyc
+*.py[cod]
 .ipynb_checkpoints/
 .pytest_cache/
 
-# Donnees generees automatiquement
+# Generated runtime data, vector index, uploads, audit logs, and model binaries
 data/raw/
 data/qdrant/
 data/corpus/
 data/eval/
 data/processed/
+data/uploads/
+data/audit/
 
 models/

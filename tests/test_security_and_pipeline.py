@@ -116,3 +116,45 @@ def test_graph_with_mocked_generation():
     assert state["answered"] is True
     assert "10 casual leaves" in state["answer"]
     assert state["passages"][0]["version"] == "V2"
+
+
+def test_demo_fallback_generation_and_citations():
+    passages = [{
+        "passage_id": "HR-04-V2-S01",
+        "doc_id": "HR-04",
+        "doc_title": "Leave policy",
+        "version": "V2",
+        "section": 1,
+        "section_title": "Casual leave",
+        "confidentiality": "public_interne",
+        "text": "Employees at NovaTech Solutions are entitled to 10 casual leave (CL) days per calendar year.",
+        "retrieval_score": 0.85,
+        "semantic_score": 0.85,
+    }]
+    res = generate_answer("How many casual leaves do I get?", passages, provider="demo")
+    assert res["answered"] is True
+    assert res["generation_mode"] == "demo_extractive_fallback"
+    assert "[HR-04 V2, S01]" in res["answer"]
+    assert res["citations"][0]["passage_id"] == "HR-04-V2-S01"
+
+
+def test_cross_role_isolation_all_five_roles():
+    if not (PROCESSED / "metadata.csv").exists():
+        pytest.skip("data/processed/metadata.csv absent")
+
+    role_checks = [
+        ("u_emp_01", "Employee", {"HR-06", "HR-08", "FIN-02"}),
+        ("u_it_01", "IT Administrator", {"HR-06", "HR-08", "FIN-02"}),
+        ("u_fin_01", "Finance Manager", {"HR-06", "HR-08"}),
+        ("u_hr_01", "HR Manager", set()),
+        ("u_adm_01", "Administrator", set()),
+    ]
+    for uid, expected_role, forbidden_docs in role_checks:
+        perms = get_user_permissions_data(uid)
+        assert perms["user"]["role"] == expected_role
+        allowed_ids = {d["doc_id"] for d in perms["accessible_documents"]}
+        assert allowed_ids.isdisjoint(forbidden_docs), f"Isolation violation for {expected_role}"
+        for doc_id in forbidden_docs:
+            meta = get_document_metadata_data(uid, doc_id)
+            assert meta["authorized"] is False
+

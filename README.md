@@ -23,7 +23,7 @@ flowchart LR
     G --> H[Réponse avec sources<br/>ou refus]
 ```
 
-Les étapes Reranker (module prêt, non branché) et Gemini (à faire) sont décrites dans « État d'avancement ».
+Les étapes Reranker (paire-wise léger en production, branché dans `retriever.py`) et Gemini (génération avec citations et refus, mode de démo extractif si aucune clé API configurée) sont opérationnelles.
 
 ## Structure du projet
 
@@ -59,7 +59,11 @@ Secure-Enterprise-Knowledge-Assistant/
 │   ├── mcp_server.py          serveur MCP (3 outils sécurisés)
 │   ├── mcp_client_demo.py     client de démonstration MCP
 │   ├── demo_version.py        démonstration de la gestion des versions
-│   └── check_synthetic.py     vérification des cas d'accès et des questions sans réponse
+│   ├── check_synthetic.py     vérification des cas d'accès et des questions sans réponse
+│   ├── benchmark_reranker_hybrid.py  comparaison des 4 configs de rerankage sur hybrid search
+│   ├── eval_generation.py     évaluation de la génération (fidélité, pertinence, citations, refus)
+│   ├── generation_metrics.py  métriques de génération (fidélité, pertinence, exactitude, citations)
+│   └── generate_presentation.py  génération de la présentation PowerPoint
 ├── tests/
 │   └── test_security_and_pipeline.py
 ├── app.py                     interface web Streamlit
@@ -190,15 +194,16 @@ Quatorze documents sont ouverts à tous les rôles. HR-06 (recrutement) est rest
 
 ### Recherche et reranking
 
-Mesures sur les 176 questions de test, au niveau du passage, rôle `Administrator`.
+Mesures sur les 176 questions de test, au niveau du passage, rôle `Administrator`, base hybride pondérée (semantic 0.65 / BM25 0.35). Détails : `docs/RERANKER_COMPARISON.md` et `results/reranker_comparison.*`.
 
-| Configuration | Recall@1 | Recall@3 | Recall@5 | MRR@10 |
-|---|---|---|---|---|
-| Retriever seul (bge-small) | 0,756 | 0,977 | 0,994 | 0,864 |
-| Reranker pré-entraîné (MiniLM) | 0,881 | 0,983 | 0,994 | 0,933 |
-| Reranker affiné (MiniLM, 2 époques) | 0,892 | 1,000 | 1,000 | 0,940 |
+| Configuration | Label | P@1 | R@1 | Hit@1 | nDCG@1 | MRR@10 |
+|---|---|---|---|---|---|---|
+| `hybrid_no_rerank` | Hybrid Weighted (aucun reranker) | 0.8864 | 0.8864 | 0.8864 | 0.8864 | 0.9396 |
+| `hybrid_baseline_ce` | Hybrid + CrossEncoder de base (pré-FT) | 0.8409 | 0.8409 | 0.8409 | 0.8409 | 0.9068 |
+| `hybrid_neural_ft` | Hybrid + CrossEncoder affiné (CPU 1 couche) | 0.0170 | 0.0170 | 0.0170 | 0.0170 | 0.1266 |
+| `hybrid_lightweight_rerank` | Hybrid + Reranker pairwise léger | **0.9091** | **0.9091** | **0.9091** | **0.9091** | **0.9476** |
 
-Le reranking apporte un gain net. Le fine-tuning apporte un gain faible (deux questions de plus en première position) : il n'est pas établi statistiquement sur 22 réponses distinctes et une seule graine.
+Le reranker pairwise léger (`models/lightweight_reranker/model.pkl`) est la meilleure configuration sur toutes les métriques de tête de liste (P@1, R@1, Hit@1, nDCG@1, MRR@10). Le CrossEncoder de base dégrade la qualité vs aucun reranker ; l'artefact affiné `models/minilm_ft` est inutilisable en l'état (effondrement complet) et doit être réentraîné ou retiré.
 
 ### Gestion des versions
 
@@ -210,9 +215,9 @@ Le compteur de fuites est calculé par `6-eval_baseline.py` pour chaque rôle, e
 
 ## État d'avancement
 
-Terminé : téléchargement et vérification du dataset, préparation et découpage, corpus V1, version V2 et archivage, indexation Qdrant avec filtrage par rôle et par statut, mise à jour incrémentale, évaluation de la baseline et compteur de fuites, fine-tuning et comparaison du reranker, données synthétiques, branchement du reranker dans `retriever.py`, génération Gemini avec citations et refus (`rag.py`), graphe LangGraph (`graph.py`), serveur MCP et client de démonstration (`mcp_server.py`, `mcp_client_demo.py`), interface web Streamlit (`app.py`), évaluation bout-en-bout (`8-eval_e2e.py`) et tests automatisés (`tests/`).
+Terminé : téléchargement et vérification du dataset, préparation et découpage, corpus V1, version V2 et archivage, indexation Qdrant avec filtrage par rôle et par statut, mise à jour incrémentale, évaluation de la baseline et compteur de fuites, fine-tuning et comparaison du reranker, données synthétiques, branchement du reranker dans `retriever.py`, génération Gemini avec citations et refus (`rag.py`), graphe LangGraph (`graph.py`), serveur MCP et client de démonstration (`mcp_server.py`, `mcp_client_demo.py`), interface web Streamlit (`app.py`), évaluation bout-en-bout (`eval_generation.py`, `benchmark_reranker_hybrid.py`), tests automatisés (`tests/`, 31/31 passés), rapport d'audit final (`docs/FINAL_PROJECT_AUDIT.md`) et présentation PowerPoint (`generate_presentation.py`).
 
-Reste à faire : exécution complète avec clé `GEMINI_API_KEY` pour la mesure LLM finale, rapport technique et démonstration orale.
+Reste à faire : exécution complète avec une clé `GEMINI_API_KEY` valide pour la mesure LLM finale (le projet fonctionne actuellement en mode démo extractif déterministe sans clé API) et démonstration orale.
 
 ## Limites connues
 

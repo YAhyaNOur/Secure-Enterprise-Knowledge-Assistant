@@ -1,0 +1,5 @@
+config,label,n_queries,precision@1,recall@1,hit_rate@1,ndcg@1,precision@3,recall@3,hit_rate@3,ndcg@3,precision@5,recall@5,hit_rate@5,ndcg@5,precision@10,recall@10,hit_rate@10,ndcg@10,mrr@10
+hybrid_no_rerank,Hybrid Weighted (No Reranker),176,0.8864,0.8864,0.8864,0.8864,0.3314,0.9943,0.9943,0.953,0.2,1.0,1.0,0.9552,0.1,1.0,1.0,0.9552,0.9396
+hybrid_baseline_ce,Hybrid + Baseline CrossEncoder (Pre-FT),176,0.8409,0.8409,0.8409,0.8409,0.3239,0.9716,0.9716,0.9196,0.1966,0.983,0.983,0.9245,0.1,1.0,1.0,0.9302,0.9068
+hybrid_neural_ft,Hybrid + Fine-Tuned CrossEncoder (CPU 1-layer),176,0.017,0.017,0.017,0.017,0.0265,0.0795,0.0795,0.049,0.0466,0.233,0.233,0.1114,0.0648,0.6477,0.6477,0.2438,0.1266
+hybrid_lightweight_rerank,Hybrid + Lightweight Pairwise Reranker,176,0.9091,0.9091,0.9091,0.9091,0.3295,0.9886,0.9886,0.9563,0.2,1.0,1.0,0.9609,0.1,1.0,1.0,0.9609,0.9476

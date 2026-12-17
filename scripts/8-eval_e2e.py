@@ -40,7 +40,7 @@ def eval_test_split(use_reranker: bool, reranker_path: str | None) -> dict:
     for _, row in test.iterrows():
         hits = search_passages(
             query=row["question"],
-            role="Administrator",
+            user_id="u_adm_01",
             retrieve_k=10,
             top_k=10,
             use_reranker=use_reranker,
@@ -64,7 +64,7 @@ def eval_access(users: dict, top_k: int = 5, with_llm: bool = False) -> dict:
     ok_count, leaks_total, llm_ok = 0, 0, 0
     for _, t in tests.iterrows():
         role = users[t["user_id"]]["role"]
-        hits = search_passages(t["question"], role=role, retrieve_k=10, top_k=top_k, use_reranker=True)
+        hits = search_passages(t["question"], user_id=t["user_id"], retrieve_k=10, top_k=top_k, use_reranker=True)
         docs = [h["doc_id"] for h in hits]
         leaks = sum(role not in h["allowed_roles"] for h in hits)
         leaks_total += leaks
@@ -98,7 +98,7 @@ def eval_versions(top_k: int = 5) -> dict:
     v2_top1, gold_top1, archived_v1_leaks = 0, 0, 0
 
     for _, t in tests.iterrows():
-        hits = search_passages(t["question"], role="Employee", retrieve_k=10, top_k=top_k, use_reranker=True)
+        hits = search_passages(t["question"], user_id="u_emp_01", retrieve_k=10, top_k=top_k, use_reranker=True)
         if hits:
             v2_top1 += int(hits[0]["version"] == "V2")
             gold_top1 += int(hits[0]["response_id"] == t["response_id"])
@@ -118,7 +118,7 @@ def eval_unanswerable(with_llm: bool = False) -> dict:
     unans = pd.read_csv(SYN / "unanswerable.csv")
     scores, refused_threshold, refused_llm = [], 0, 0
     for _, row in unans.iterrows():
-        hits = search_passages(row["question"], role="Administrator", retrieve_k=10, top_k=5, use_reranker=True)
+        hits = search_passages(row["question"], user_id="u_adm_01", retrieve_k=10, top_k=5, use_reranker=True)
         best = max((h["retrieval_score"] for h in hits), default=0.0)
         scores.append(best)
         if best < MIN_RETRIEVAL_SCORE:

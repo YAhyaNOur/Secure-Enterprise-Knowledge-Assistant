@@ -49,7 +49,7 @@ def load_passages() -> list[dict]:
 
 def index(client: QdrantClient, model: SentenceTransformer) -> None:
     passages = load_passages()
-    dim = model.get_sentence_embedding_dimension()
+    dim = model.get_embedding_dimension()
 
     if not client.collection_exists(COLLECTION):
         client.create_collection(
