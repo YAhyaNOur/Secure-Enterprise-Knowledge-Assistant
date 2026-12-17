@@ -126,6 +126,11 @@ def _save_login_state(state: dict[str, Any]) -> None:
     _save_json(LOGIN_STATE_PATH, state)
 
 
+def load_login_state() -> dict[str, Any]:
+    """Public wrapper: load the login state (rate limiting / lockout data)."""
+    return _load_login_state()
+
+
 def _auth_cfg() -> dict[str, Any]:
     return load_config().get("auth", {})
 
