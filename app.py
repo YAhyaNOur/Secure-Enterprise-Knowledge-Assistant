@@ -25,7 +25,6 @@ from auth_store import (  # noqa: E402
     check_demo_guard,
     initialize_demo_users,
     is_user_locked_out,
-    load_login_state,
     resolve_user_role,
     validate_password_strength,
     verify_user,
@@ -235,8 +234,7 @@ with st.sidebar:
             submitted = st.form_submit_button("Sign in", use_container_width=True)
             if submitted:
                 # Per-user lockout check before credential verification.
-                _ls = load_login_state()
-                _locked_u, _unlock_ts_u = _is_locked_out(_ls, username or "")
+                _locked_u, _unlock_ts_u = is_user_locked_out(username or "")
                 if _locked_u:
                     import time as _time
                     _remaining = int(_unlock_ts_u - _time.time()) if _unlock_ts_u else 0
