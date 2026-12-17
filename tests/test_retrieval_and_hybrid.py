@@ -109,10 +109,10 @@ def test_hybrid_fusion_dedup_and_modes():
 )
 @pytest.mark.parametrize("mode", ["tfidf", "bm25", "semantic", "hybrid"])
 def test_all_retrieval_modes_enforce_rbac(mode):
-    emp_hits = search_passages("How are PIP goals defined?", role="Employee", top_k=5, use_reranker=False, mode=mode)
+    emp_hits = search_passages("How are PIP goals defined?", user_id="u_emp_01", top_k=5, use_reranker=False, mode=mode)
     assert all(h["doc_id"] != "HR-08" for h in emp_hits)
     assert all("Employee" in h["allowed_roles"] for h in emp_hits)
     assert all(h["status"] == "en_vigueur" for h in emp_hits)
 
-    hr_hits = search_passages("How are PIP goals defined?", role="HR Manager", top_k=5, use_reranker=False, mode=mode)
+    hr_hits = search_passages("How are PIP goals defined?", user_id="u_hr_01", top_k=5, use_reranker=False, mode=mode)
     assert any(h["doc_id"] == "HR-08" for h in hr_hits)

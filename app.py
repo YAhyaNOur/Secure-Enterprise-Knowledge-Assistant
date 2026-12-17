@@ -21,6 +21,15 @@ if str(SCRIPTS_DIR) not in sys.path:
     sys.path.insert(0, str(SCRIPTS_DIR))
 
 from audit import read_audit_records, verify_audit_log  # noqa: E402
+from auth_store import (  # noqa: E402
+    check_demo_guard,
+    initialize_demo_users,
+    is_user_locked_out,
+    load_login_state,
+    resolve_user_role,
+    validate_password_strength,
+    verify_user,
+)
 from config_loader import get_path, load_config  # noqa: E402
 from graph import run_assistant  # noqa: E402
 from ingest import delete_document, ingest_document  # noqa: E402
@@ -167,16 +176,139 @@ if "messages_by_user" not in st.session_state:
 if "pending_prompt" not in st.session_state:
     st.session_state.pending_prompt = None
 
+# --- Secure authentication session state ---
+if "authenticated" not in st.session_state:
+    st.session_state.authenticated = False
+if "authenticated_user_id" not in st.session_state:
+    st.session_state.authenticated_user_id = None
+if "authenticated_user_role" not in st.session_state:
+    st.session_state.authenticated_user_role = None
+if "authenticated_at" not in st.session_state:
+    st.session_state.authenticated_at = None
+
+# Demo guard: block startup if demo credentials remain in non-development env.
+_env = cfg["application"].get("environment", "development")
+check_demo_guard(_env)
+
+# Initialize demo accounts (bcrypt-hashed) on first run; never overwrites existing.
+_demo_pw = initialize_demo_users()
+if _demo_pw:
+    st.info(
+        "Demo accounts initialized with secure password hashes. "
+        "Credentials are stored in synthetic/user_credentials.json (gitignored). "
+        "Change passwords before any production deployment."
+    )
+
 api_key = os.getenv("GEMINI_API_KEY", "").strip()
 has_gemini = bool(api_key and api_key != "your_gemini_api_key_here")
 
 with st.sidebar:
-    st.markdown("### 👤 Demo Authentication")
-    st.caption("Synthetic user directory for RBAC demonstration (not production SSO).")
-    user_options = {f"{u['name']} — {u['role']}": uid for uid, u in users.items()}
-    selected_label = st.selectbox("Active Employee Profile", list(user_options.keys()))
-    user_id = user_options[selected_label]
+    # --- Session inactivity timeout check (enforced on every run while authenticated) ---
+    if st.session_state.authenticated:
+        _session_cfg = cfg["session"].get("inactivity_timeout_minutes", 30)
+        _last = st.session_state.get("authenticated_at")
+        if _last is not None:
+            import time as _time
+            _elapsed_min = (_time.time() - float(_last)) / 60.0
+            if _elapsed_min > _session_cfg:
+                log_audit_event(
+                    event_type="logout",
+                    user_id=st.session_state.get("authenticated_user_id"),
+                    user_role=st.session_state.get("authenticated_user_role"),
+                    authorization_decision="allowed",
+                    refusal_event=True,
+                    refusal_reason="session_inactivity_timeout",
+                )
+                st.session_state.authenticated = False
+                st.session_state.authenticated_user_id = None
+                st.session_state.authenticated_user_role = None
+                st.session_state.authenticated_at = None
+                st.rerun()
+
+    if not st.session_state.authenticated:
+        # --- Login page (no chatbot access until authenticated) ---
+        st.markdown("### 🔐 Secure Login")
+        st.caption("Sign in with your assigned NovaTech credentials.")
+        with st.form("login_form", clear_on_submit=False):
+            username = st.text_input("Username", placeholder="e.g. u_emp_01")
+            password = st.text_input("Password", type="password", placeholder="••••••••")
+            submitted = st.form_submit_button("Sign in", use_container_width=True)
+            if submitted:
+                # Per-user lockout check before credential verification.
+                _ls = load_login_state()
+                _locked_u, _unlock_ts_u = _is_locked_out(_ls, username or "")
+                if _locked_u:
+                    import time as _time
+                    _remaining = int(_unlock_ts_u - _time.time()) if _unlock_ts_u else 0
+                    st.error(
+                        f"Account temporarily locked due to repeated failed attempts. "
+                        f"Try again in {_remaining} second(s)."
+                    )
+                else:
+                    user_profile = verify_user(username, password)
+                    if user_profile is not None:
+                        # Password strength check: reject demo/default passwords on first login.
+                        _pw_ok, _pw_reason = validate_password_strength(password)
+                        if not _pw_ok:
+                            st.error(f"Weak password: {_pw_reason}. Please use a stronger password.")
+                            log_audit_event(
+                                event_type="login",
+                                user_id=user_profile["user_id"],
+                                user_role=user_profile["role"],
+                                authorization_decision="denied",
+                                refusal_event=True,
+                                refusal_reason="weak_password",
+                            )
+                        else:
+                            st.session_state.authenticated = True
+                            st.session_state.authenticated_user_id = user_profile["user_id"]
+                            st.session_state.authenticated_user_role = user_profile["role"]
+                            st.session_state.authenticated_at = _time.time()
+                            log_audit_event(
+                                event_type="login",
+                                user_id=user_profile["user_id"],
+                                user_role=user_profile["role"],
+                                authorization_decision="allowed",
+                            )
+                            st.rerun()
+                    else:
+                        log_audit_event(
+                            event_type="login",
+                            user_id=username or "",
+                            user_role=None,
+                            authorization_decision="denied",
+                            refusal_event=True,
+                            refusal_reason="invalid_credentials",
+                        )
+                        st.error("Invalid username or password.")
+        st.stop()
+
+    # --- Authenticated sidebar view ---
+    user_id = st.session_state.authenticated_user_id
+    user_role = st.session_state.authenticated_user_role
     user = users[user_id]
+
+    if st.button("🚪 Sign out", use_container_width=True):
+        log_audit_event(
+            event_type="logout",
+            user_id=user_id,
+            user_role=user_role,
+            authorization_decision="allowed",
+        )
+        st.session_state.authenticated = False
+        st.session_state.authenticated_user_id = None
+        st.session_state.authenticated_user_role = None
+        st.rerun()
+
+    st.markdown(
+        f"""
+        <div class="user-banner">
+            <div style="font-weight:600;font-size:1rem;margin-bottom:0.35rem;">{user['name']}</div>
+            <span class="role-pill">{user['role']}</span>
+        </div>
+        """,
+        unsafe_allow_html=True,
+    )
 
     try:
         perms = get_user_permissions_data(user_id)
@@ -189,13 +321,9 @@ with st.sidebar:
     restricted_count = max(0, total_docs - len(accessible_docs))
     st.markdown(
         f"""
-        <div class="user-banner">
-            <div style="font-weight:600;font-size:1rem;margin-bottom:0.35rem;">{user['name']}</div>
-            <span class="role-pill">{user['role']}</span>
-            <div style="font-size:0.82rem;color:#CBD5E1;margin-top:0.6rem;">
-                ✅ <strong>{len(accessible_docs)}</strong> accessible documents<br/>
-                🔒 <strong>{restricted_count}</strong> document(s) hidden by RBAC
-            </div>
+        <div style="font-size:0.82rem;color:#CBD5E1;margin-top:0.6rem;">
+            ✅ <strong>{len(accessible_docs)}</strong> accessible documents<br/>
+            🔒 <strong>{restricted_count}</strong> document(s) hidden by RBAC
         </div>
         """,
         unsafe_allow_html=True,

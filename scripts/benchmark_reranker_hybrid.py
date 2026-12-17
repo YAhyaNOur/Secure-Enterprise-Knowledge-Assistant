@@ -63,7 +63,7 @@ def run_reranker_comparison() -> dict[str, Any]:
     for _, row in test_df.iterrows():
         cands = search_passages(
             query=row["question"],
-            role="Administrator",
+            user_id="u_adm_01",
             retrieve_k=20,
             top_k=20,
             use_reranker=False,

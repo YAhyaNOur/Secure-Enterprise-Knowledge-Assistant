@@ -150,11 +150,11 @@ def test_ingestion_versioning_dedup_and_delete_isolated(tmp_path, monkeypatch):
         assert res2["archived_chunks"] == 1
 
         # Authorized role gets only V2; Employee gets nothing from IT-99
-        it_hits = retriever.search_passages("WireGuard VPN certificate expire", role="IT Administrator", top_k=5, use_reranker=False, mode="hybrid")
+        it_hits = retriever.search_passages("WireGuard VPN certificate expire", user_id="u_it_01", top_k=5, use_reranker=False, mode="hybrid")
         assert any(h["doc_id"] == "IT-99" and h["version"] == "V2" for h in it_hits)
         assert all(not (h["doc_id"] == "IT-99" and h["version"] == "V1") for h in it_hits)
 
-        emp_hits = retriever.search_passages("WireGuard VPN certificate expire", role="Employee", top_k=5, use_reranker=False, mode="hybrid")
+        emp_hits = retriever.search_passages("WireGuard VPN certificate expire", user_id="u_emp_01", top_k=5, use_reranker=False, mode="hybrid")
         assert all(h["doc_id"] != "IT-99" for h in emp_hits)
 
         # Unauthorized role cannot delete

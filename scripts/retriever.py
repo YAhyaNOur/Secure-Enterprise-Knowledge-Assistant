@@ -183,7 +183,7 @@ def resolve_reranker_path(reranker_path: str | None = None) -> str | None:
 
 def search_passages(
     query: str,
-    role: str,
+    user_id: str,
     retrieve_k: int | None = None,
     top_k: int | None = None,
     use_reranker: bool | None = None,
@@ -198,11 +198,20 @@ def search_passages(
     """
     Permission-filtered retrieval (`tfidf`, `bm25`, `semantic`, or `hybrid`),
     optionally followed by cross-encoder reranking.
+
+    The user's role is resolved server-side from the trusted user store via
+    `user_id`. A raw `role` parameter is intentionally NOT accepted, preventing
+    frontend or direct-caller role injection / RBAC bypass.
     """
     if not query or not isinstance(query, str) or not query.strip():
         return []
-    if not role or not isinstance(role, str):
+    if not user_id or not isinstance(user_id, str):
         return []
+
+    # Resolve role server-side from the trusted user store; never trust a
+    # role supplied directly by the caller.
+    user = resolve_user_role(user_id)
+    role = user["role"]
 
     cfg = load_config()
     ret_cfg = cfg["retrieval"]
@@ -262,7 +271,7 @@ def search_for_user(
     user = resolve_user_role(user_id)
     passages = search_passages(
         query=query,
-        role=user["role"],
+        user_id=user_id,
         retrieve_k=retrieve_k,
         top_k=top_k,
         use_reranker=use_reranker,

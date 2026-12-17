@@ -2,6 +2,7 @@
 .venv/
 .env
 *.env.local
+synthetic/user_credentials.json
 
 # Python
 __pycache__/

@@ -74,7 +74,7 @@ def retrieve_node(state: AssistantState) -> AssistantState:
     retrieve_k = state.get("retrieve_k") or int(cfg.get("candidate_k", 20))
     candidates = search_passages(
         query=state["query"],
-        role=state["user"]["role"],
+        user_id=state["user_id"],
         retrieve_k=retrieve_k,
         top_k=retrieve_k,
         use_reranker=False,

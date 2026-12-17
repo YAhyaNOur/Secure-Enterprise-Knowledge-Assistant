@@ -140,3 +140,22 @@ logging:
   audit_enabled: true
   hash_chain: true
   redact_confidential_content: true
+
+session:
+  inactivity_timeout_minutes: 30
+
+auth:
+  rate_limit:
+    max_attempts: 5
+    lockout_minutes: 15
+  lockout:
+    state_path: "synthetic/login_state.json"
+  password:
+    min_length: 8
+    require_uppercase: true
+    require_lowercase: true
+    require_digit: true
+    require_special: true
+  demo:
+    allowed_in_production: false
+    sentinel_path: "synthetic/.demo_initialized"
